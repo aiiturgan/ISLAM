@@ -44,3 +44,12 @@ client/    React + Vite: интерфейс, PWA (manifest, service worker, ик
 
 ## ⚠ Важно о контенте
 Весь религиозный контент имеет статус **`draft`/`review_required`** — ни один материал не проверен квалифицированным ханафитским учёным и в интерфейсе так и помечен. Ханафитские положения написаны по общим знаниям, **без сверки с книгами** (аль-Кудури, аль-Хидая, Радд аль-Мухтар и др. в открытом доступе не найдены). Платформа не выдаёт фетв. Подробности и список мест, требующих проверки, — в `content/README.md` и `PROJECT_STATUS.md`.
+
+## Деплой на Vercel
+Сайт = статический клиент (`client/dist`) + одна serverless-функция `api/index.js` (тот же Express). Встроенный PostgreSQL на Vercel не работает — нужен **внешний PostgreSQL** (Neon, Supabase, Vercel Postgres и т.п.).
+1. Создайте базу и получите `DATABASE_URL` (для облачных БД обычно с `?sslmode=require`).
+2. Один раз с вашего компьютера загрузите схему и контент в эту базу:
+   `DATABASE_URL="postgres://…" ADMIN_EMAIL="you@mail.com" ADMIN_PASSWORD="сильный-пароль" npm --prefix server run setup`
+3. В Vercel → Project → Settings → Environment Variables задайте: `DATABASE_URL`, `JWT_SECRET` (длинная случайная строка), `TRUST_PROXY=1`, опционально `ANTHROPIC_API_KEY`.
+4. Деплой: подключите репозиторий на vercel.com (Framework Preset — *Other*; настройки берутся из `vercel.json`) или `npx vercel --prod`.
+Ограничения serverless: лимит запросов хранится в памяти каждого экземпляра функции (для строгой защиты нужен общий стор, напр. Redis); ответ AI ограничен `maxDuration: 30` с.
