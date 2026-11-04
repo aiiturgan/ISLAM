@@ -6,3 +6,11 @@ server/.dev-admin.txt
 server/*.log
 client/dist/
 *.log
+.vercel/
+
+.vercel
+.env*
+
+.env.*
+!.env.example
+server/.prod-admin.txt
