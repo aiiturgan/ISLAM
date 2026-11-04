@@ -1,0 +1,22 @@
+{
+  "_note": "Все записи review_required: номера даны по памяти автора черновика и НЕ сверены с источником (sunnah.com вернул 403 при автоматической проверке). Арабский текст и URL намеренно null — импортировать из проверенного источника.",
+  "hadiths": [
+    {"id":"hadith.bukhari.1","topic":"намерение","text_ru_gist":"Дела оцениваются по намерениям.","narrator":"Умар ибн аль-Хаттаб","collector":"аль-Бухари","collection":"Сахих аль-Бухари","hadith_number":"1 (требует сверки с изданием)","grade":"сахих (по статусу сборника; требует указания источника оценки)","grade_authority":null,"text_ar":null,"source_url":null,"verification_status":"review_required"},
+    {"id":"hadith.bukhari.8","topic":"пять столпов ислама","text_ru_gist":"Ислам построен на пяти: свидетельство, намаз, закят, хадж, пост Рамадана.","narrator":"Абдуллах ибн Умар","collector":"аль-Бухари","collection":"Сахих аль-Бухари","hadith_number":"8 (требует сверки)","grade":"сахих (по статусу сборника)","grade_authority":null,"text_ar":null,"source_url":null,"verification_status":"review_required"},
+    {"id":"hadith.muslim.8","topic":"хадис Джибриля: ислам, иман, ихсан","text_ru_gist":"Джибриль спрашивает об исламе, имане и ихсане; Пророк ﷺ отвечает.","narrator":"Умар ибн аль-Хаттаб","collector":"Муслим","collection":"Сахих Муслим","hadith_number":"8 (требует сверки; в базах бывает 8a)","grade":"сахих (по статусу сборника)","grade_authority":null,"text_ar":null,"source_url":null,"verification_status":"review_required"}
+  ],
+  "quran_refs": [
+    {"id":"q.112","surah":112,"ayahs":"1-4","topic":"таухид","text_ar":null,"translation":null,"translator":null,"verification_status":"review_required"},
+    {"id":"q.3.19","surah":3,"ayahs":"19","topic":"религия у Аллаха — ислам","text_ar":null,"translation":null,"translator":null,"verification_status":"review_required"},
+    {"id":"q.2.285","surah":2,"ayahs":"285","topic":"вера в Аллаха, ангелов, книги, посланников","text_ar":null,"translation":null,"translator":null,"verification_status":"review_required"},
+    {"id":"q.33.40","surah":33,"ayahs":"40","topic":"Мухаммад ﷺ — печать пророков","text_ar":null,"translation":null,"translator":null,"verification_status":"review_required"},
+    {"id":"q.2.168","surah":2,"ayahs":"168","topic":"дозволенное и благое в пище","text_ar":null,"translation":null,"translator":null,"verification_status":"review_required"},
+    {"id":"q.16.116","surah":16,"ayahs":"116","topic":"нельзя от себя объявлять дозволенное и запретное","text_ar":null,"translation":null,"translator":null,"verification_status":"review_required"}
+  ],
+  "scholar_facts_to_verify": [
+    {"id":"abu_hanifa","claim":"ан-Ну'ман ибн Сабит, Куфа, годы жизни ок. 80–150 г.х.","status":"review_required"},
+    {"id":"malik","claim":"имам Малик, Медина, ум. 179 г.х.","status":"review_required"},
+    {"id":"shafii","claim":"имам аш-Шафии, ум. 204 г.х.","status":"review_required"},
+    {"id":"ahmad","claim":"имам Ахмад ибн Ханбаль, ум. 241 г.х.","status":"review_required"}
+  ]
+}

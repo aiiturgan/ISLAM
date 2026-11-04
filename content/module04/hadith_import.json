@@ -1,0 +1,203 @@
+{
+  "hadiths": [
+    {
+      "id": "hadith.bukhari.631",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "631",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 10,
+      "narrator": "Malik",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا عَبْدُ الْوَهَّابِ، قَالَ حَدَّثَنَا أَيُّوبُ، عَنْ أَبِي قِلاَبَةَ، قَالَ حَدَّثَنَا مَالِكٌ، أَتَيْنَا إِلَى النَّبِيِّ صلى الله عليه وسلم وَنَحْنُ شَبَبَةٌ مُتَقَارِبُونَ، فَأَقَمْنَا عِنْدَهُ عِشْرِينَ يَوْمًا وَلَيْلَةً، وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم رَحِيمًا رَفِيقًا، فَلَمَّا ظَنَّ أَنَّا قَدِ اشْتَهَيْنَا أَهْلَنَا أَوْ قَدِ اشْتَقْنَا سَأَلَنَا عَمَّنْ تَرَكْنَا بَعْدَنَا فَأَخْبَرْنَاهُ قَالَ ‏ \"‏ ارْجِعُوا إِلَى أَهْلِيكُمْ فَأَقِيمُوا فِيهِمْ وَعَلِّمُوهُمْ وَمُرُوهُمْ ـ وَذَكَرَ أَشْيَاءَ أَحْفَظُهَا أَوْ لاَ أَحْفَظُهَا ـ وَصَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي، فَإِذَا حَضَرَتِ الصَّلاَةُ فَلْيُؤَذِّنْ لَكُمْ أَحَدُكُمْ وَلْيَؤُمَّكُمْ أَكْبَرُكُمْ ‏\"‏‏.‏",
+      "text_en": "Narrated Malik:We came to the Prophet (ﷺ) and stayed with him for twenty days and nights. We were all young and of about the same age. The Prophet (ﷺ) was very kind and merciful. When he realized our longing for our families, he asked about our homes and the people there and we told him. Then he asked us to go back to our families and stay with them and teach them (the religion) and to order them to do good things. He also mentioned some other things which I have (remembered or [??] ) forgotten. The Prophet (ﷺ) then added, \"Pray as you have seen me praying and when it is the time for the prayer one of you should pronounce the Adhan and the oldest of you should lead the prayer",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:631",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.757",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "757",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 10,
+      "narrator": "Abu Huraira",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ عُبَيْدِ اللَّهِ، قَالَ حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم دَخَلَ الْمَسْجِدَ، فَدَخَلَ رَجُلٌ فَصَلَّى فَسَلَّمَ عَلَى النَّبِيِّ صلى الله عليه وسلم فَرَدَّ وَقَالَ ‏\"‏ ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ ‏\"‏‏.‏ فَرَجَعَ يُصَلِّي كَمَا صَلَّى ثُمَّ جَاءَ فَسَلَّمَ عَلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ ‏\"‏ ارْجِعْ فَصَلِّ فَإِنَّكَ لَمْ تُصَلِّ ‏\"‏ ثَلاَثًا‏.‏ فَقَالَ وَالَّذِي بَعَثَكَ بِالْحَقِّ مَا أُحْسِنُ غَيْرَهُ فَعَلِّمْنِي‏.‏ فَقَالَ ‏\"‏ إِذَا قُمْتَ إِلَى الصَّلاَةِ فَكَبِّرْ، ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا، وَافْعَلْ ذَلِكَ فِي صَلاَتِكَ كُلِّهَا ‏\"‏‏.‏",
+      "text_en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) entered the mosque and a person followed him. The man prayed and went to the Prophet and greeted him. The Prophet (ﷺ) returned the greeting and said to him, \"Go back and pray, for you have not prayed.\" The man went back prayed in the same way as before, returned and greeted the Prophet who said, \"Go back and pray, for you have not prayed.\" This happened thrice. The man said, \"By Him Who sent you with the Truth, I cannot offer the prayer in a better way than this. Please, teach me how to pray.\" The Prophet (ﷺ) said, \"When you stand for Prayer say Takbir and then recite from the Holy Qur'an (of what you know by heart) and then bow till you feel at ease. Then raise your head and stand up straight, then prostrate till you feel at ease during your prostration, then sit with calmness till you feel at ease (do not hurry) and do the same in all your prayers",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:757",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.528",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "528",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 9,
+      "narrator": "Abu Huraira",
+      "text_ar": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ حَمْزَةَ، قَالَ حَدَّثَنِي ابْنُ أَبِي حَازِمٍ، وَالدَّرَاوَرْدِيُّ، عَنْ يَزِيدَ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ أَرَأَيْتُمْ لَوْ أَنَّ نَهَرًا بِبَابِ أَحَدِكُمْ، يَغْتَسِلُ فِيهِ كُلَّ يَوْمٍ خَمْسًا، مَا تَقُولُ ذَلِكَ يُبْقِي مِنْ دَرَنِهِ ‏\"‏‏.‏ قَالُوا لاَ يُبْقِي مِنْ دَرَنِهِ شَيْئًا‏.‏ قَالَ ‏\"‏ فَذَلِكَ مِثْلُ الصَّلَوَاتِ الْخَمْسِ، يَمْحُو اللَّهُ بِهَا الْخَطَايَا ‏\"‏‏.‏",
+      "text_en": "Narrated Abu Huraira:I heard Allah's Messenger (ﷺ) saying, \"If there was a river at the door of anyone of you and he took a bath in it five times a day would you notice any dirt on him?\" They said, \"Not a trace of dirt would be left.\" The Prophet (ﷺ) added, \"That is the example of the five prayers with which Allah blots out (annuls) evil deeds",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:528",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.831",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "831",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 10,
+      "narrator": "Shaqiq bin Salama",
+      "text_ar": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا الأَعْمَشُ، عَنْ شَقِيقِ بْنِ سَلَمَةَ، قَالَ قَالَ عَبْدُ اللَّهِ كُنَّا إِذَا صَلَّيْنَا خَلْفَ النَّبِيِّ صلى الله عليه وسلم قُلْنَا السَّلاَمُ عَلَى جِبْرِيلَ وَمِيكَائِيلَ، السَّلاَمُ عَلَى فُلاَنٍ وَفُلاَنٍ‏.‏ فَالْتَفَتَ إِلَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ إِنَّ اللَّهَ هُوَ السَّلاَمُ، فَإِذَا صَلَّى أَحَدُكُمْ فَلْيَقُلِ التَّحِيَّاتُ لِلَّهِ، وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ‏.‏ فَإِنَّكُمْ إِذَا قُلْتُمُوهَا أَصَابَتْ كُلَّ عَبْدٍ لِلَّهِ صَالِحٍ فِي السَّمَاءِ وَالأَرْضِ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ ‏\"‏‏.‏",
+      "text_en": "Narrated Shaqiq bin Salama:`Abdullah said, \"Whenever we prayed behind the Prophet (ﷺ) we used to recite (in sitting) 'Peace be on Gabriel, Michael, peace be on so and so. Once Allah's Messenger (ﷺ) looked back at us and said, 'Allah Himself is As-Salam (Peace), and if anyone of you prays then he should say, at-Tahiyatu li l-lahi wa ssalawatu wa t-taiyibat. As-salamu `alalika aiyuha n-Nabiyu wa rahmatu l-lahi wa barakatuh. Assalamu `alaina wa `ala `ibadi l-lahi s-salihin. (All the compliments, prayers and good things are due to Allah; peace be on you, O Prophet, and Allah's mercy and blessings [be on you]. Peace be on us an on the pious subjects of Allah). (If you say that, it will reach all the subjects in the heaven and the earth). Ash-hadu al-la ilaha illa l-lah, wa ash-hadu anna Muhammadan `Abduhu wa Rasuluh. (I testify that there is no Deity [worthy of worship] but Allah, and I testify that Muhammad is His slave and His Apostle",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:831",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.3370",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "3370",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 60,
+      "narrator": "`Abdur-Rahman bin Abi Laila",
+      "text_ar": "حَدَّثَنَا قَيْسُ بْنُ حَفْصٍ، وَمُوسَى بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، حَدَّثَنَا أَبُو قُرَّةَ، مُسْلِمُ بْنُ سَالِمٍ الْهَمْدَانِيُّ قَالَ حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عِيسَى، سَمِعَ عَبْدَ الرَّحْمَنِ بْنَ أَبِي لَيْلَى، قَالَ لَقِيَنِي كَعْبُ بْنُ عُجْرَةَ فَقَالَ أَلاَ أُهْدِي لَكَ هَدِيَّةً سَمِعْتُهَا مِنَ النَّبِيِّ، صلى الله عليه وسلم فَقُلْتُ بَلَى، فَأَهْدِهَا لِي‏.‏ فَقَالَ سَأَلْنَا رَسُولَ اللَّهِ صلى الله عليه وسلم فَقُلْنَا يَا رَسُولَ اللَّهِ كَيْفَ الصَّلاَةُ عَلَيْكُمْ أَهْلَ الْبَيْتِ فَإِنَّ اللَّهَ قَدْ عَلَّمَنَا كَيْفَ نُسَلِّمُ‏.‏ قَالَ ‏ \"‏ قُولُوا اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ ‏\"‏‏.‏",
+      "text_en": "Narrated `Abdur-Rahman bin Abi Laila:Ka`b bin Ujrah met me and said, \"Shall I not give you a present I got from the Prophet?\" `Abdur- Rahman said, \"Yes, give it to me.\" I said, \"We asked Allah's Messenger (ﷺ) saying, 'O Allah's Messenger (ﷺ)! How should one (ask Allah to) send blessings on you, the members of the family, for Allah has taught us how to salute you (in the prayer)?' He said, 'Say: O Allah! Send Your Mercy on Muhammad and on the family of Muhammad, as You sent Your Mercy on Abraham and on the family of Abraham, for You are the Most Praise-worthy, the Most Glorious. O Allah! Send Your Blessings on Muhammad and the family of Muhammad, as You sent your Blessings on Abraham and on the family of Abraham, for You are the Most Praise-worthy, the Most Glorious",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:3370",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.tirmidhi.243",
+      "collection": "Джами ат-Тирмизи",
+      "collector": "ат-Тирмизи",
+      "hadith_number": "243",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 2,
+      "narrator": "Aishah",
+      "text_ar": "حَدَّثَنَا الْحَسَنُ بْنُ عَرَفَةَ، وَيَحْيَى بْنُ مُوسَى، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ حَارِثَةَ بْنِ أَبِي الرِّجَالِ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا افْتَتَحَ الصَّلاَةَ قَالَ ‏ \"‏ سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلاَ إِلَهَ غَيْرُكَ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ لاَ نَعْرِفُهُ مِنْ حَدِيثِ عَائِشَةَ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏ وَحَارِثَةُ قَدْ تُكُلِّمَ فِيهِ مِنْ قِبَلِ حِفْظِهِ ‏.‏ وَأَبُو الرِّجَالِ اسْمُهُ مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ الْمَدِينِيُّ ‏.‏",
+      "text_en": "Aishah narrated:\"When the Prophet opened the Salat he would say: (Subhanaka Allahumma wa bihamdika wa tabarakasmuka, wa ta'ala jadduka wa la ilaha ghairuk)\" 'Glorious You are O Allah, and with Your praise, and blessed is Your Name, and exalted is Your majesty, and none has the right to be worshipped but You",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Ahmad Muhammad Shakir",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Bashar Awad Maarouf",
+          "grade": "Hasan"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Hasan"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/tirmidhi:243",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.393",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "393",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 2,
+      "narrator": "Abdullah Ibn Abbas",
+      "text_ar": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ فُلاَنِ بْنِ أَبِي رَبِيعَةَ، - قَالَ أَبُو دَاوُدَ هُوَ عَبْدُ الرَّحْمَنِ بْنُ الْحَارِثِ بْنِ عَيَّاشِ بْنِ أَبِي رَبِيعَةَ - عَنْ حَكِيمِ بْنِ حَكِيمٍ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَمَّنِي جِبْرِيلُ عَلَيْهِ السَّلاَمُ عِنْدَ الْبَيْتِ مَرَّتَيْنِ فَصَلَّى بِيَ الظُّهْرَ حِينَ زَالَتِ الشَّمْسُ وَكَانَتْ قَدْرَ الشِّرَاكِ وَصَلَّى بِيَ الْعَصْرَ حِينَ كَانَ ظِلُّهُ مِثْلَهُ وَصَلَّى بِيَ - يَعْنِي الْمَغْرِبَ - حِينَ أَفْطَرَ الصَّائِمُ وَصَلَّى بِيَ الْعِشَاءَ حِينَ غَابَ الشَّفَقُ وَصَلَّى بِيَ الْفَجْرَ حِينَ حَرُمَ الطَّعَامُ وَالشَّرَابُ عَلَى الصَّائِمِ فَلَمَّا كَانَ الْغَدُ صَلَّى بِيَ الظُّهْرَ حِينَ كَانَ ظِلُّهُ مِثْلَهُ وَصَلَّى بِيَ الْعَصْرَ حِينَ كَانَ ظِلُّهُ مِثْلَيْهِ وَصَلَّى بِيَ الْمَغْرِبَ حِينَ أَفْطَرَ الصَّائِمُ وَصَلَّى بِيَ الْعِشَاءَ إِلَى ثُلُثِ اللَّيْلِ وَصَلَّى بِيَ الْفَجْرَ فَأَسْفَرَ ثُمَّ الْتَفَتَ إِلَىَّ فَقَالَ يَا مُحَمَّدُ هَذَا وَقْتُ الأَنْبِيَاءِ مِنْ قَبْلِكَ وَالْوَقْتُ مَا بَيْنَ هَذَيْنِ الْوَقْتَيْنِ ‏\"‏ ‏.‏",
+      "text_en": "Narrated Abdullah Ibn Abbas: The Messenger of Allah (ﷺ) said: Gabriel (ﷺ) led me in prayer at the House (i.e. the Ka'bah). He prayed the noon prayer with me when the sun had passed the meridian to the extent of the thong of a sandal; he prayed the afternoon prayer with me when the shadow of everything was as long as itself; he prayed the sunset prayer with me when one who is fasting breaks the fast; he prayed the night prayer with me when the twilight had ended; and he prayed the dawn prayer with me when food and drink become forbidden to one who is keeping the fast. On the following day he prayed the noon prayer with me when his shadow was as long as himself; he prayed the afternoon prayer with me when his shadow was twice as long as himself; he prayed the sunset prayer at the time when one who is fasting breaks the fast; he prayed the night prayer with me when about the third of the night had passed; and he prayed the dawn prayer with me when there was a fair amount of light. Then turning to me he said: Muhammad, this is the time observed by the prophets before you, and the time is anywhere between two times",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Hasan"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:393",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.1418",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "1418",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 8,
+      "narrator": "Kharijah ibn Hudhafah al-Adawi",
+      "text_ar": "حَدَّثَنَا أَبُو الْوَلِيدِ الطَّيَالِسِيُّ، وَقُتَيْبَةُ بْنُ سَعِيدٍ، - الْمَعْنَى - قَالاَ حَدَّثَنَا اللَّيْثُ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ عَبْدِ اللَّهِ بْنِ رَاشِدٍ الزَّوْفِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي مُرَّةَ الزَّوْفِيِّ، عَنْ خَارِجَةَ بْنِ حُذَافَةَ، - قَالَ أَبُو الْوَلِيدِ الْعَدَوِيُّ - قَالَ خَرَجَ عَلَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ إِنَّ اللَّهَ عَزَّ وَجَلَّ قَدْ أَمَدَّكُمْ بِصَلاَةٍ وَهِيَ خَيْرٌ لَكُمْ مِنْ حُمْرِ النَّعَمِ وَهِيَ الْوِتْرُ فَجَعَلَهَا لَكُمْ فِيمَا بَيْنَ الْعِشَاءِ إِلَى طُلُوعِ الْفَجْرِ ‏\"‏ ‏.‏",
+      "text_en": "Narrated Kharijah ibn Hudhafah al-Adawi: The Messenger of Allah (ﷺ) came out to us and said: Allah the Exalted has given you an extra prayer which is better for you then the red camels (i.e. high breed camels). This is the witr which Allah has appointed for you between the night prayer and the daybreak",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Daif"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Daif"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Daif"
+        }
+      ],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/abudawud:1418",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    }
+  ]
+}

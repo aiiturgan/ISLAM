@@ -1,0 +1,439 @@
+{
+ "module": "m10_sahaba",
+ "status_note": "ЧЕРНОВИК-каркас. Подробные разделы биографий = null до работы с Ибн Саад, Ибн Хаджар, Ибн Абд аль-Барр, аз-Захаби. Подтверждены только достоинства через импортированные хадисы.",
+ "notes": [
+  "Тирмизи 3748: перечислены девять, десятый — рассказчик Саид ибн Зайд (по тексту).",
+  "Абу Дауд 4649: в списке «Са'д ибн Малик» — вероятно, Са'д ибн Аби Ваккас (сверить)."
+ ],
+ "biographies": [
+  {
+   "id": "bio.sahaba.1",
+   "name_ru": "Абу Бакр ас-Сиддик",
+   "full_name_draft": "Абдуллах ибн Усман (Абу Кухафа) — уточнить",
+   "origin": "курайш (Бану Тайм) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Первый праведный халиф.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "Спутник Пророка ﷺ в хиджре (9:40 — уточнить по тафсиру).",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.bukhari.3695",
+    "hadith.tirmidhi.3747",
+    "hadith.bukhari.3677"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": "Уточнить полное имя и титул «ас-Сиддик»."
+  },
+  {
+   "id": "bio.sahaba.2",
+   "name_ru": "Умар ибн аль-Хаттаб",
+   "full_name_draft": "Умар ибн аль-Хаттаб аль-Адави",
+   "origin": "курайш (Бану Ади) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Второй праведный халиф.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "Передатчик хадиса о намерениях (Бухари 1).",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.bukhari.3695",
+    "hadith.tirmidhi.3747",
+    "hadith.bukhari.3677"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  },
+  {
+   "id": "bio.sahaba.3",
+   "name_ru": "Усман ибн Аффан",
+   "full_name_draft": "Усман ибн Аффан аль-Умави",
+   "origin": "курайш (Бану Умайя) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Третий праведный халиф.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.bukhari.3695",
+    "hadith.tirmidhi.3747"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": "Бухари 3695: о нём сказано «с бедствием, которое его постигнет» — уточнить перевод по полному тексту."
+  },
+  {
+   "id": "bio.sahaba.4",
+   "name_ru": "Али ибн Абу Талиб",
+   "full_name_draft": "Али ибн Аби Талиб аль-Хашими",
+   "origin": "курайш (Бану Хашим) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Четвёртый праведный халиф.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "Двоюродный брат Пророка ﷺ (уточнить).",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.tirmidhi.3747",
+    "hadith.bukhari.3677"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  },
+  {
+   "id": "bio.sahaba.5",
+   "name_ru": "Тальха ибн Убайдуллах",
+   "full_name_draft": "Тальха ибн Убайдуллах",
+   "origin": "курайш (Бану Тайм) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Входит в десять обещанных Раем.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.tirmidhi.3747",
+    "hadith.abudawud.4649"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  },
+  {
+   "id": "bio.sahaba.6",
+   "name_ru": "Аз-Зубайр ибн аль-Аввам",
+   "full_name_draft": "аз-Зубайр ибн аль-Аввам",
+   "origin": "курайш (Бану Асад) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Входит в десять обещанных Раем.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.tirmidhi.3747",
+    "hadith.abudawud.4649"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  },
+  {
+   "id": "bio.sahaba.7",
+   "name_ru": "Абдуррахман ибн Ауф",
+   "full_name_draft": "Абдуррахман ибн Ауф",
+   "origin": "курайш (Бану Зухра) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Входит в десять обещанных Раем.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "Передатчик хадиса Тирмизи 3747.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.tirmidhi.3747",
+    "hadith.abudawud.4649"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  },
+  {
+   "id": "bio.sahaba.8",
+   "name_ru": "Саад ибн Абу Ваккас",
+   "full_name_draft": "Са'д ибн Малик (Абу Ваккас) — уточнить",
+   "origin": "курайш (Бану Зухра) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Входит в десять обещанных Раем.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "В Абу Дауде 4649 упомянут как «Са'д ибн Малик» (сверить тождество).",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.tirmidhi.3747",
+    "hadith.abudawud.4649"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  },
+  {
+   "id": "bio.sahaba.9",
+   "name_ru": "Саид ибн Зайд",
+   "full_name_draft": "Са'ид ибн Зайд",
+   "origin": "курайш (Бану Ади) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Входит в десять обещанных Раем.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "Передатчик хадисов Абу Дауд 4649 и Тирмизи 3748.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.abudawud.4649",
+    "hadith.tirmidhi.3748"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  },
+  {
+   "id": "bio.sahaba.10",
+   "name_ru": "Абу Убайда ибн аль-Джаррах",
+   "full_name_draft": "Амир ибн Абдуллах ибн аль-Джаррах — уточнить",
+   "origin": "курайш (Бану аль-Харис) — уточнить",
+   "kind": "sahabi",
+   "sections": {
+    "childhood_before_islam": null,
+    "acceptance_of_islam": null,
+    "relation_with_prophet": null,
+    "main_events": null,
+    "qualities": null,
+    "contribution": null
+   },
+   "draft_facts": [
+    {
+     "text": "Входит в десять обещанных Раем.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "confirmed_by_hadith": [
+    "hadith.tirmidhi.3747",
+    "hadith.tirmidhi.3748"
+   ],
+   "sources_required": [
+    "Ибн Саад «Ат-Табакат аль-кубра»",
+    "Ибн Хаджар «Аль-Исаба»",
+    "Ибн Абд аль-Барр «Аль-Истиаб»",
+    "аз-Захаби «Сийар а'лям ан-нубаля»"
+   ],
+   "source_status": "не открыты в сессии",
+   "verification_status": "review_required",
+   "review_notes": null
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Сколько сподвижников названы по имени в Тирмизи 3747?",
+   "options": [
+    "Десять",
+    "Три"
+   ],
+   "correct": 0,
+   "why": "Хадис перечисляет десятерых."
+  },
+  {
+   "q": "Кто передал Тирмизи 3747?",
+   "options": [
+    "Абдуррахман ибн Ауф",
+    "Умар"
+   ],
+   "correct": 0,
+   "why": "Импорт."
+  },
+  {
+   "q": "Тирмизи 3748 передаёт со слов…",
+   "options": [
+    "Саида ибн Зайда",
+    "Али"
+   ],
+   "correct": 0,
+   "why": "Текст."
+  },
+  {
+   "q": "Как оценён Тирмизи 3747?",
+   "options": [
+    "Сахих (Ахмад Шакир, аль-Албани)",
+    "Даиф"
+   ],
+   "correct": 0,
+   "why": "Импорт оценок."
+  },
+  {
+   "q": "Что обязательно для биографий?",
+   "options": [
+    "Источники",
+    "Только пересказ"
+   ],
+   "correct": 0,
+   "why": "Правило HUDA."
+  }
+ ]
+}

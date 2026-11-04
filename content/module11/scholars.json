@@ -1,0 +1,224 @@
+{
+ "module": "m11_scholars",
+ "status_note": "ЧЕРНОВИК-каркас. Даты консенсусные, не проверены. Детальные разделы = null/pending. Цитаты не приписываются.",
+ "imams": [
+  {
+   "id": "bio.imam.1",
+   "name_ru": "Абу Ханифа",
+   "full_name_draft": "ан-Ну'ман ибн Сабит",
+   "school": "ханафитская",
+   "death_year_h_draft": 150,
+   "kind": "imam",
+   "draft_facts": [
+    {
+     "text": "Основатель ханафитского мазхаба.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "Жил в Куфе.",
+     "status": "consensus_unsourced",
+     "source": null
+    },
+    {
+     "text": "Среди главных учеников — Абу Юсуф и Мухаммад аш-Шайбани.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "sections": {
+    "biography": null,
+    "teachers": null,
+    "students": null,
+    "methodology": null,
+    "works": [
+     "«Аль-Фикх аль-акбар» (атрибуция обсуждается — проверить)"
+    ]
+   },
+   "sources_required": [
+    "аз-Захаби «Сийар а'лям ан-нубаля»",
+    "Ибн Халликан «Вафайят аль-аъйан»",
+    "аль-Хатиб аль-Багдади «Тарих Багдад»"
+   ],
+   "verification_status": "review_required"
+  },
+  {
+   "id": "bio.imam.2",
+   "name_ru": "Малик ибн Анас",
+   "full_name_draft": "Малик ибн Анас аль-Асбахи",
+   "school": "маликитская",
+   "death_year_h_draft": 179,
+   "kind": "imam",
+   "draft_facts": [
+    {
+     "text": "Имам Медины; автор «Муватты».",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "sections": {
+    "biography": null,
+    "teachers": null,
+    "students": null,
+    "methodology": null,
+    "works": [
+     "«Аль-Муватта»"
+    ]
+   },
+   "sources_required": [
+    "аз-Захаби «Сийар а'лям ан-нубаля»",
+    "Ибн Халликан «Вафайят аль-аъйан»",
+    "аль-Хатиб аль-Багдади «Тарих Багдад»"
+   ],
+   "verification_status": "review_required"
+  },
+  {
+   "id": "bio.imam.3",
+   "name_ru": "Аш-Шафии",
+   "full_name_draft": "Мухаммад ибн Идрис аш-Шафии",
+   "school": "шафиитская",
+   "death_year_h_draft": 204,
+   "kind": "imam",
+   "draft_facts": [
+    {
+     "text": "Основатель шафиитского мазхаба.",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "sections": {
+    "biography": null,
+    "teachers": null,
+    "students": null,
+    "methodology": null,
+    "works": [
+     "«Ар-Рисаля» (проверить)"
+    ]
+   },
+   "sources_required": [
+    "аз-Захаби «Сийар а'лям ан-нубаля»",
+    "Ибн Халликан «Вафайят аль-аъйан»",
+    "аль-Хатиб аль-Багдади «Тарих Багдад»"
+   ],
+   "verification_status": "review_required"
+  },
+  {
+   "id": "bio.imam.4",
+   "name_ru": "Ахмад ибн Ханбаль",
+   "full_name_draft": "Ахмад ибн Мухаммад ибн Ханбаль аш-Шейбани",
+   "school": "ханбалитская",
+   "death_year_h_draft": 241,
+   "kind": "imam",
+   "draft_facts": [
+    {
+     "text": "Основатель ханбалитского мазхаба; автор «Муснада».",
+     "status": "consensus_unsourced",
+     "source": null
+    }
+   ],
+   "sections": {
+    "biography": null,
+    "teachers": null,
+    "students": null,
+    "methodology": null,
+    "works": [
+     "«Аль-Муснад»"
+    ]
+   },
+   "sources_required": [
+    "аз-Захаби «Сийар а'лям ан-нубаля»",
+    "Ибн Халликан «Вафайят аль-аъйан»",
+    "аль-Хатиб аль-Багдади «Тарих Багдад»"
+   ],
+   "verification_status": "review_required"
+  }
+ ],
+ "abu_hanifa_dossier": {
+  "teachers": {
+   "status": "pending",
+   "note": "Хаммад ибн Аби Сулейман назван в литературе главным учителем — проверить по источнику."
+  },
+  "students": [
+   {
+    "name": "Абу Юсуф (Йакуб ибн Ибрахим)",
+    "death_year_h_draft": 182,
+    "status": "review_required"
+   },
+   {
+    "name": "Мухаммад аш-Шайбани",
+    "death_year_h_draft": 189,
+    "status": "review_required"
+   }
+  ],
+  "methodology": {
+   "sources_of_law": [
+    "Коран",
+    "Сунна",
+    "иджма",
+    "кыяс",
+    "истихсан",
+    "урф"
+   ],
+   "note": "Перечень основ ханафитской усуль проверить по «Усул аш-Шаши» и усуль-книгам; не приписывать Абу Ханифе без ссылки.",
+   "status": "review_required"
+  },
+  "school_development": {
+   "note": "Труды Мухаммада аш-Шайбани (корпус «захир ар-ривайя») — названия и состав проверить.",
+   "status": "review_required"
+  },
+  "classical_books": [
+   "book.quduri.mukhtasar",
+   "book.marghinani.hidaya",
+   "book.kasani.badai",
+   "book.ibn_abidin.radd",
+   "book.shurunbulali.nur_idah"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Кто основатель ханафитского мазхаба?",
+   "options": [
+    "Абу Ханифа",
+    "Малик"
+   ],
+   "correct": 0,
+   "why": "Общая информация."
+  },
+  {
+   "q": "Основатель шафиитского?",
+   "options": [
+    "Аш-Шафии",
+    "Ахмад"
+   ],
+   "correct": 0,
+   "why": "Общая информация."
+  },
+  {
+   "q": "Автор «Муватты»?",
+   "options": [
+    "Малик",
+    "Абу Ханифа"
+   ],
+   "correct": 0,
+   "why": "Общая информация."
+  },
+  {
+   "q": "Ученики Абу Ханифы?",
+   "options": [
+    "Абу Юсуф и аш-Шайбани",
+    "Малик и Ахмад"
+   ],
+   "correct": 0,
+   "why": "Ханафитская традиция."
+  },
+  {
+   "q": "Можно ли приписывать имаму цитаты без источника?",
+   "options": [
+    "Нет",
+    "Да"
+   ],
+   "correct": 0,
+   "why": "Запрет ТЗ."
+  }
+ ]
+}

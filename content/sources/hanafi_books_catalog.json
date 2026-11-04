@@ -1,0 +1,20 @@
+{
+  "_note": "Каталог ханафитских трудов (Этап 1). Даты, издания, URL и страницы НЕ заполнены, пока не проверены по реальному изданию. null = требует проверки. Заполнено только то, что названо в ТЗ.",
+  "books": [
+    {"id":"book.quduri.mukhtasar","title_translit":"Mukhtasar al-Quduri","author":"Ахмад ибн Мухаммад аль-Кудури","genre":"fiqh","madhhab":"hanafi","level":"базовый матн","editions":null,"url":null,"verification_status":"draft"},
+    {"id":"book.marghinani.hidaya","title_translit":"Al-Hidaya","author":"Бурхануддин аль-Маргинани","genre":"fiqh","madhhab":"hanafi","level":"комментарий к Бидайат аль-мубтади, с аргументацией","editions":null,"url":null,"verification_status":"draft"},
+    {"id":"book.kasani.badai","title_translit":"Bada'i as-Sana'i","author":"Аляуддин аль-Касани","genre":"fiqh","madhhab":"hanafi","level":"развёрнутый свод","editions":null,"url":null,"verification_status":"draft"},
+    {"id":"book.ibn_abidin.radd","title_translit":"Radd al-Muhtar (Hashiyat Ibn Abidin)","author":"Ибн Абидин","genre":"fiqh","madhhab":"hanafi","level":"поздний авторитетный хашия; важен для определения принятого мнения","editions":null,"url":null,"verification_status":"draft"},
+    {"id":"book.alamgiri.fatawa","title_translit":"Al-Fatawa al-Hindiyya (Fatawa Alamgiri)","author":"Коллективный труд ханафитских учёных","genre":"fatwa","madhhab":"hanafi","editions":null,"url":null,"verification_status":"draft"},
+    {"id":"book.shurunbulali.nur_idah","title_translit":"Nur al-Idah","author":"Хасан аш-Шурунбулали","genre":"fiqh","madhhab":"hanafi","level":"начальный; подходит для новичков","editions":null,"url":null,"verification_status":"draft"},
+    {"id":"book.shurunbulali.maraqi","title_translit":"Maraqi al-Falah","author":"Хасан аш-Шурунбулали","genre":"fiqh","madhhab":"hanafi","level":"комментарий на Нур аль-Идах","editions":null,"url":null,"verification_status":"draft"},
+    {"id":"book.shashi.usul","title_translit":"Usul ash-Shashi","author":"аш-Шаши (атрибуция требует проверки)","genre":"usul_al_fiqh","madhhab":"hanafi","editions":null,"url":null,"verification_status":"review_required","review_notes":"Авторство в литературе обсуждается; уточнить по изданию."}
+  ],
+  "digital_platforms_to_vet": [
+    {"name":"المكتبة الشاملة (al-Maktaba ash-Shamila)","use":"оригинальные арабские тексты, страницы/тома","check":"конкретное издание, а не просто наличие книги"},
+    {"name":"Sunnah.com","use":"хадисы и нумерация","check":"сверять номер/нумерацию издания и оценку; оценка на сайте указывается с атрибуцией"},
+    {"name":"Quran.com","use":"арабский текст и переводы","check":"имя переводчика, версия текста"},
+    {"name":"Darul Ifta Deoband / Darul Uloom Karachi","use":"современные ханафитские фетвы","check":"имя муфтия, ссылка на ханафитскую книгу в ответе"},
+    {"name":"Askimam","use":"вторичный источник","check":"не использовать как основу без первоисточника"}
+  ]
+}

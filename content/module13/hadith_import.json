@@ -1,0 +1,135 @@
+{
+  "hadiths": [
+    {
+      "id": "hadith.bukhari.24",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "24",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 2,
+      "narrator": "'Abdullah (bin 'Umar)",
+      "text_ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكُ بْنُ أَنَسٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم مَرَّ عَلَى رَجُلٍ مِنَ الأَنْصَارِ وَهُوَ يَعِظُ أَخَاهُ فِي الْحَيَاءِ، فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ دَعْهُ فَإِنَّ الْحَيَاءَ مِنَ الإِيمَانِ ‏\"‏‏.‏",
+      "text_en": "Narrated 'Abdullah (bin 'Umar): Once Allah's Messenger (ﷺ) passed by an Ansari (man) who was admonishing his brother regarding Haya'. On that Allah's Messenger (ﷺ) said, \"Leave him as Haya' is a part of faith.\" (See Hadith)",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:24",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.6064",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "6064",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 78,
+      "narrator": "Abu Huraira",
+      "text_ar": "حَدَّثَنَا بِشْرُ بْنُ مُحَمَّدٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ هَمَّامِ بْنِ مُنَبِّهٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِيَّاكُمْ وَالظَّنَّ، فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ، وَلاَ تَحَسَّسُوا، وَلاَ تَجَسَّسُوا، وَلاَ تَحَاسَدُوا، وَلاَ تَدَابَرُوا، وَلاَ تَبَاغَضُوا، وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا ‏\"‏‏.‏",
+      "text_en": "Narrated Abu Huraira:The Prophet (ﷺ) said, \"Beware of suspicion, for suspicion is the worst of false tales; and do not look for the others' faults and do not spy, and do not be jealous of one another, and do not desert (cut your relation with) one another, and do not hate one another; and O Allah's worshipers! Be brothers (as Allah has ordered you)",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:6064",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.6114",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "6114",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 78,
+      "narrator": "Abu Huraira",
+      "text_ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ ‏\"‏‏.‏",
+      "text_en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:6114",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.6014",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "6014",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 78,
+      "narrator": "`Aisha",
+      "text_ar": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، قَالَ أَخْبَرَنِي أَبُو بَكْرِ بْنُ مُحَمَّدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ ‏\"‏‏.‏",
+      "text_en": "Narrated `Aisha:The Prophet (ﷺ) said \"Gabriel continued to recommend me about treating the neighbors Kindly and politely so much so that I thought he would order me to make them as my heirs",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:6014",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.2079",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "2079",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 34,
+      "narrator": "Hakim bin Hizam",
+      "text_ar": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ صَالِحٍ أَبِي الْخَلِيلِ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ، رَفَعَهُ إِلَى حَكِيمِ بْنِ حِزَامٍ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا ـ أَوْ قَالَ حَتَّى يَتَفَرَّقَا ـ فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا، وَإِنْ كَتَمَا وَكَذَبَا مُحِقَتْ بَرَكَةُ بَيْعِهِمَا ‏\"‏‏.‏",
+      "text_en": "Narrated Hakim bin Hizam:Allah's Messenger (ﷺ) said, \"The seller and the buyer have the right to keep or return goods as long as they have not parted or till they part; and if both the parties spoke the truth and described the defects and qualities (of the goods), then they would be blessed in their transaction, and if they told lies or hid something, then the blessings of their transaction would be lost",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:2079",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.tirmidhi.2317",
+      "collection": "Джами ат-Тирмизи",
+      "collector": "ат-Тирмизи",
+      "hadith_number": "2317",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 36,
+      "narrator": "Abu Hurairah",
+      "text_ar": "حَدَّثَنَا أَحْمَدُ بْنُ نَصْرٍ النَّيْسَابُورِيُّ، وَغَيْرُ، وَاحِدٍ، قَالُوا حَدَّثَنَا أَبُو مُسْهِرٍ، عَنْ إِسْمَاعِيلَ بْنِ عَبْدِ اللَّهِ بْنِ سَمَاعَةَ، عَنِ الأَوْزَاعِيِّ، عَنْ قُرَّةَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مِنْ حُسْنِ إِسْلاَمِ الْمَرْءِ تَرْكُهُ مَا لاَ يَعْنِيهِ ‏\"‏ ‏.‏ قَالَ هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ مِنْ حَدِيثِ أَبِي سَلَمَةَ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏",
+      "text_en": "Abu Hurairah narrated that the Messenger of Allah (s.a.w) said:\"Indeed among the excellence of a person's Islam is that he leaves what does not concern him",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Ahmad Muhammad Shakir",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Bashar Awad Maarouf",
+          "grade": "Hasan"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Daif"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/tirmidhi:2317",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    }
+  ]
+}

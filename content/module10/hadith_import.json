@@ -1,0 +1,161 @@
+{
+  "hadiths": [
+    {
+      "id": "hadith.bukhari.3",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "3",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 1,
+      "narrator": "'Aisha (the mother of the faithful believers)",
+      "text_ar": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّهَا قَالَتْ أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ، فَكَانَ لاَ يَرَى رُؤْيَا إِلاَّ جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ، ثُمَّ حُبِّبَ إِلَيْهِ الْخَلاَءُ، وَكَانَ يَخْلُو بِغَارِ حِرَاءٍ فَيَتَحَنَّثُ فِيهِ ـ وَهُوَ التَّعَبُّدُ ـ اللَّيَالِيَ ذَوَاتِ الْعَدَدِ قَبْلَ أَنْ يَنْزِعَ إِلَى أَهْلِهِ، وَيَتَزَوَّدُ لِذَلِكَ، ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ، فَيَتَزَوَّدُ لِمِثْلِهَا، حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ‏.‏ قَالَ ‏\"‏ مَا أَنَا بِقَارِئٍ ‏\"‏‏.‏ قَالَ ‏\"‏ فَأَخَذَنِي فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ‏.‏ قُلْتُ مَا أَنَا بِقَارِئٍ‏.‏ فَأَخَذَنِي فَغَطَّنِي الثَّانِيَةَ حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ‏.‏ فَقُلْتُ مَا أَنَا بِقَارِئٍ‏.‏ فَأَخَذَنِي فَغَطَّنِي الثَّالِثَةَ، ثُمَّ أَرْسَلَنِي فَقَالَ ‏{‏اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ * خَلَقَ الإِنْسَانَ مِنْ عَلَقٍ * اقْرَأْ وَرَبُّكَ الأَكْرَمُ‏}‏ ‏\"‏‏.‏ فَرَجَعَ بِهَا رَسُولُ اللَّهِ صلى الله عليه وسلم يَرْجُفُ فُؤَادُهُ، فَدَخَلَ عَلَى خَدِيجَةَ بِنْتِ خُوَيْلِدٍ رضى الله عنها فَقَالَ ‏\"‏ زَمِّلُونِي زَمِّلُونِي ‏\"‏‏.‏ فَزَمَّلُوهُ حَتَّى ذَهَبَ عَنْهُ الرَّوْعُ، فَقَالَ لِخَدِيجَةَ وَأَخْبَرَهَا الْخَبَرَ ‏\"‏ لَقَدْ خَشِيتُ عَلَى نَفْسِي ‏\"‏‏.‏ فَقَالَتْ خَدِيجَةُ كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ‏.‏ فَانْطَلَقَتْ بِهِ خَدِيجَةُ حَتَّى أَتَتْ بِهِ وَرَقَةَ بْنَ نَوْفَلِ بْنِ أَسَدِ بْنِ عَبْدِ الْعُزَّى ابْنَ عَمِّ خَدِيجَةَ ـ وَكَانَ امْرَأً تَنَصَّرَ فِي الْجَاهِلِيَّةِ، وَكَانَ يَكْتُبُ الْكِتَابَ الْعِبْرَانِيَّ، فَيَكْتُبُ مِنَ الإِنْجِيلِ بِالْعِبْرَانِيَّةِ مَا شَاءَ اللَّهُ أَنْ يَكْتُبَ، وَكَانَ شَيْخًا كَبِيرًا قَدْ عَمِيَ ـ فَقَالَتْ لَهُ خَدِيجَةُ يَا ابْنَ عَمِّ اسْمَعْ مِنَ ابْنِ أَخِيكَ‏.‏ فَقَالَ لَهُ وَرَقَةُ يَا ابْنَ أَخِي مَاذَا تَرَى فَأَخْبَرَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم خَبَرَ مَا رَأَى‏.‏ فَقَالَ لَهُ وَرَقَةُ هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى صلى الله عليه وسلم يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَوَمُخْرِجِيَّ هُمْ ‏\"‏‏.‏ قَالَ نَعَمْ، لَمْ يَأْتِ رَجُلٌ قَطُّ بِمِثْلِ مَا جِئْتَ بِهِ إِلاَّ عُودِيَ، وَإِنْ يُدْرِكْنِي يَوْمُكَ أَنْصُرْكَ نَصْرًا مُؤَزَّرًا‏.‏ ثُمَّ لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ وَفَتَرَ الْوَحْىُ‏.‏",
+      "text_en": "Narrated 'Aisha (the mother of the faithful believers):The commencement of the Divine Inspiration to Allah's Messenger (ﷺ) was in the form of good dreams which came true like bright daylight, and then the love of seclusion was bestowed upon him. He used to go in seclusion in the cave of Hira where he used to worship (Allah alone) continuously for many days before his desire to see his family. He used to take with him the journey food for the stay and then come back to (his wife) Khadija to take his food likewise again till suddenly the Truth descended upon him while he was in the cave of Hira. The angel came to him and asked him to read. The Prophet (ﷺ) replied, \"I do not know how to read.\" The Prophet (ﷺ) added, \"The angel caught me (forcefully) and pressed me so hard that I could not bear it any more. He then released me and again asked me to read and I replied, 'I do not know how to read.' Thereupon he caught me again and pressed me a second time till I could not bear it any more. He then released me and again asked me to read but again I replied, 'I do not know how to read (or what shall I read)?' Thereupon he caught me for the third time and pressed me, and then released me and said, 'Read in the name of your Lord, who has created (all that exists), created man from a clot. Read! And your Lord is the Most Generous.\" (96.1, 96.2, 96.3) Then Allah's Messenger (ﷺ) returned with the Inspiration and with his heart beating severely. Then he went to Khadija bint Khuwailid and said, \"Cover me! Cover me!\" They covered him till his fear was over and after that he told her everything that had happened and said, \"I fear that something may happen to me.\" Khadija replied, \"Never! By Allah, Allah will never disgrace you. You keep good relations with your kith and kin, help the poor and the destitute, serve your guests generously and assist the deserving calamity-afflicted ones.\" Khadija then accompanied him to her cousin Waraqa bin Naufal bin Asad bin 'Abdul 'Uzza, who, during the pre-Islamic Period became a Christian and used to write the writing with Hebrew letters. He would write from the Gospel in Hebrew as much as Allah wished him to write. He was an old man and had lost his eyesight. Khadija said to Waraqa, \"Listen to the story of your nephew, O my cousin!\" Waraqa asked, \"O my nephew! What have you seen?\" Allah's Messenger (ﷺ) described whatever he had seen. Waraqa said, \"This is the same one who keeps the secrets (angel Gabriel) whom Allah had sent to Moses. I wish I were young and could live up to the time when your people would turn you out.\" Allah's Messenger (ﷺ) asked, \"Will they drive me out?\" Waraqa replied in the affirmative and said, \"Anyone (man) who came with something similar to what you have brought was treated with hostility; and if I should remain alive till the day when you will be turned out then I would support you strongly.\" But after a few days Waraqa died and the Divine Inspiration was also paused for a while",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:3",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.3695",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "3695",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 62,
+      "narrator": "Abu Musa",
+      "text_ar": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ أَبِي عُثْمَانَ، عَنْ أَبِي مُوسَى ـ رضى الله عنه ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم دَخَلَ حَائِطًا وَأَمَرَنِي بِحِفْظِ باب الْحَائِطِ، فَجَاءَ رَجُلٌ يَسْتَأْذِنُ، فَقَالَ ‏\"‏ ائْذَنْ لَهُ وَبَشِّرْهُ بِالْجَنَّةِ ‏\"‏‏.‏ فَإِذَا أَبُو بَكْرٍ، ثُمَّ جَاءَ آخَرُ يَسْتَأْذِنُ فَقَالَ ‏\"‏ ائْذَنْ لَهُ وَبَشِّرْهُ بِالْجَنَّةِ ‏\"‏‏.‏ فَإِذَا عُمَرُ، ثُمَّ جَاءَ آخَرُ يَسْتَأْذِنُ، فَسَكَتَ هُنَيْهَةً ثُمَّ قَالَ ‏\"‏ ائْذَنْ لَهُ وَبَشِّرْهُ بِالْجَنَّةِ عَلَى بَلْوَى سَتُصِيبُهُ ‏\"‏‏.‏ فَإِذَا عُثْمَانُ بْنُ عَفَّانَ‏.‏ قَالَ حَمَّادٌ وَحَدَّثَنَا عَاصِمٌ الأَحْوَلُ، وَعَلِيُّ بْنُ الْحَكَمِ، سَمِعَا أَبَا عُثْمَانَ، يُحَدِّثُ عَنْ أَبِي مُوسَى، بِنَحْوِهِ، وَزَادَ فِيهِ عَاصِمٌ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ قَاعِدًا فِي مَكَانٍ فِيهِ مَاءٌ، قَدِ انْكَشَفَتْ عَنْ رُكْبَتَيْهِ أَوْ رُكْبَتِهِ، فَلَمَّا دَخَلَ عُثْمَانُ غَطَّاهَا‏.‏",
+      "text_en": "Narrated Abu Musa:The Prophet (ﷺ) entered a garden and ordered me to guard its gate. A man came and asked permission to enter. The Prophet (ﷺ) said, \"Admit him and give him the glad tidings of entering Paradise.\" Behold! It was Abu Bakr. Another man came and asked the permission to enter. The Prophet (ﷺ) said, \"Admit him and give him the glad tidings of entering Paradise.\" Behold! It was `Umar. Then another man came, asking the permission to enter. The Prophet (ﷺ) kept silent for a short while and then said, \"Admit him and give him the glad tidings of entering Paradise with a calamity which will befall him.\" Behold! It was `Uthman bin `Affan. `Asim, in another narration, said that the Prophet (ﷺ) was sitting in a place where there was water, and he was uncovering both his knees or his knee, and when `Uthman entered, he covered them (or it)",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:3695",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.3677",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "3677",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 62,
+      "narrator": "Ibn `Abbas",
+      "text_ar": "حَدَّثَنِي الْوَلِيدُ بْنُ صَالِحٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا عُمَرُ بْنُ سَعِيدِ بْنِ أَبِي الْحُسَيْنِ الْمَكِّيُّ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ إِنِّي لَوَاقِفٌ فِي قَوْمٍ، فَدَعَوُا اللَّهَ لِعُمَرَ بْنِ الْخَطَّابِ وَقَدْ وُضِعَ عَلَى سَرِيرِهِ، إِذَا رَجُلٌ مِنْ خَلْفِي قَدْ وَضَعَ مِرْفَقَهُ عَلَى مَنْكِبِي، يَقُولُ رَحِمَكَ اللَّهُ، إِنْ كُنْتُ لأَرْجُو أَنْ يَجْعَلَكَ اللَّهُ مَعَ صَاحِبَيْكَ، لأَنِّي كَثِيرًا مِمَّا كُنْتُ أَسْمَعُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ كُنْتُ وَأَبُو بَكْرٍ وَعُمَرُ، وَفَعَلْتُ وَأَبُو بَكْرٍ وَعُمَرُ، وَانْطَلَقْتُ وَأَبُو بَكْرٍ وَعُمَرُ‏.‏ فَإِنْ كُنْتُ لأَرْجُو أَنْ يَجْعَلَكَ اللَّهُ مَعَهُمَا‏.‏ فَالْتَفَتُّ فَإِذَا هُوَ عَلِيُّ بْنُ أَبِي طَالِبٍ‏.‏",
+      "text_en": "Narrated Ibn `Abbas:While I was standing amongst the people who were invoking Allah for `Umar bin Al-Khattab who was lying (dead) on his bed, a man behind me rested his elbows on my shoulder and said, \"(O `Umar!) May Allah bestow His Mercy on you. I always hoped that Allah will keep you with your two companions, for I often heard Allah's Messenger (ﷺ) saying, \"I, Abu Bakr and `Umar were (somewhere). I, Abu Bakr and `Umar did (something). I, Abu Bakr and `Umar set out.' So I hoped that Allah will keep you with both of them.\" I turned back to see that the speaker was `Ali bin Abi Talib",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:3677",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.tirmidhi.3747",
+      "collection": "Джами ат-Тирмизи",
+      "collector": "ат-Тирмизи",
+      "hadith_number": "3747",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 49,
+      "narrator": "'Abdur-Rahman bin 'Awf",
+      "text_ar": "حَدَّثَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حُمَيْدٍ، عَنْ أَبِيهِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَبُو بَكْرٍ فِي الْجَنَّةِ وَعُمَرُ فِي الْجَنَّةِ وَعُثْمَانُ فِي الْجَنَّةِ وَعَلِيٌّ فِي الْجَنَّةِ وَطَلْحَةُ فِي الْجَنَّةِ وَالزُّبَيْرُ فِي الْجَنَّةِ وَعَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ فِي الْجَنَّةِ وَسَعْدٌ فِي الْجَنَّةِ وَسَعِيدٌ فِي الْجَنَّةِ وَأَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ فِي الْجَنَّةِ ‏\"‏ ‏.‏ أَخْبَرَنَا أَبُو مُصْعَبٍ، قِرَاءَةً عَنْ عَبْدِ الْعَزِيزِ بْنِ مُحَمَّدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حُمَيْدٍ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ وَلَمْ يَذْكُرْ فِيهِ عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ ‏.‏ قَالَ وَقَدْ رُوِيَ هَذَا الْحَدِيثُ عَنْ عَبْدِ الرَّحْمَنِ بْنِ حُمَيْدٍ عَنْ أَبِيهِ عَنْ سَعِيدِ بْنِ زَيْدٍ عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَ هَذَا وَهَذَا أَصَحُّ مِنَ الْحَدِيثِ الأَوَّلِ ‏.‏",
+      "text_en": "Narrated 'Abdur-Rahman bin 'Awf:that the Messenger of Allah (ﷺ) said: \"Abu Bakr is in Paradise, 'Umar is in Paradise, 'Uthman is in Paradise, 'Ali is in Paradise, Talhah is in Paradise, Az-Zubair is in Paradise, 'Abdur-Rahman bin 'Awf is in Paradise, Sa'd bin Abi Waqqas is in Paradise, Sa'eed bin Zaid is in Paradise, and Abu 'Ubaidah bin Al-Jarrah is in Paradise",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Ahmad Muhammad Shakir",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Sahih"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/tirmidhi:3747",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.4649",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "4649",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 42,
+      "narrator": "Sa'id ibn Zayd",
+      "text_ar": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ النَّمَرِيُّ، حَدَّثَنَا شُعْبَةُ، عَنِ الْحُرِّ بْنِ الصَّيَّاحِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الأَخْنَسِ، أَنَّهُ كَانَ فِي الْمَسْجِدِ فَذَكَرَ رَجُلٌ عَلِيًّا عَلَيْهِ السَّلاَمُ فَقَامَ سَعِيدُ بْنُ زَيْدٍ فَقَالَ أَشْهَدُ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم أَنِّي سَمِعْتُهُ وَهُوَ يَقُولُ ‏ \"‏ عَشْرَةٌ فِي الْجَنَّةِ النَّبِيُّ فِي الْجَنَّةِ وَأَبُو بَكْرٍ فِي الْجَنَّةِ وَعُمَرُ فِي الْجَنَّةِ وَعُثْمَانُ فِي الْجَنَّةِ وَعَلِيٌّ فِي الْجَنَّةِ وَطَلْحَةُ فِي الْجَنَّةِ وَالزُّبَيْرُ بْنُ الْعَوَّامِ فِي الْجَنَّةِ وَسَعْدُ بْنُ مَالِكٍ فِي الْجَنَّةِ وَعَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ فِي الْجَنَّةِ ‏\"‏ ‏.‏ وَلَوْ شِئْتَ لَسَمَّيْتُ الْعَاشِرَ ‏.‏ قَالَ فَقَالُوا مَنْ هُوَ فَسَكَتَ قَالَ فَقَالُوا مَنْ هُوَ فَقَالَ هُوَ سَعِيدُ بْنُ زَيْدٍ ‏.‏",
+      "text_en": "Narrated Sa'id ibn Zayd: AbdurRahman ibn al-Akhnas said that when he was in the mosque, a man mentioned Ali (may Allah be pleased with him). So Sa'id ibn Zayd got up and said: I bear witness to the Messenger of Allah (ﷺ) that I heard him say: Ten persons will go to Paradise: The Prophet (ﷺ) will go to Paradise, AbuBakr will go to Paradise, Umar will go to Paradise, Uthman will go to Paradise, Ali will go to Paradise, Talhah will go to Paradise: az-Zubayr ibn al-Awwam will go to paradise, Sa'd ibn Malik will go to Paradise, and AbdurRahman ibn Awf will go to Paradise. If I wish, I can mention the tenth. The People asked: Who is he: So he kept silence. The again asked: Who is he: He replied: He is Sa'id ibn Zayd",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Hasan"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:4649",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.tirmidhi.3748",
+      "collection": "Джами ат-Тирмизи",
+      "collector": "ат-Тирмизи",
+      "hadith_number": "3748",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 49,
+      "narrator": "'Abdur-Rahman bin Humaid",
+      "text_ar": "حَدَّثَنَا صَالِحُ بْنُ مِسْمَارٍ الْمَرْوَزِيُّ، قَالَ حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، عَنْ مُوسَى بْنِ يَعْقُوبَ، عَنْ عُمَرَ بْنِ سَعِيدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حُمَيْدٍ، عَنْ أَبِيهِ، أَنَّ سَعِيدَ بْنَ زَيْدٍ، حَدَّثَهُ فِي، نَفَرٍ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ عَشَرَةٌ فِي الْجَنَّةِ أَبُو بَكْرٍ فِي الْجَنَّةِ وَعُمَرُ فِي الْجَنَّةِ وَعُثْمَانُ وَعَلِيٌّ وَالزُّبَيْرُ وَطَلْحَةُ وَعَبْدُ الرَّحْمَنِ وَأَبُو عُبَيْدَةَ وَسَعْدُ بْنُ أَبِي وَقَّاصٍ ‏\"‏ ‏.‏ قَالَ فَعَدَّ هَؤُلاَءِ التِّسْعَةَ وَسَكَتَ عَنِ الْعَاشِرِ فَقَالَ الْقَوْمُ نَنْشُدُكَ اللَّهَ يَا أَبَا الأَعْوَرِ مَنِ الْعَاشِرُ قَالَ نَشَدْتُمُونِي بِاللَّهِ أَبُو الأَعْوَرِ فِي الْجَنَّةِ ‏.‏أَبُو الأَعْوَرِ هُوَ سَعِيدُ بْنُ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ ‏.‏ وَسَمِعْتُ مُحَمَّدًا يَقُولُ هُوَ أَصَحُّ مِنَ الْحَدِيثِ الأَوَّلِ ‏.‏",
+      "text_en": "Narrated 'Abdur-Rahman bin Humaid:from his father, that Sa'eed bin Zaid reported to him, while in a group of people, that the Messenger of Allah (ﷺ) said: \"Ten are in Paradise: Abu Bakr is in Paradise, 'Umar is in Paradise. 'Ali and 'Uthman are in Paradise. Az-Zubair and Talhah, 'Abdur-Rahman, Abu 'Ubaidah and Sa'd bin Abi Waqqas\" - He said: \"So he counted these nine and was silent concerning the tenth - so the people said: 'We implore you by Allah, O Abu Al-A'war, who is the tenth?' He said: 'You have implored me by Allah. Abu Al-A'war is in Paradise.'\" [Abu 'Eisa] said: [Abu Al-A'war] he is Sa'eed bin Zaid bin 'Amr bin Nufail. I heard Muhammad saying: \"It is more correct than the first Hadith",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Ahmad Muhammad Shakir",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Sahih"
+        }
+      ],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/tirmidhi:3748",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    }
+  ]
+}

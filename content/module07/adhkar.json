@@ -1,0 +1,69 @@
+{
+ "adhkar": [
+  {
+   "id": "adhkar.morning.1",
+   "category": "Утренние азкары",
+   "dua_ids": [
+    "dua.morning_evening.1",
+    "dua.morning_evening.2",
+    "dua.morning_evening.3",
+    "dua.forgiveness.1"
+   ],
+   "repetitions": {
+    "dua.morning_evening.3": 3
+   },
+   "repetitions_source": "в тексте Тирмизи 3388",
+   "note": "Для остальных количество не указано в источнике — не добавлять."
+  },
+  {
+   "id": "adhkar.evening.1",
+   "category": "Вечерние азкары",
+   "dua_ids": [
+    "dua.morning_evening.1",
+    "dua.morning_evening.2",
+    "dua.morning_evening.3",
+    "dua.forgiveness.1"
+   ],
+   "repetitions": {
+    "dua.morning_evening.3": 3
+   },
+   "repetitions_source": "в тексте Тирмизи 3388"
+  },
+  {
+   "id": "adhkar.sleep.1",
+   "category": "Перед сном",
+   "dua_ids": [
+    "dua.sleep.1"
+   ],
+   "repetitions": {}
+  },
+  {
+   "id": "adhkar.waking.1",
+   "category": "После пробуждения",
+   "dua_ids": [
+    "dua.waking.1"
+   ],
+   "repetitions": {}
+  },
+  {
+   "id": "adhkar.day.1",
+   "category": "В течение дня",
+   "dua_ids": [
+    "dua.leaving_home.1",
+    "dua.before_meal.1",
+    "dua.after_meal.1",
+    "dua.anxiety.1",
+    "dua.rain.1",
+    "dua.mosque_enter.1"
+   ],
+   "repetitions": {}
+  },
+  {
+   "id": "adhkar.after_prayer.1",
+   "category": "После обязательных молитв",
+   "dua_ids": [],
+   "status": "pending",
+   "note": "Источники не подобраны (потребуется Муслим/Бухари с проверкой)."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "_note": "Шаблоны карточек. Значения в угловых скобках — подсказки; реальные поля заполняются только проверенными данными, иначе null.",
+  "hadith_card": {
+    "id": "hadith.<collection>.<number>",
+    "text_ar": null, "text_ru": null,
+    "narrator": null, "collector": null,
+    "collection": null, "hadith_number": null, "numbering_edition": null,
+    "book_name": null, "chapter": null,
+    "grade": null, "grade_authority": null, "grade_source_id": null, "grade_disagreement": null,
+    "source_url": null,
+    "verification_status": "draft"
+  },
+  "fiqh_ruling_card": {
+    "id": "fiqh.<topic>.<n>",
+    "topic": null, "madhhab": "hanafi", "ruling_type": null,
+    "attribution": "unattributed",
+    "ruling_text": null,
+    "scholar_name": null, "book_title": null, "volume": null, "page": null, "chapter": null,
+    "evidence_type": "not_stated_in_source",
+    "evidence_reference": null,
+    "hadith_narrator": null, "hadith_collector": null, "hadith_number": null, "hadith_grade": null, "grade_authority": null,
+    "other_madhhab_positions": [],
+    "source_url": null,
+    "verification_status": "draft",
+    "review_notes": null
+  },
+  "quran_verse_card": {
+    "surah_number": null, "surah_name": null, "ayah": null,
+    "text_ar": null, "translation_ru": null, "translator": null,
+    "tafsir": null, "tafsir_source": null, "source_url": null
+  },
+  "dua_card": {
+    "category": null, "text_ar": null, "transliteration": null, "translation_ru": null,
+    "source": null, "narrator": null, "hadith_number": null, "grade": null,
+    "when_to_recite": null, "confirmed_virtue": null, "repetitions": null
+  },
+  "lesson": {
+    "id": "lesson.<module>.<n>",
+    "title": null, "audience": null, "learning_goal": null,
+    "simple_explanation": null, "step_by_step": [],
+    "hanafi_ruling_ids": [], "takeaways": [],
+    "quran_refs": [], "hadith_ids": [], "scholar_book_refs": [],
+    "common_mistakes": [], "practice_task": null,
+    "quiz": [ { "question": null, "options": [], "correct": null, "explanation": null } ],
+    "further_reading": [],
+    "verification_status": "draft"
+  }
+}

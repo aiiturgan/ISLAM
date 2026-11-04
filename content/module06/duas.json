@@ -1,0 +1,811 @@
+{
+ "_note": "Карточки дуа. Арабский текст для хадисных дуа не заполнен вручную (см. hadith_import.json). Количество повторений и награды указаны только если они есть в тексте источника.",
+ "duas": [
+  {
+   "id": "dua.waking.1",
+   "category": "После пробуждения",
+   "when_to_recite": "После пробуждения от сна",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.bukhari.6312",
+   "collection": "Сахих аль-Бухари",
+   "collector": "аль-Бухари",
+   "hadith_number": "6312",
+   "narrator": "Хузайфа",
+   "grades": [],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/bukhari:6312",
+   "grade_note": "Сборник аль-Бухари; оценка сборника — подтвердить источником и указать оценщика."
+  },
+  {
+   "id": "dua.sleep.1",
+   "category": "Перед сном",
+   "when_to_recite": "Перед сном",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.bukhari.6324",
+   "collection": "Сахих аль-Бухари",
+   "collector": "аль-Бухари",
+   "hadith_number": "6324",
+   "narrator": "Хузайфа",
+   "grades": [],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/bukhari:6324",
+   "grade_note": "Сборник аль-Бухари; оценка сборника — подтвердить источником и указать оценщика."
+  },
+  {
+   "id": "dua.forgiveness.1",
+   "category": "Просьба о прощении (Саййид аль-истигфар)",
+   "when_to_recite": "Утром и вечером",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": "В тексте хадиса сказано: кто произнёс днём с твёрдой верой и умер до вечера — будет из обитателей Рая; так же ночью (формулировка — по полному тексту).",
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.bukhari.6306",
+   "collection": "Сахих аль-Бухари",
+   "collector": "аль-Бухари",
+   "hadith_number": "6306",
+   "narrator": "Shaddad bin Aus",
+   "grades": [],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/bukhari:6306",
+   "grade_note": "Сборник аль-Бухари; оценка сборника — подтвердить источником и указать оценщика."
+  },
+  {
+   "id": "dua.toilet.1",
+   "category": "При входе в туалет",
+   "when_to_recite": "Перед входом",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.bukhari.142",
+   "collection": "Сахих аль-Бухари",
+   "collector": "аль-Бухари",
+   "hadith_number": "142",
+   "narrator": "Anas",
+   "grades": [],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/bukhari:142",
+   "grade_note": "Сборник аль-Бухари; оценка сборника — подтвердить источником и указать оценщика."
+  },
+  {
+   "id": "dua.rain.1",
+   "category": "При дожде",
+   "when_to_recite": "Когда видит дождь",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.bukhari.1032",
+   "collection": "Сахих аль-Бухари",
+   "collector": "аль-Бухари",
+   "hadith_number": "1032",
+   "narrator": "Aisha",
+   "grades": [],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/bukhari:1032",
+   "grade_note": "Сборник аль-Бухари; оценка сборника — подтвердить источником и указать оценщика."
+  },
+  {
+   "id": "dua.anxiety.1",
+   "category": "При тревоге и беспокойстве",
+   "when_to_recite": "При тревоге и печали",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.bukhari.6369",
+   "collection": "Сахих аль-Бухари",
+   "collector": "аль-Бухари",
+   "hadith_number": "6369",
+   "narrator": "Anas bin Malik",
+   "grades": [],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/bukhari:6369",
+   "grade_note": "Сборник аль-Бухари; оценка сборника — подтвердить источником и указать оценщика."
+  },
+  {
+   "id": "dua.illness.1",
+   "category": "При болезни",
+   "when_to_recite": "При посещении больного / по болезни",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.bukhari.5675",
+   "collection": "Сахих аль-Бухари",
+   "collector": "аль-Бухари",
+   "hadith_number": "5675",
+   "narrator": "`Aisha",
+   "grades": [],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/bukhari:5675",
+   "grade_note": "Сборник аль-Бухари; оценка сборника — подтвердить источником и указать оценщика."
+  },
+  {
+   "id": "dua.leaving_home.1",
+   "category": "При выходе из дома",
+   "when_to_recite": "При выходе из дома",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": "В тексте хадиса сказано, что говорящему сообщают: «Ты направлен, защищён и охранён», и шайтаны отдаляются.",
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.abudawud.5095",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "5095",
+   "narrator": "Anas ibn Malik",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Hasan"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/abudawud:5095"
+  },
+  {
+   "id": "dua.before_meal.1",
+   "category": "Перед едой",
+   "when_to_recite": "Перед едой; при забывчивости — в середине",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.abudawud.3767",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "3767",
+   "narrator": "Aisha, Ummul Mu'minin",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Shuaib Al Arnaut",
+     "grade": "Sahih Lighairihi"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/abudawud:3767"
+  },
+  {
+   "id": "dua.after_meal.1",
+   "category": "После еды",
+   "when_to_recite": "После еды",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": "В тексте хадиса сказано, что прежние грехи говорящего будут прощены (оценки: хасан по аль-Албани, Ахмаду Шакиру, Башшару Аввад, Зубайру Али Заи).",
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Передатчик — Муаз ибн Анас. Другая версия (Абу Дауд 3850, Абу Саид) оценена всеми четырьмя оценщиками как слабая — не использовать.",
+   "source_id": "hadith.tirmidhi.3458",
+   "collection": "Джами ат-Тирмизи",
+   "collector": "ат-Тирмизи",
+   "hadith_number": "3458",
+   "narrator": "Муаз ибн Анас (передаёт его сын Сахль) — сверить",
+   "grades": [
+    {
+     "authority": "Ahmad Muhammad Shakir",
+     "grade": "Hasan"
+    },
+    {
+     "authority": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "authority": "Bashar Awad Maarouf",
+     "grade": "Hasan"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/tirmidhi:3458"
+  },
+  {
+   "id": "dua.after_meal.2",
+   "category": "После еды (слабая версия — не использовать как основу)",
+   "when_to_recite": "—",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Все оценщики в импорте: даиф. Показывать только как пример слабого предания.",
+   "source_id": "hadith.abudawud.3850",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "3850",
+   "narrator": "AbuSa'id al-Khudri",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Daif"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Daif"
+    },
+    {
+     "authority": "Shuaib Al Arnaut",
+     "grade": "Daif"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "grade_disagreement": false,
+   "source_url": "https://sunnah.com/abudawud:3850"
+  },
+  {
+   "id": "dua.morning_evening.1",
+   "category": "Утренние и вечерние",
+   "when_to_recite": "Утром и вечером",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.abudawud.5074",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "5074",
+   "narrator": "Abdullah ibn Umar",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Shuaib Al Arnaut",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/abudawud:5074"
+  },
+  {
+   "id": "dua.morning_evening.2",
+   "category": "Утренние и вечерние",
+   "when_to_recite": "Утром (и вечером — согласно тексту)",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.abudawud.5068",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "5068",
+   "narrator": "AbuHurayrah",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Shuaib Al Arnaut",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/abudawud:5068"
+  },
+  {
+   "id": "dua.morning_evening.3",
+   "category": "Защита (утро и вечер)",
+   "when_to_recite": "Утром и вечером",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": "В тексте хадиса: при произнесении трижды утром и вечером «ничто не повредит» (формулировка — по полному тексту).",
+   "repetitions": 3,
+   "repetitions_source": "в тексте хадиса",
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.tirmidhi.3388",
+   "collection": "Джами ат-Тирмизи",
+   "collector": "ат-Тирмизи",
+   "hadith_number": "3388",
+   "narrator": "Усман ибн Аффан (передаёт Абан ибн Усман) — сверить",
+   "grades": [
+    {
+     "authority": "Ahmad Muhammad Shakir",
+     "grade": "Hasan Sahih"
+    },
+    {
+     "authority": "Al-Albani",
+     "grade": "Hasan Sahih"
+    },
+    {
+     "authority": "Bashar Awad Maarouf",
+     "grade": "Hasan Sahih"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/tirmidhi:3388"
+  },
+  {
+   "id": "dua.mosque_enter.1",
+   "category": "При входе в мечеть",
+   "when_to_recite": "Входя в мечеть",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Оценки в импорте расходятся (аль-Албани: сахих лиграйхи; Заи: даиф). Показывать расхождение.",
+   "source_id": "hadith.ibnmajah.771",
+   "collection": "Сунан Ибн Маджа",
+   "collector": "Ибн Маджа",
+   "hadith_number": "771",
+   "narrator": "Фатима, дочь Пророка ﷺ — сверить",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Muhammad Fouad Abd al-Baqi",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Shuaib Al Arnaut",
+     "grade": "Sahih Lighairihi"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/ibnmajah:771"
+  },
+  {
+   "id": "dua.mosque_enter.2",
+   "category": "При входе в мечеть (защита)",
+   "when_to_recite": "Входя в мечеть",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": "В тексте сказано, что шайтан говорит: «Он защищён от меня на весь день».",
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.abudawud.466",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "466",
+   "narrator": "требует уточнения по полному иснаду (в импорте: Укба ибн Муслим — табиин)",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/abudawud:466"
+  },
+  {
+   "id": "dua.hardship.1",
+   "category": "При трудностях",
+   "when_to_recite": "В беде",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Арабский текст дуа не извлечён из полного текста хадиса (содержит иснад) — выделить вручную по источнику; транслитерация и русский перевод — из проверенного издания.",
+   "source_id": "hadith.abudawud.1525",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "1525",
+   "narrator": "Asma' daughter of Umays",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Shuaib Al Arnaut",
+     "grade": "Sahih"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/abudawud:1525"
+  },
+  {
+   "id": "dua.health.1",
+   "category": "О здоровье",
+   "when_to_recite": "Утром",
+   "kind": "hadith",
+   "text_ar": null,
+   "transliteration": null,
+   "translation_ru": null,
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Оценки расходятся: Альбани — хасан иснад; Заи — даиф.",
+   "source_id": "hadith.abudawud.5090",
+   "collection": "Сунан Абу Дауд",
+   "collector": "Абу Дауд",
+   "hadith_number": "5090",
+   "narrator": "AbuBakrah",
+   "grades": [
+    {
+     "authority": "Al-Albani",
+     "grade": "Hasan Isnaad"
+    },
+    {
+     "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Hasan Isnaad"
+    },
+    {
+     "authority": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "grade_disagreement": true,
+   "source_url": "https://sunnah.com/abudawud:5090"
+  },
+  {
+   "id": "dua.quran.good.1",
+   "category": "Для благого удела (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "وَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ",
+   "transliteration": null,
+   "translation_ru": "Но среди них есть такие, которые говорят: «Господь наш! Одари нас добром в этом мире и добром в Последней жизни и защити нас от мучений в Огне».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.2.201",
+   "quran_verse_id": "q.2.201",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/2/201",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.forgive.1",
+   "category": "Просьба о прощении (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "transliteration": null,
+   "translation_ru": "Аллах не возлагает на человека сверх его возможностей. Ему достанется то, что он приобрел, и против него будет то, что он приобрел. Господь наш! Не наказывай нас, если мы позабыли или ошиблись. Господь наш! Не возлагай на нас бремя, которое Ты возложил на наших предшественников. Господь наш! Не обременяй нас тем, что нам не под силу. Будь снисходителен к нам! Прости нас и помилуй! Ты - наш Покровитель. Помоги же нам одержать верх над неверующими людьми.",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.2.286",
+   "quran_verse_id": "q.2.286",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/2/286",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.heart.1",
+   "category": "Твёрдость сердца (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+   "transliteration": null,
+   "translation_ru": "Господь наш! Не уклоняй наши сердца в сторону после того, как Ты наставил нас на прямой путь, и даруй нам милость от Себя, ведь Ты - Дарующий!",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.3.8",
+   "quran_verse_id": "q.3.8",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/3/8",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.forgive.2",
+   "category": "Просьба о прощении (Адам и Хавва)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ",
+   "transliteration": null,
+   "translation_ru": "Они сказали: «Господь наш! Мы поступили несправедливо по отношению к себе, и если Ты не простишь нас и не смилостивишься над нами, то мы непременно окажемся одними из потерпевших урон».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.7.23",
+   "quran_verse_id": "q.7.23",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/7/23",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.family.1",
+   "category": "Для семьи и потомства (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ",
+   "transliteration": null,
+   "translation_ru": "Господи! Включи меня и часть моего потомства в число тех, кто совершает намаз. Господь наш! Прими мою мольбу.",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.14.40",
+   "quran_verse_id": "q.14.40",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/14/40",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.parents.1",
+   "category": "За родителей (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
+   "transliteration": null,
+   "translation_ru": "Господь наш! Прости меня, моих родителей и верующих в тот день, когда будет представлен счет».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.14.41",
+   "quran_verse_id": "q.14.41",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/14/41",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.parents.2",
+   "category": "За родителей (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+   "transliteration": null,
+   "translation_ru": "Склони пред ними крыло смирения по милосердию своему и говори: «Господи! Помилуй их, ведь они растили меня ребенком».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.17.24",
+   "quran_verse_id": "q.17.24",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/17/24",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.ease.1",
+   "category": "Облегчение дела (из Корана)",
+   "when_to_recite": "Перед важным делом",
+   "kind": "quran",
+   "text_ar": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+   "transliteration": null,
+   "translation_ru": "Муса (Моисей) сказал: «Господи! Раскрой для меня мою грудь!",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.20.25",
+   "quran_verse_id": "q.20.25",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/20/25",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.knowledge.1",
+   "category": "Для знаний (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+   "transliteration": null,
+   "translation_ru": "Превыше всего Аллах, Истинный Царь! Не торопись читать Коран, пока ниспослание откровения тебе не будет завершено, и говори: «Господи! Приумножь мои знания».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.20.114",
+   "quran_verse_id": "q.20.114",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/20/114",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.hardship.1",
+   "category": "При трудностях (Юнус)",
+   "when_to_recite": "В беде",
+   "kind": "quran",
+   "text_ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+   "transliteration": null,
+   "translation_ru": "Помяни также человека в рыбе (Иунуса), который ушел в гневе и подумал, что Мы не справимся с ним. Он воззвал из мрака: «Нет божества, кроме Тебя! Пречист Ты! Воистину, я был одним из беззаконников!».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.21.87",
+   "quran_verse_id": "q.21.87",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/21/87",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.family.2",
+   "category": "Для семьи (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعْيُنٍ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+   "transliteration": null,
+   "translation_ru": "Они говорят: «Господь наш! Даруй нам отраду глаз в наших супругах и потомках и сделай нас образцом для богобоязненных».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.25.74",
+   "quran_verse_id": "q.25.74",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/25/74",
+   "grades": null
+  },
+  {
+   "id": "dua.quran.mercy.1",
+   "category": "Прощение и милость (из Корана)",
+   "when_to_recite": "Любое время",
+   "kind": "quran",
+   "text_ar": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+   "transliteration": null,
+   "translation_ru": "Скажи: «Господи, прости и помилуй, ведь Ты - Наилучший из милосердных!».",
+   "confirmed_virtue": null,
+   "repetitions": null,
+   "repetitions_source": null,
+   "verification_status": "review_required",
+   "review_notes": "Аят Корана; перевод и арабский текст из Quran.com (Кулиев).",
+   "source_id": "q.23.118",
+   "quran_verse_id": "q.23.118",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/23/118",
+   "grades": null
+  }
+ ]
+}

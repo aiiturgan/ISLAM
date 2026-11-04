@@ -1,0 +1,521 @@
+{
+  "hadiths": [
+    {
+      "id": "hadith.bukhari.6312",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "6312",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 80,
+      "narrator": "Hudhaifa",
+      "text_ar": "حَدَّثَنَا قَبِيصَةُ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَوَى إِلَى فِرَاشِهِ قَالَ ‏\"‏ بِاسْمِكَ أَمُوتُ وَأَحْيَا ‏\"‏‏.‏ وَإِذَا قَامَ قَالَ ‏\"‏ الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ ‏\"‏‏.‏ تُنْشِرُهَا: تُخْرِجُهَا",
+      "text_en": "Narrated Hudhaifa:When the Prophet (ﷺ) went to bed, he would say: \"Bismika amutu wa ahya.\" and when he got up he would say:\" Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:6312",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.6324",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "6324",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 80,
+      "narrator": "Hudhaifa",
+      "text_ar": "حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَرَادَ أَنْ يَنَامَ قَالَ ‏\"‏ بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا ‏\"‏‏.‏ وَإِذَا اسْتَيْقَظَ مِنْ مَنَامِهِ قَالَ ‏\"‏ الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ ‏\"‏‏.‏",
+      "text_en": "Narrated Hudhaifa:Whenever the Prophet (ﷺ) intended to go to bed, he would recite: \"Bismika Allahumma amutu wa ahya (With Your name, O Allah, I die and I live).\" And when he woke up from his sleep, he would say: \"Al-hamdu lil-lahil-ladhi ahyana ba'da ma amatana; wa ilaihi an-nushur (All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:6324",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.6306",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "6306",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 80,
+      "narrator": "Shaddad bin Aus",
+      "text_ar": "حَدَّثَنَا أَبُو مَعْمَرٍ، حَدَّثَنَا عَبْدُ الْوَارِثِ، حَدَّثَنَا الْحُسَيْنُ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، عَنْ بُشَيْرِ بْنِ كَعْبٍ الْعَدَوِيِّ، قَالَ حَدَّثَنِي شَدَّادُ بْنُ أَوْسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ سَيِّدُ الاِسْتِغْفَارِ أَنْ تَقُولَ اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ ‏\"‏‏.‏ قَالَ ‏\"‏ وَمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الْجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهْوَ مُوقِنٌ بِهَا، فَمَاتَ قَبْلَ أَنْ يُصْبِحَ، فَهْوَ مِنْ أَهْلِ الْجَنَّةِ ‏\"‏‏.‏",
+      "text_en": "Narrated Shaddad bin Aus:The Prophet (ﷺ) said \"The most superior way of asking for forgiveness from Allah is: 'Allahumma anta Rabbi la ilaha illa anta, Khalaqtani wa ana `Abduka, wa ana `ala `ahdika wa wa`dika mastata`tu, A`udhu bika min Sharri ma sana`tu, abu'u Laka bini`matika `alaiya, wa abu'u laka bidhanbi faghfir lee fa innahu la yaghfiru adhdhunuba illa anta.\" The Prophet (ﷺ) added. \"If somebody recites it during the day with firm faith in it, and dies on the same day before the evening, he will be from the people of Paradise; and if somebody recites it at night with firm faith in it, and dies before the morning, he will be from the people of Paradise",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:6306",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.142",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "142",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 4,
+      "narrator": "Anas",
+      "text_ar": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، قَالَ سَمِعْتُ أَنَسًا، يَقُولُ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا دَخَلَ الْخَلاَءَ قَالَ ‏ \"‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ ‏\"‏‏.‏ تَابَعَهُ ابْنُ عَرْعَرَةَ عَنْ شُعْبَةَ‏.‏ وَقَالَ غُنْدَرٌ عَنْ شُعْبَةَ إِذَا أَتَى الْخَلاَءَ‏.‏ وَقَالَ مُوسَى عَنْ حَمَّادٍ إِذَا دَخَلَ‏.‏ وَقَالَ سَعِيدُ بْنُ زَيْدٍ حَدَّثَنَا عَبْدُ الْعَزِيزِ إِذَا أَرَادَ أَنْ يَدْخُلَ‏.‏",
+      "text_en": "Narrated Anas:Whenever the Prophet (ﷺ) went to answer the call of nature, he used to say, \"Allah-umma inni a`udhu bika minal khubuthi wal khaba'ith i.e. O Allah, I seek Refuge with You from all offensive and wicked things (evil deeds and evil spirits)",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:142",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.1032",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "1032",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 15,
+      "narrator": "Aisha",
+      "text_ar": "حَدَّثَنَا مُحَمَّدٌ ـ هُوَ ابْنُ مُقَاتِلٍ أَبُو الْحَسَنِ الْمَرْوَزِيُّ ـ قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا رَأَى الْمَطَرَ قَالَ ‏ \"‏ صَيِّبًا نَافِعًا ‏\"‏‏.‏ تَابَعَهُ الْقَاسِمُ بْنُ يَحْيَى عَنْ عُبَيْدِ اللَّهِ‏.‏ وَرَوَاهُ الأَوْزَاعِيُّ وَعُقَيْلٌ عَنْ نَافِعٍ‏.‏",
+      "text_en": "Narrated Aisha:Whenever Allah's Messenger (ﷺ) saw the rain, he used to say, \"O Allah! Let it be a strong fruitful rain",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:1032",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.6369",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "6369",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 80,
+      "narrator": "Anas bin Malik",
+      "text_ar": "حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا سُلَيْمَانُ، قَالَ حَدَّثَنِي عَمْرُو بْنُ أَبِي عَمْرٍو، قَالَ سَمِعْتُ أَنَسًا، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ ‏\"‏‏.‏",
+      "text_en": "Narrated Anas bin Malik:The Prophet (ﷺ) used to say, \"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\" (See Hadith No)",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:6369",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.bukhari.5675",
+      "collection": "Сахих аль-Бухари",
+      "collector": "аль-Бухари",
+      "hadith_number": "5675",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 75,
+      "narrator": "`Aisha",
+      "text_ar": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ ـ رضى الله عنها أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا أَتَى مَرِيضًا ـ أَوْ أُتِيَ بِهِ ـ قَالَ ‏ \"‏ أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا ‏\"‏‏.‏ قَالَ عَمْرُو بْنُ أَبِي قَيْسٍ وَإِبْرَاهِيمُ بْنُ طَهْمَانَ عَنْ مَنْصُورٍ عَنْ إِبْرَاهِيمَ وَأَبِي الضُّحَى إِذَا أُتِيَ بِالْمَرِيضِ، وَقَالَ جَرِيرٌ عَنْ مَنْصُورٍ عَنْ أَبِي الضُّحَى وَحْدَهُ، وَقَالَ إِذَا أَتَى مَرِيضًا‏.‏",
+      "text_en": "Narrated `Aisha:Whenever Allah's Messenger (ﷺ) paid a visit to a patient, or a patient was brought to him, he used to invoke Allah, saying, \"Take away the disease, O the Lord of the people! Cure him as You are the One Who cures. There is no cure but Yours, a cure that leaves no disease",
+      "text_ru": null,
+      "grades": [],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/bukhari:5675",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.5095",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "5095",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 43,
+      "narrator": "Anas ibn Malik",
+      "text_ar": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْحَسَنِ الْخَثْعَمِيُّ، حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ إِذَا خَرَجَ الرَّجُلُ مِنْ بَيْتِهِ فَقَالَ بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ ‏\"‏ ‏.‏ قَالَ ‏\"‏ يُقَالُ حِينَئِذٍ هُدِيتَ وَكُفِيتَ وَوُقِيتَ فَتَتَنَحَّى لَهُ الشَّيَاطِينُ فَيَقُولُ لَهُ شَيْطَانٌ آخَرُ كَيْفَ لَكَ بِرَجُلٍ قَدْ هُدِيَ وَكُفِيَ وَوُقِيَ ‏\"‏ ‏.‏",
+      "text_en": "Narrated Anas ibn Malik: The Prophet (ﷺ) said: When a man goes out of his house and says: \"In the name of Allah, I trust in Allah; there is no might and no power but in Allah,\" the following will be said to him at that time: \"You are guided, defended and protected.\" The devils will go far from him and another devil will say: How can you deal with a man who has been guided, defended and protected?",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Hasan"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:5095",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.3767",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "3767",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 28,
+      "narrator": "Aisha, Ummul Mu'minin",
+      "text_ar": "حَدَّثَنَا مُؤَمَّلُ بْنُ هِشَامٍ، حَدَّثَنَا إِسْمَاعِيلُ، عَنْ هِشَامٍ، - يَعْنِي ابْنَ أَبِي عَبْدِ اللَّهِ الدَّسْتَوَائِيَّ - عَنْ بُدَيْلٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدٍ، عَنِ امْرَأَةٍ، مِنْهُمْ يُقَالُ لَهَا أُمُّ كُلْثُومٍ عَنْ عَائِشَةَ، - رضى الله عنها - أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا أَكَلَ أَحَدُكُمْ فَلْيَذْكُرِ اسْمَ اللَّهِ تَعَالَى فَإِنْ نَسِيَ أَنْ يَذْكُرَ اسْمَ اللَّهِ تَعَالَى فِي أَوَّلِهِ فَلْيَقُلْ بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ ‏\"‏ ‏.‏",
+      "text_en": "Narrated Aisha, Ummul Mu'minin: The Messenger of Allah (ﷺ) said: When one of you eats, he should mention Allah's name; if he forgets to mention Allah's name at the beginning, he should say: \"In the name of Allah at the beginning and at the end of it",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Sahih Lighairihi"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Sahih"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:3767",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.3850",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "3850",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 28,
+      "narrator": "AbuSa'id al-Khudri",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي هَاشِمٍ الْوَاسِطِيِّ، عَنْ إِسْمَاعِيلَ بْنِ رَبَاحٍ، عَنْ أَبِيهِ، أَوْ غَيْرِهِ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا فَرَغَ مِنْ طَعَامِهِ قَالَ ‏ \"‏ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ ‏\"‏ ‏.‏",
+      "text_en": "Narrated AbuSa'id al-Khudri: When the Messenger of Allah (ﷺ) finished his food, he said: \"Praise be to Allah Who has given us food and drink and made us Muslims",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Daif"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Daif"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Daif"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Daif"
+        }
+      ],
+      "grade_disagreement": false,
+      "source_url": "https://sunnah.com/abudawud:3850",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.tirmidhi.3458",
+      "collection": "Джами ат-Тирмизи",
+      "collector": "ат-Тирмизи",
+      "hadith_number": "3458",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 48,
+      "narrator": null,
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ الْمُقْرِئُ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي أَيُّوبَ، حَدَّثَنِي أَبُو مَرْحُومٍ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ أَكَلَ طَعَامًا فَقَالَ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ ‏.‏ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ ‏\"‏ ‏.‏ قَالَ هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ وَأَبُو مَرْحُومٍ اسْمُهُ عَبْدُ الرَّحِيمِ بْنُ مَيْمُونٍ ‏.‏",
+      "text_en": "Sahl bin Mu`adh bin Anas narrated from his father that:The Messenger of Allah (ﷺ) said: “Whoever eats food and then says: ‘All praise is due to Allah who fed me this and granted it as provision to me, without any effort from me nor power, (Al-ḥamdulillāh, alladhī aṭ`amanī hādha wa razaqanīhi min ghairi ḥawlin minnī, wa lā quwwatin)’ his past sins shall be forgiven.”",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Ahmad Muhammad Shakir",
+          "grade": "Hasan"
+        },
+        {
+          "authority": "Al-Albani",
+          "grade": "Hasan"
+        },
+        {
+          "authority": "Bashar Awad Maarouf",
+          "grade": "Hasan"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/tirmidhi:3458",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.5074",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "5074",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 43,
+      "narrator": "Abdullah ibn Umar",
+      "text_ar": "حَدَّثَنَا يَحْيَى بْنُ مُوسَى الْبَلْخِيُّ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، - الْمَعْنَى - حَدَّثَنَا ابْنُ نُمَيْرٍ، قَالاَ حَدَّثَنَا عُبَادَةُ بْنُ مُسْلِمٍ الْفَزَارِيُّ، عَنْ جُبَيْرِ بْنِ أَبِي سُلَيْمَانَ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، قَالَ سَمِعْتُ ابْنَ عُمَرَ، يَقُولُ لَمْ يَكُنْ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَعُ هَؤُلاَءِ الدَّعَوَاتِ حِينَ يُمْسِي وَحِينَ يُصْبِحُ ‏\"‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَاىَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَتِي ‏\"‏ ‏.‏ وَقَالَ عُثْمَانُ ‏\"‏ عَوْرَاتِي وَآمِنْ رَوْعَاتِي اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَىَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي ‏\"‏ ‏.‏ قَالَ أَبُو دَاوُدَ قَالَ وَكِيعٌ يَعْنِي الْخَسْفَ ‏.‏",
+      "text_en": "Narrated Abdullah ibn Umar: The Messenger of Allah (ﷺ) never failed to utter these supplications in the evening and in the morning: O Allah, I ask Thee for security in this world and in the Hereafter: O Allah! I ask Thee for forgiveness and security in my religion and my worldly affairs, in my family and my property; O Allah! conceal my fault or faults (according to Uthman's version), and keep me safe from the things which I fear; O Allah! guard me in front of me and behind me, on my right hand and on my left, and from above me: and I seek in Thy greatness from receiving unexpected harm from below me.\" AbuDawud said: Waki' said: That is to say, swallowing by the earth",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Sahih"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:5074",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.5068",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "5068",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 43,
+      "narrator": "AbuHurayrah",
+      "text_ar": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا سُهَيْلٌ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ كَانَ يَقُولُ إِذَا أَصْبَحَ ‏\"‏ اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ ‏\"‏ ‏.‏ وَإِذَا أَمْسَى قَالَ ‏\"‏ اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ ‏\"‏ ‏.‏",
+      "text_en": "Narrated AbuHurayrah: The Prophet (ﷺ) used to say in the morning: \"O Allah, by Thee we come to the morning, by Thee we come to the evening, by Thee are we resurrected.\" In the evening he would say: \"O Allah, by Thee we come to the evening, by Thee we die, and to Thee are we resurrected",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Sahih"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:5068",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.tirmidhi.3388",
+      "collection": "Джами ат-Тирмизи",
+      "collector": "ат-Тирмизи",
+      "hadith_number": "3388",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 48,
+      "narrator": null,
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، - وَهُوَ الطَّيَالِسِيُّ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي الزِّنَادِ، عَنْ أَبِيهِ، عَنْ أَبَانَ بْنِ عُثْمَانَ، قَالَ سَمِعْتُ عُثْمَانَ بْنَ عَفَّانَ، رضى الله عنه يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَا مِنْ عَبْدٍ يَقُولُ فِي صَبَاحِ كُلِّ يَوْمٍ وَمَسَاءِ كُلِّ لَيْلَةٍ بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ ثَلاَثَ مَرَّاتٍ فَيَضُرُّهُ شَيْءٌ ‏\"‏ ‏.‏ وَكَانَ أَبَانُ قَدْ أَصَابَهُ طَرَفُ فَالَجِ فَجَعَلَ الرَّجُلُ يَنْظُرُ إِلَيْهِ فَقَالَ لَهُ أَبَانُ مَا تَنْظُرُ أَمَا إِنَّ الْحَدِيثَ كَمَا حَدَّثْتُكَ وَلَكِنِّي لَمْ أَقُلْهُ يَوْمَئِذٍ لِيُمْضِيَ اللَّهُ عَلَىَّ قَدَرَهُ ‏.‏ قَالَ هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ ‏.‏",
+      "text_en": "Aban bin `Uthman said:“I heard `Uthman bin `Affan (ra) saying: ‘The Messenger of Allah (ﷺ) said: “There is no worshiper who says, in the morning of every day, and the evening of every night: ‘In the Name of Allah, who with His Name, nothing in the earth or the heavens can cause harm, and He is the Hearing, the Knowing (Bismillāh, alladhi lā yaḍurru ma`a ismihi shai'un fil-arḍi wa lā fis-samā', wa huwas-Samī`ul `Alīm)’ – three times, (except that) nothing shall harm him.” And Aban had been stricken with a type of semi-paralysis, so a man began to look at him, so Aban said to him, “What are you looking at? Indeed the Hadith is as I reported it to you, but I did not say it one day, so Allah brought about His decree upon me.”",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Ahmad Muhammad Shakir",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "authority": "Al-Albani",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "authority": "Bashar Awad Maarouf",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/tirmidhi:3388",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.466",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "466",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 2,
+      "narrator": null,
+      "text_ar": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ بِشْرِ بْنِ مَنْصُورٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، عَنْ حَيْوَةَ بْنِ شُرَيْحٍ، قَالَ لَقِيتُ عُقْبَةَ بْنَ مُسْلِمٍ فَقُلْتُ لَهُ بَلَغَنِي أَنَّكَ حَدَّثْتَ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ كَانَ إِذَا دَخَلَ الْمَسْجِدَ قَالَ ‏ \"‏ أَعُوذُ بِاللَّهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ ‏\"‏ ‏.‏ قَالَ أَقَطُّ قُلْتُ نَعَمْ ‏.‏ قَالَ فَإِذَا قَالَ ذَلِكَ قَالَ الشَّيْطَانُ حُفِظَ مِنِّي سَائِرَ الْيَوْمِ ‏.‏",
+      "text_en": "Haiwah b. Shuraih reported :I met ‘Uqbah b. Muslim and said to him: it has been reported to me that someone has narrated to you from the prophet (ﷺ) that when he entered the mosque, he would say: I seek refuge in Allah, the Magnificent, and in His noble face, and in his eternal domain, from the accursed Devil. He asked : is it so much only? I said: Yes. He said: when anyone says so. The devil says: he is protected from me all the day long",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Sahih"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:466",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.ibnmajah.771",
+      "collection": "Сунан Ибн Маджа",
+      "collector": "Ибн Маджа",
+      "hadith_number": "771",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 4,
+      "narrator": null,
+      "text_ar": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، وَأَبُو مُعَاوِيَةَ عَنْ لَيْثٍ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَسَنِ، عَنْ أُمِّهِ، عَنْ فَاطِمَةَ بِنْتِ رَسُولِ اللَّهِ، ـ صلى الله عليه وسلم ـ قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا دَخَلَ الْمَسْجِدَ يَقُولُ ‏\"‏ بِسْمِ اللَّهِ وَالسَّلاَمُ عَلَى رَسُولِ اللَّهِ اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي وَافْتَحْ لِي أَبْوَابَ رَحْمَتِكَ ‏\"‏ ‏.‏ وَإِذَا خَرَجَ قَالَ ‏\"‏ بِسْمِ اللَّهِ وَالسَّلاَمُ عَلَى رَسُولِ اللَّهِ اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي وَافْتَحْ لِي أَبْوَابَ فَضْلِكَ ‏\"‏ ‏.‏",
+      "text_en": "It was narrated that Fatimah the daughter of the Messenger of Allah said:\"Whenever the Messenger of Allah entered the mosque he would say: 'Bismillah, was-salamu 'ala Rasulillah, Allahummagh-firli dhunubi waftah li abwaba rahmatika. (In the Name of Allah, and peace be upon the Messenger of Allah. O Allah, forgive me my sins and open to me the gates of Your mercy).' When he left he would say: 'Bismillah, was-salamu 'ala Rasulillah, Allahummagh-firli dhunubi waftah li abwaba fadlika. (In the Name of Allah, and peace be upon the Messenger of Allah. O Allah, forgive me my sins and open to me the gates of Your bounty)",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Sahih Lighairihi"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Daif"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/ibnmajah:771",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.1525",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "1525",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 8,
+      "narrator": "Asma' daughter of Umays",
+      "text_ar": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، عَنْ عَبْدِ الْعَزِيزِ بْنِ عُمَرَ، عَنْ هِلاَلٍ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ، عَنِ ابْنِ جَعْفَرٍ، عَنْ أَسْمَاءَ بِنْتِ عُمَيْسٍ، قَالَتْ قَالَ لِي رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَلاَ أُعَلِّمُكِ كَلِمَاتٍ تَقُولِينَهُنَّ عِنْدَ الْكَرْبِ أَوْ فِي الْكَرْبِ اللَّهُ اللَّهُ رَبِّي لاَ أُشْرِكُ بِهِ شَيْئًا ‏\"‏ ‏.‏ قَالَ أَبُو دَاوُدَ هَذَا هِلاَلٌ مَوْلَى عُمَرَ بْنِ عَبْدِ الْعَزِيزِ وَابْنُ جَعْفَرٍ هُوَ عَبْدُ اللَّهِ بْنُ جَعْفَرٍ ‏.‏",
+      "text_en": "Narrated Asma' daughter of Umays: The Messenger of Allah (ﷺ) said to me: May I not teach you phrases which you utter in distress? (These are:) \"Allah , Allah is my Lord, I do not associate anything as partner with Him.\" Abu Dawud said: The narrator Hilal is a client of 'Umar b. 'Abd al-Aziz. The name of Ja'far, a narrator, is 'Abd Allah b. Ja'far",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:1525",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    },
+    {
+      "id": "hadith.abudawud.5090",
+      "collection": "Сунан Абу Дауд",
+      "collector": "Абу Дауд",
+      "hadith_number": "5090",
+      "numbering_edition": "hadith-api fawazahmed0 (сверить с печатным изданием)",
+      "book_number_in_collection": 43,
+      "narrator": "AbuBakrah",
+      "text_ar": "حَدَّثَنَا الْعَبَّاسُ بْنُ عَبْدِ الْعَظِيمِ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ عَمْرٍو، عَنْ عَبْدِ الْجَلِيلِ بْنِ عَطِيَّةَ، عَنْ جَعْفَرِ بْنِ مَيْمُونٍ، قَالَ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرَةَ، أَنَّهُ قَالَ لأَبِيهِ يَا أَبَةِ إِنِّي أَسْمَعُكَ تَدْعُو كُلَّ غَدَاةٍ اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لاَ إِلَهَ إِلاَّ أَنْتَ تُعِيدُهَا ثَلاَثًا حِينَ تُصْبِحُ وَثَلاَثًا حِينَ تُمْسِي ‏.‏ فَقَالَ إِنِّي سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَدْعُو بِهِنَّ فَأَنَا أُحِبُّ أَنْ أَسْتَنَّ بِسُنَّتِهِ ‏.‏ قَالَ عَبَّاسٌ فِيهِ وَتَقُولُ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ لاَ إِلَهَ إِلاَّ أَنْتَ تُعِيدُهَا ثَلاَثًا حِينَ تُصْبِحُ وَثَلاَثًا حِينَ تُمْسِي فَتَدْعُو بِهِنَّ فَأُحِبُّ أَنْ أَسْتَنَّ بِسُنَّتِهِ قَالَ وَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ دَعَوَاتُ الْمَكْرُوبِ اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلاَ تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لاَ إِلَهَ إِلاَّ أَنْتَ ‏\"‏ ‏.‏ وَبَعْضُهُمْ يَزِيدُ عَلَى صَاحِبِهِ ‏.‏",
+      "text_en": "Narrated AbuBakrah: AbdurRahman ibn AbuBakrah said that he told his father: O my father! I hear you supplicating every morning: \"O Allah! Grant me health in my body. O Allah! Grant me good hearing. O Allah! Grant me good eyesight. There is no god but Thou.\" You repeat them three times in the morning and three times in the evening. He said: I heard the Messenger of Allah (ﷺ) using these words as a supplication and I like to follow his practice. The transmitter, Abbas, said in this version: And you say: \"O Allah! I seek refuge in Thee from infidelity and poverty. O Allah! I seek refuge in Thee from punishment in the grave. There is no god but Thee\". You repeat them three times in the morning and three times in the evening, and use them as a supplication. I like to follow his practice. He said: The Messenger of Allah (ﷺ) said: The supplications to be used by one who is distressed are: \"O Allah! Thy mercy is what I hope for. Do not abandon me to myself for an instant, but put all my affairs in good order for me. There is no god but Thou.\" Some transmitters added more than others",
+      "text_ru": null,
+      "grades": [
+        {
+          "authority": "Al-Albani",
+          "grade": "Hasan Isnaad"
+        },
+        {
+          "authority": "Muhammad Muhyi Al-Din Abdul Hamid",
+          "grade": "Hasan Isnaad"
+        },
+        {
+          "authority": "Zubair Ali Zai",
+          "grade": "Daif"
+        }
+      ],
+      "grade_disagreement": true,
+      "source_url": "https://sunnah.com/abudawud:5090",
+      "data_source": "hadith-api (fawazahmed0)",
+      "accessed_at": "2026-11-04",
+      "verification_status": "review_required",
+      "review_notes": "Автоимпорт. Русского перевода нет. Оценка не указана API. Сверить текст/номер/передатчика."
+    }
+  ]
+}

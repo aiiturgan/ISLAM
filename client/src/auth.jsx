@@ -1,0 +1,22 @@
+import { createContext, useContext, useEffect, useState, useCallback } from 'react';
+import { get, post, patch } from './api';
+import { useTheme } from './theme';
+
+const AuthCtx = createContext(null);
+export const useAuth = () => useContext(AuthCtx);
+
+export function AuthProvider({ children }) {
+  const [user, setUser] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const { setPref } = useTheme();
+
+  const apply = useCallback((u) => { setUser(u); if (u?.theme_pref && !localStorage.getItem('huda-theme')) setPref(u.theme_pref); }, [setPref]);
+  useEffect(() => { get('/me').then((r) => apply(r.user)).catch(() => setUser(null)).finally(() => setLoading(false)); }, []); // eslint-disable-line
+
+  const login = async (email, password) => { const r = await post('/auth/login', { email, password }); apply(r.user); return r.user; };
+  const register = async (display_name, email, password) => { const r = await post('/auth/register', { display_name, email, password }); apply(r.user); return r.user; };
+  const logout = async () => { await post('/auth/logout'); setUser(null); };
+  const update = async (fields) => { const r = await patch('/me', fields); setUser(r.user); return r.user; };
+
+  return <AuthCtx.Provider value={{ user, loading, login, register, logout, update }}>{children}</AuthCtx.Provider>;
+}

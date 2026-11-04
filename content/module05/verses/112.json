@@ -1,0 +1,41 @@
+{
+ "surah": 112,
+ "verses": [
+  {
+   "id": "q.112.1",
+   "surah_number": 112,
+   "ayah": 1,
+   "text_ar": " قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+   "translation_ru": "Скажи: «Он - Аллах Единый,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/112/1"
+  },
+  {
+   "id": "q.112.2",
+   "surah_number": 112,
+   "ayah": 2,
+   "text_ar": "ٱللَّهُ ٱلصَّمَدُ",
+   "translation_ru": "Аллах Самодостаточный.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/112/2"
+  },
+  {
+   "id": "q.112.3",
+   "surah_number": 112,
+   "ayah": 3,
+   "text_ar": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+   "translation_ru": "Он не родил и не был рожден,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/112/3"
+  },
+  {
+   "id": "q.112.4",
+   "surah_number": 112,
+   "ayah": 4,
+   "text_ar": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+   "translation_ru": "и нет никого равного Ему».",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/112/4"
+  }
+ ]
+}

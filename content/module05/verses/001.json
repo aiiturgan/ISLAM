@@ -1,0 +1,68 @@
+{
+ "surah": 1,
+ "verses": [
+  {
+   "id": "q.1.1",
+   "surah_number": 1,
+   "ayah": 1,
+   "text_ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+   "translation_ru": "Во имя Аллаха, Милостивого, Милосердного!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/1/1"
+  },
+  {
+   "id": "q.1.2",
+   "surah_number": 1,
+   "ayah": 2,
+   "text_ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+   "translation_ru": "Хвала Аллаху, Господу миров,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/1/2"
+  },
+  {
+   "id": "q.1.3",
+   "surah_number": 1,
+   "ayah": 3,
+   "text_ar": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+   "translation_ru": "Милостивому, Милосердному,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/1/3"
+  },
+  {
+   "id": "q.1.4",
+   "surah_number": 1,
+   "ayah": 4,
+   "text_ar": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+   "translation_ru": "Властелину Дня воздаяния!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/1/4"
+  },
+  {
+   "id": "q.1.5",
+   "surah_number": 1,
+   "ayah": 5,
+   "text_ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+   "translation_ru": "Тебе одному мы поклоняемся и Тебя одного молим о помощи.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/1/5"
+  },
+  {
+   "id": "q.1.6",
+   "surah_number": 1,
+   "ayah": 6,
+   "text_ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+   "translation_ru": "Веди нас прямым путем,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/1/6"
+  },
+  {
+   "id": "q.1.7",
+   "surah_number": 1,
+   "ayah": 7,
+   "text_ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+   "translation_ru": "путем тех, кого Ты облагодетельствовал, не тех, на кого пал гнев, и не заблудших.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/1/7"
+  }
+ ]
+}

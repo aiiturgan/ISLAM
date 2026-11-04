@@ -1,0 +1,12 @@
+{
+  "_note": "Каталог тафсиров, доступных через Quran.com API v4 (resources/tafsirs, проверено при импорте). Тексты тафсиров НЕ скопированы: хранятся только ссылки на источник; подключать по аятам через API с учётом лицензии. Тафсир аль-Джалалайн в списке API не найден — источник нужно найти отдельно.",
+  "tafsirs": [
+    {"api_id":170,"title":"Аль-Саади","author":"Абдуррахман ас-Саади","language":"ru","tradition_note":"ханбалитская/салафитская традиция — не ханафитская; указывать при показе","role":"русскоязычное разъяснение","verification_status":"review_required"},
+    {"api_id":168,"title":"Ма'ариф аль-Коран (Ma'arif al-Qur'an)","author":"Муфтий Мухаммад Шафи (Deoband)","language":"en","tradition_note":"ханафитская деобандийская традиция","role":"приоритетный для ханафитского контекста; русского перевода нет","verification_status":"review_required"},
+    {"api_id":169,"title":"Ибн Касир (сокращённый)","author":"Хафиз Ибн Касир","language":"en","tradition_note":"шафиитский учёный, хадисный тафсир","role":"дополнительный","verification_status":"review_required"},
+    {"api_id":14,"title":"Тафсир Ибн Касира","author":"Хафиз Ибн Касир","language":"ar","role":"оригинал на арабском","verification_status":"review_required"},
+    {"api_id":15,"title":"Тафсир ат-Табари","author":"ат-Табари","language":"ar","role":"классический","verification_status":"review_required"},
+    {"api_id":90,"title":"Аль-Куртуби","author":"аль-Куртуби","language":"ar","tradition_note":"маликитский учёный; много фикховых выводов","role":"классический","verification_status":"review_required"}
+  ],
+  "missing": ["Тафсир аль-Джалалайн (из ТЗ) — в API не найден","Русские ханафитские тафсиры — требуется найти издание"]
+}

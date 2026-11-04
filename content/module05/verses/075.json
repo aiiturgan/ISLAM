@@ -1,0 +1,365 @@
+{
+ "surah": 75,
+ "verses": [
+  {
+   "id": "q.75.1",
+   "surah_number": 75,
+   "ayah": 1,
+   "text_ar": " لَآ أُقْسِمُ بِيَوْمِ ٱلْقِيَـٰمَةِ",
+   "translation_ru": "Нет, клянусь Днем воскресения!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/1"
+  },
+  {
+   "id": "q.75.2",
+   "surah_number": 75,
+   "ayah": 2,
+   "text_ar": "وَلَآ أُقْسِمُ بِٱلنَّفْسِ ٱللَّوَّامَةِ",
+   "translation_ru": "Клянусь душой попрекающей!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/2"
+  },
+  {
+   "id": "q.75.3",
+   "surah_number": 75,
+   "ayah": 3,
+   "text_ar": "أَيَحْسَبُ ٱلْإِنسَـٰنُ أَلَّن نَّجْمَعَ عِظَامَهُۥ",
+   "translation_ru": "Неужели человек полагает, что Мы не соберем его костей?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/3"
+  },
+  {
+   "id": "q.75.4",
+   "surah_number": 75,
+   "ayah": 4,
+   "text_ar": "بَلَىٰ قَـٰدِرِينَ عَلَىٰٓ أَن نُّسَوِّىَ بَنَانَهُۥ",
+   "translation_ru": "Конечно! Мы способны восстановить даже кончики его пальцев (или сделать всего его пальцы одинаковыми, так что он не сможет пользоваться ими, как прежде).",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/4"
+  },
+  {
+   "id": "q.75.5",
+   "surah_number": 75,
+   "ayah": 5,
+   "text_ar": "بَلْ يُرِيدُ ٱلْإِنسَـٰنُ لِيَفْجُرَ أَمَامَهُۥ",
+   "translation_ru": "Но человек желает и впредь совершать грехи.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/5"
+  },
+  {
+   "id": "q.75.6",
+   "surah_number": 75,
+   "ayah": 6,
+   "text_ar": "يَسْـَٔلُ أَيَّانَ يَوْمُ ٱلْقِيَـٰمَةِ",
+   "translation_ru": "Он спрашивает, когда же наступит День воскресения?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/6"
+  },
+  {
+   "id": "q.75.7",
+   "surah_number": 75,
+   "ayah": 7,
+   "text_ar": "فَإِذَا بَرِقَ ٱلْبَصَرُ",
+   "translation_ru": "Когда взор будет ошеломлен,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/7"
+  },
+  {
+   "id": "q.75.8",
+   "surah_number": 75,
+   "ayah": 8,
+   "text_ar": "وَخَسَفَ ٱلْقَمَرُ",
+   "translation_ru": "луна затмится,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/8"
+  },
+  {
+   "id": "q.75.9",
+   "surah_number": 75,
+   "ayah": 9,
+   "text_ar": "وَجُمِعَ ٱلشَّمْسُ وَٱلْقَمَرُ",
+   "translation_ru": "а солнце и луна сойдутся.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/9"
+  },
+  {
+   "id": "q.75.10",
+   "surah_number": 75,
+   "ayah": 10,
+   "text_ar": "يَقُولُ ٱلْإِنسَـٰنُ يَوْمَئِذٍ أَيْنَ ٱلْمَفَرُّ",
+   "translation_ru": "В тот день человек скажет: «Куда бежать?».",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/10"
+  },
+  {
+   "id": "q.75.11",
+   "surah_number": 75,
+   "ayah": 11,
+   "text_ar": "كَلَّا لَا وَزَرَ",
+   "translation_ru": "О нет! Не будет убежища!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/11"
+  },
+  {
+   "id": "q.75.12",
+   "surah_number": 75,
+   "ayah": 12,
+   "text_ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمُسْتَقَرُّ",
+   "translation_ru": "В тот день возвращение будет к твоему Господу.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/12"
+  },
+  {
+   "id": "q.75.13",
+   "surah_number": 75,
+   "ayah": 13,
+   "text_ar": "يُنَبَّؤُا۟ ٱلْإِنسَـٰنُ يَوْمَئِذٍۭ بِمَا قَدَّمَ وَأَخَّرَ",
+   "translation_ru": "В тот день человеку возвестят о том, что он совершил заранее и что оставил после себя.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/13"
+  },
+  {
+   "id": "q.75.14",
+   "surah_number": 75,
+   "ayah": 14,
+   "text_ar": "بَلِ ٱلْإِنسَـٰنُ عَلَىٰ نَفْسِهِۦ بَصِيرَةٌ",
+   "translation_ru": "Но человек будет свидетельствовать против самого себя,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/14"
+  },
+  {
+   "id": "q.75.15",
+   "surah_number": 75,
+   "ayah": 15,
+   "text_ar": "وَلَوْ أَلْقَىٰ مَعَاذِيرَهُۥ",
+   "translation_ru": "даже если он будет оправдываться.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/15"
+  },
+  {
+   "id": "q.75.16",
+   "surah_number": 75,
+   "ayah": 16,
+   "text_ar": "لَا تُحَرِّكْ بِهِۦ لِسَانَكَ لِتَعْجَلَ بِهِۦٓ",
+   "translation_ru": "Не шевели своим языком, повторяя его (Коран), чтобы поскорее запомнить.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/16"
+  },
+  {
+   "id": "q.75.17",
+   "surah_number": 75,
+   "ayah": 17,
+   "text_ar": "إِنَّ عَلَيْنَا جَمْعَهُۥ وَقُرْءَانَهُۥ",
+   "translation_ru": "Нам надлежит собрать его и прочесть.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/17"
+  },
+  {
+   "id": "q.75.18",
+   "surah_number": 75,
+   "ayah": 18,
+   "text_ar": "فَإِذَا قَرَأْنَـٰهُ فَٱتَّبِعْ قُرْءَانَهُۥ",
+   "translation_ru": "Когда же Мы прочтем его, то читай его следом.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/18"
+  },
+  {
+   "id": "q.75.19",
+   "surah_number": 75,
+   "ayah": 19,
+   "text_ar": "ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُۥ",
+   "translation_ru": "Нам надлежит разъяснять его.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/19"
+  },
+  {
+   "id": "q.75.20",
+   "surah_number": 75,
+   "ayah": 20,
+   "text_ar": "كَلَّا بَلْ تُحِبُّونَ ٱلْعَاجِلَةَ",
+   "translation_ru": "Но нет! Вы любите жизнь ближнюю",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/20"
+  },
+  {
+   "id": "q.75.21",
+   "surah_number": 75,
+   "ayah": 21,
+   "text_ar": "وَتَذَرُونَ ٱلْـَٔاخِرَةَ",
+   "translation_ru": "и пренебрегаете Последней жизнью.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/21"
+  },
+  {
+   "id": "q.75.22",
+   "surah_number": 75,
+   "ayah": 22,
+   "text_ar": "وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ",
+   "translation_ru": "Одни лица в тот день будут сиять",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/22"
+  },
+  {
+   "id": "q.75.23",
+   "surah_number": 75,
+   "ayah": 23,
+   "text_ar": "إِلَىٰ رَبِّهَا نَاظِرَةٌ",
+   "translation_ru": "и взирать на своего Господа.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/23"
+  },
+  {
+   "id": "q.75.24",
+   "surah_number": 75,
+   "ayah": 24,
+   "text_ar": "وَوُجُوهٌ يَوْمَئِذٍۭ بَاسِرَةٌ",
+   "translation_ru": "Другие же лица в тот день будут омрачены.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/24"
+  },
+  {
+   "id": "q.75.25",
+   "surah_number": 75,
+   "ayah": 25,
+   "text_ar": "تَظُنُّ أَن يُفْعَلَ بِهَا فَاقِرَةٌ",
+   "translation_ru": "Они убедятся о том, что их поразит беда.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/25"
+  },
+  {
+   "id": "q.75.26",
+   "surah_number": 75,
+   "ayah": 26,
+   "text_ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+   "translation_ru": "Но нет! Когда душа достигнет ключицы,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/26"
+  },
+  {
+   "id": "q.75.27",
+   "surah_number": 75,
+   "ayah": 27,
+   "text_ar": "وَقِيلَ مَنْ ۜ رَاقٍ",
+   "translation_ru": "будет сказано: «Кто же прочтет заклинание?».",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/27"
+  },
+  {
+   "id": "q.75.28",
+   "surah_number": 75,
+   "ayah": 28,
+   "text_ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ",
+   "translation_ru": "Умирающий поймет, что наступило расставание.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/28"
+  },
+  {
+   "id": "q.75.29",
+   "surah_number": 75,
+   "ayah": 29,
+   "text_ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+   "translation_ru": "Голень сойдется с голенью (тяготы мирской жизни объединятся с тяготами последней жизни или голени человека будут сложены вместе в саване),",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/29"
+  },
+  {
+   "id": "q.75.30",
+   "surah_number": 75,
+   "ayah": 30,
+   "text_ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ",
+   "translation_ru": "и в тот день его пригонят к твоему Господу.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/30"
+  },
+  {
+   "id": "q.75.31",
+   "surah_number": 75,
+   "ayah": 31,
+   "text_ar": "فَلَا صَدَّقَ وَلَا صَلَّىٰ",
+   "translation_ru": "Он не уверовал и не совершал намаз.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/31"
+  },
+  {
+   "id": "q.75.32",
+   "surah_number": 75,
+   "ayah": 32,
+   "text_ar": "وَلَـٰكِن كَذَّبَ وَتَوَلَّىٰ",
+   "translation_ru": "Напротив, он счел это ложью и отвернулся,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/32"
+  },
+  {
+   "id": "q.75.33",
+   "surah_number": 75,
+   "ayah": 33,
+   "text_ar": "ثُمَّ ذَهَبَ إِلَىٰٓ أَهْلِهِۦ يَتَمَطَّىٰٓ",
+   "translation_ru": "а затем горделиво отправился к своей семье.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/33"
+  },
+  {
+   "id": "q.75.34",
+   "surah_number": 75,
+   "ayah": 34,
+   "text_ar": "أَوْلَىٰ لَكَ فَأَوْلَىٰ",
+   "translation_ru": "Горе тебе, горе!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/34"
+  },
+  {
+   "id": "q.75.35",
+   "surah_number": 75,
+   "ayah": 35,
+   "text_ar": "ثُمَّ أَوْلَىٰ لَكَ فَأَوْلَىٰٓ",
+   "translation_ru": "Еще раз горе тебе, горе!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/35"
+  },
+  {
+   "id": "q.75.36",
+   "surah_number": 75,
+   "ayah": 36,
+   "text_ar": "أَيَحْسَبُ ٱلْإِنسَـٰنُ أَن يُتْرَكَ سُدًى",
+   "translation_ru": "Неужели человек полагает, что он будет оставлен без присмотра?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/36"
+  },
+  {
+   "id": "q.75.37",
+   "surah_number": 75,
+   "ayah": 37,
+   "text_ar": "أَلَمْ يَكُ نُطْفَةً مِّن مَّنِىٍّ يُمْنَىٰ",
+   "translation_ru": "Разве он не был каплей из семени источаемого?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/37"
+  },
+  {
+   "id": "q.75.38",
+   "surah_number": 75,
+   "ayah": 38,
+   "text_ar": "ثُمَّ كَانَ عَلَقَةً فَخَلَقَ فَسَوَّىٰ",
+   "translation_ru": "Потом он превратился в сгусток крови, после чего Он создал его и придал ему соразмерный облик.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/38"
+  },
+  {
+   "id": "q.75.39",
+   "surah_number": 75,
+   "ayah": 39,
+   "text_ar": "فَجَعَلَ مِنْهُ ٱلزَّوْجَيْنِ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+   "translation_ru": "Он сотворил из него чету: мужчину и женщину.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/39"
+  },
+  {
+   "id": "q.75.40",
+   "surah_number": 75,
+   "ayah": 40,
+   "text_ar": "أَلَيْسَ ذَٰلِكَ بِقَـٰدِرٍ عَلَىٰٓ أَن يُحْـِۧىَ ٱلْمَوْتَىٰ",
+   "translation_ru": "Неужели Он не способен воскресить мертвых?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/75/40"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "fill_order": [1, 2, 3, 4, 5, 6, 7, 12, 8, 13, 9, 10, 11],
+  "modules": [
+    {"n":1,"id":"m01_basics","title":"Основы ислама","fiqh":false},
+    {"n":2,"id":"m02_aqidah","title":"Вероубеждение и иман","fiqh":false},
+    {"n":3,"id":"m03_tahara","title":"Тахарат — очищение","fiqh":true,"high_risk":["хайз","нифас","истиха́да","масх по носкам","гусль"]},
+    {"n":4,"id":"m04_salah","title":"Намаз с нуля","fiqh":true,"high_risk":["витр","када","саджда ас-сахв","фард/ваджиб"]},
+    {"n":5,"id":"m05_quran","title":"Коран (114 сур)","fiqh":false,"import_only":true},
+    {"n":6,"id":"m06_dua","title":"Дуа","fiqh":false},
+    {"n":7,"id":"m07_adhkar","title":"Азкары","fiqh":false},
+    {"n":8,"id":"m08_hadith","title":"Хадисы","fiqh":false},
+    {"n":9,"id":"m09_history","title":"История ислама","fiqh":false},
+    {"n":10,"id":"m10_sahaba","title":"Сподвижники","fiqh":false},
+    {"n":11,"id":"m11_scholars","title":"Исламские учёные","fiqh":false},
+    {"n":12,"id":"m12_fasting","title":"Пост и Рамадан","fiqh":true},
+    {"n":13,"id":"m13_ethics","title":"Нравственность и повседневная жизнь","fiqh":false}
+  ]
+}

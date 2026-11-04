@@ -1,0 +1,455 @@
+{
+ "surah": 77,
+ "verses": [
+  {
+   "id": "q.77.1",
+   "surah_number": 77,
+   "ayah": 1,
+   "text_ar": " وَٱلْمُرْسَلَـٰتِ عُرْفًا",
+   "translation_ru": "Клянусь посылаемыми с добром,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/1"
+  },
+  {
+   "id": "q.77.2",
+   "surah_number": 77,
+   "ayah": 2,
+   "text_ar": "فَٱلْعَـٰصِفَـٰتِ عَصْفًا",
+   "translation_ru": "несущимися быстро,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/2"
+  },
+  {
+   "id": "q.77.3",
+   "surah_number": 77,
+   "ayah": 3,
+   "text_ar": "وَٱلنَّـٰشِرَٰتِ نَشْرًا",
+   "translation_ru": "распространяющими бурно,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/3"
+  },
+  {
+   "id": "q.77.4",
+   "surah_number": 77,
+   "ayah": 4,
+   "text_ar": "فَٱلْفَـٰرِقَـٰتِ فَرْقًا",
+   "translation_ru": "различающими твердо,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/4"
+  },
+  {
+   "id": "q.77.5",
+   "surah_number": 77,
+   "ayah": 5,
+   "text_ar": "فَٱلْمُلْقِيَـٰتِ ذِكْرًا",
+   "translation_ru": "и передающими Напоминание",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/5"
+  },
+  {
+   "id": "q.77.6",
+   "surah_number": 77,
+   "ayah": 6,
+   "text_ar": "عُذْرًا أَوْ نُذْرًا",
+   "translation_ru": "для оправдания или предостережения.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/6"
+  },
+  {
+   "id": "q.77.7",
+   "surah_number": 77,
+   "ayah": 7,
+   "text_ar": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٌ",
+   "translation_ru": "Обещанное вам непременно сбудется.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/7"
+  },
+  {
+   "id": "q.77.8",
+   "surah_number": 77,
+   "ayah": 8,
+   "text_ar": "فَإِذَا ٱلنُّجُومُ طُمِسَتْ",
+   "translation_ru": "Когда погаснут звезды,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/8"
+  },
+  {
+   "id": "q.77.9",
+   "surah_number": 77,
+   "ayah": 9,
+   "text_ar": "وَإِذَا ٱلسَّمَآءُ فُرِجَتْ",
+   "translation_ru": "когда расколется небо,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/9"
+  },
+  {
+   "id": "q.77.10",
+   "surah_number": 77,
+   "ayah": 10,
+   "text_ar": "وَإِذَا ٱلْجِبَالُ نُسِفَتْ",
+   "translation_ru": "когда развеются горы,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/10"
+  },
+  {
+   "id": "q.77.11",
+   "surah_number": 77,
+   "ayah": 11,
+   "text_ar": "وَإِذَا ٱلرُّسُلُ أُقِّتَتْ",
+   "translation_ru": "когда посланникам будет установлен срок.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/11"
+  },
+  {
+   "id": "q.77.12",
+   "surah_number": 77,
+   "ayah": 12,
+   "text_ar": "لِأَىِّ يَوْمٍ أُجِّلَتْ",
+   "translation_ru": "До какого дня отсрочено?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/12"
+  },
+  {
+   "id": "q.77.13",
+   "surah_number": 77,
+   "ayah": 13,
+   "text_ar": "لِيَوْمِ ٱلْفَصْلِ",
+   "translation_ru": "До Дня различения!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/13"
+  },
+  {
+   "id": "q.77.14",
+   "surah_number": 77,
+   "ayah": 14,
+   "text_ar": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+   "translation_ru": "Откуда ты мог знать, что такое День различения?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/14"
+  },
+  {
+   "id": "q.77.15",
+   "surah_number": 77,
+   "ayah": 15,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/15"
+  },
+  {
+   "id": "q.77.16",
+   "surah_number": 77,
+   "ayah": 16,
+   "text_ar": "أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ",
+   "translation_ru": "Разве мы не погубили первые поколения?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/16"
+  },
+  {
+   "id": "q.77.17",
+   "surah_number": 77,
+   "ayah": 17,
+   "text_ar": "ثُمَّ نُتْبِعُهُمُ ٱلْـَٔاخِرِينَ",
+   "translation_ru": "Вслед за ними Мы отправили последующие поколения.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/17"
+  },
+  {
+   "id": "q.77.18",
+   "surah_number": 77,
+   "ayah": 18,
+   "text_ar": "كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ",
+   "translation_ru": "Так поступаем Мы с грешниками.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/18"
+  },
+  {
+   "id": "q.77.19",
+   "surah_number": 77,
+   "ayah": 19,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/19"
+  },
+  {
+   "id": "q.77.20",
+   "surah_number": 77,
+   "ayah": 20,
+   "text_ar": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
+   "translation_ru": "Разве Мы не сотворили вас из презренной жидкости",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/20"
+  },
+  {
+   "id": "q.77.21",
+   "surah_number": 77,
+   "ayah": 21,
+   "text_ar": "فَجَعَلْنَـٰهُ فِى قَرَارٍ مَّكِينٍ",
+   "translation_ru": "и не поместили ее в надежном месте",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/21"
+  },
+  {
+   "id": "q.77.22",
+   "surah_number": 77,
+   "ayah": 22,
+   "text_ar": "إِلَىٰ قَدَرٍ مَّعْلُومٍ",
+   "translation_ru": "до известного срока?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/22"
+  },
+  {
+   "id": "q.77.23",
+   "surah_number": 77,
+   "ayah": 23,
+   "text_ar": "فَقَدَرْنَا فَنِعْمَ ٱلْقَـٰدِرُونَ",
+   "translation_ru": "Мы предопределили меру, и как прекрасно Мы предопределяем!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/23"
+  },
+  {
+   "id": "q.77.24",
+   "surah_number": 77,
+   "ayah": 24,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/24"
+  },
+  {
+   "id": "q.77.25",
+   "surah_number": 77,
+   "ayah": 25,
+   "text_ar": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+   "translation_ru": "Разве Мы не сделали землю вместилищем",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/25"
+  },
+  {
+   "id": "q.77.26",
+   "surah_number": 77,
+   "ayah": 26,
+   "text_ar": "أَحْيَآءً وَأَمْوَٰتًا",
+   "translation_ru": "для живых и мертвых?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/26"
+  },
+  {
+   "id": "q.77.27",
+   "surah_number": 77,
+   "ayah": 27,
+   "text_ar": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَـٰمِخَـٰتٍ وَأَسْقَيْنَـٰكُم مَّآءً فُرَاتًا",
+   "translation_ru": "Разве Мы не воздвигли на ней незыблемые и высокие горы и не напоили вас пресной водой?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/27"
+  },
+  {
+   "id": "q.77.28",
+   "surah_number": 77,
+   "ayah": 28,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/28"
+  },
+  {
+   "id": "q.77.29",
+   "surah_number": 77,
+   "ayah": 29,
+   "text_ar": "ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+   "translation_ru": "Ступайте к тому, что вы считали ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/29"
+  },
+  {
+   "id": "q.77.30",
+   "surah_number": 77,
+   "ayah": 30,
+   "text_ar": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّ ذِى ثَلَـٰثِ شُعَبٍ",
+   "translation_ru": "Ступайте к тени с тремя разветвлениями.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/30"
+  },
+  {
+   "id": "q.77.31",
+   "surah_number": 77,
+   "ayah": 31,
+   "text_ar": "لَّا ظَلِيلٍ وَلَا يُغْنِى مِنَ ٱللَّهَبِ",
+   "translation_ru": "Не прохладна она и от пламени не избавляет,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/31"
+  },
+  {
+   "id": "q.77.32",
+   "surah_number": 77,
+   "ayah": 32,
+   "text_ar": "إِنَّهَا تَرْمِى بِشَرَرٍ كَٱلْقَصْرِ",
+   "translation_ru": "а он бросает искры, подобные замку,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/32"
+  },
+  {
+   "id": "q.77.33",
+   "surah_number": 77,
+   "ayah": 33,
+   "text_ar": "كَأَنَّهُۥ جِمَـٰلَتٌ صُفْرٌ",
+   "translation_ru": "который выглядит словно желтые верблюды.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/33"
+  },
+  {
+   "id": "q.77.34",
+   "surah_number": 77,
+   "ayah": 34,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/34"
+  },
+  {
+   "id": "q.77.35",
+   "surah_number": 77,
+   "ayah": 35,
+   "text_ar": "هَـٰذَا يَوْمُ لَا يَنطِقُونَ",
+   "translation_ru": "В тот день они будут безмолвствовать,",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/35"
+  },
+  {
+   "id": "q.77.36",
+   "surah_number": 77,
+   "ayah": 36,
+   "text_ar": "وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ",
+   "translation_ru": "и не будет им дозволено оправдываться.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/36"
+  },
+  {
+   "id": "q.77.37",
+   "surah_number": 77,
+   "ayah": 37,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/37"
+  },
+  {
+   "id": "q.77.38",
+   "surah_number": 77,
+   "ayah": 38,
+   "text_ar": "هَـٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَـٰكُمْ وَٱلْأَوَّلِينَ",
+   "translation_ru": "Вот День различения! Мы собрали вас и тех, кто был прежде.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/38"
+  },
+  {
+   "id": "q.77.39",
+   "surah_number": 77,
+   "ayah": 39,
+   "text_ar": "فَإِن كَانَ لَكُمْ كَيْدٌ فَكِيدُونِ",
+   "translation_ru": "Если у вас есть какая-нибудь хитрость, то ухитритесь против Меня!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/39"
+  },
+  {
+   "id": "q.77.40",
+   "surah_number": 77,
+   "ayah": 40,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/40"
+  },
+  {
+   "id": "q.77.41",
+   "surah_number": 77,
+   "ayah": 41,
+   "text_ar": "إِنَّ ٱلْمُتَّقِينَ فِى ظِلَـٰلٍ وَعُيُونٍ",
+   "translation_ru": "А богобоязненные, воистину, пребудут среди сеней и источников",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/41"
+  },
+  {
+   "id": "q.77.42",
+   "surah_number": 77,
+   "ayah": 42,
+   "text_ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+   "translation_ru": "и плодов, каких только пожелают.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/42"
+  },
+  {
+   "id": "q.77.43",
+   "surah_number": 77,
+   "ayah": 43,
+   "text_ar": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+   "translation_ru": "Ешьте и пейте во здравие за то, что вы совершали!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/43"
+  },
+  {
+   "id": "q.77.44",
+   "surah_number": 77,
+   "ayah": 44,
+   "text_ar": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+   "translation_ru": "Так Мы вознаграждаем творящих добро.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/44"
+  },
+  {
+   "id": "q.77.45",
+   "surah_number": 77,
+   "ayah": 45,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/45"
+  },
+  {
+   "id": "q.77.46",
+   "surah_number": 77,
+   "ayah": 46,
+   "text_ar": "كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ",
+   "translation_ru": "Вкушайте и наслаждайтесь недолго, ведь вы являетесь грешниками.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/46"
+  },
+  {
+   "id": "q.77.47",
+   "surah_number": 77,
+   "ayah": 47,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/47"
+  },
+  {
+   "id": "q.77.48",
+   "surah_number": 77,
+   "ayah": 48,
+   "text_ar": "وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ",
+   "translation_ru": "Когда им говорят: «Поклонитесь!». - они не кланяются.",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/48"
+  },
+  {
+   "id": "q.77.49",
+   "surah_number": 77,
+   "ayah": 49,
+   "text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+   "translation_ru": "Горе в тот день тем, кто считает истину ложью!",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/49"
+  },
+  {
+   "id": "q.77.50",
+   "surah_number": 77,
+   "ayah": 50,
+   "text_ar": "فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ",
+   "translation_ru": "В какой же рассказ после этого вы уверуете?",
+   "translator": "Эльмир Кулиев",
+   "source_url": "https://quran.com/77/50"
+  }
+ ]
+}
