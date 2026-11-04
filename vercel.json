@@ -3,8 +3,18 @@
   "buildCommand": "npm --prefix client install && npm --prefix client run build",
   "outputDirectory": "client/dist",
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api" },
-    { "source": "/((?!api/|assets/|icon|manifest|sw\.js|theme-init\.js).*)", "destination": "/index.html" }
+    {
+      "source": "/api/(.*)",
+      "destination": "/api"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
   ],
-  "functions": { "api/index.js": { "maxDuration": 30 } }
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 30
+    }
+  }
 }
