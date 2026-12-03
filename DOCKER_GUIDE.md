@@ -34,4 +34,5 @@ docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
 3. `git clone <repo> /opt/huda && cd /opt/huda && cp .env.example .env` → заполнить.
 4. `docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build`
 5. Домен → публичный IP; HTTPS (Caddy `reverse_proxy 127.0.0.1:80`); затем `COOKIE_SECURE=true`.
-**Развёртывание на VM не выполнено — PENDING.**
+Скрипт первичной настройки ВМ: `deploy/ec2-user-data.sh` (не запускался).
+**Развёртывание на VM не выполнено — PENDING: нужен ваш облачный аккаунт (AWS/Azure/GCP) и доступ.**

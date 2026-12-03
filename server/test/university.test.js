@@ -59,10 +59,11 @@ test('2FA: включение, сессия только после кода, п
   assert.equal(lr.json.mfa_required, true); assert.equal((await l.req('GET', '/me')).json.user, null, 'сессии нет до ввода кода');
   assert.equal((await l.req('GET', '/progress')).status, 401);
   assert.equal((await l.req('POST', '/auth/2fa/verify', { code: '123456' })).status, 401);
-  assert.equal((await l.req('POST', '/auth/2fa/verify', { code: code(secret, 1) })).status, 200);
+  const used = code(secret, 1);   // один и тот же код дважды (иначе на границе 30-секундного шага тест нестабилен)
+  assert.equal((await l.req('POST', '/auth/2fa/verify', { code: used })).status, 200);
   assert.equal((await l.req('GET', '/me')).json.user.email, email);
   const l2 = await new Client().init(); await l2.req('POST', '/auth/login', { email, password: PW });
-  assert.equal((await l2.req('POST', '/auth/2fa/verify', { code: code(secret, 1) })).status, 401, 'тот же код нельзя использовать повторно');
+  assert.equal((await l2.req('POST', '/auth/2fa/verify', { code: used })).status, 401, 'тот же код нельзя использовать повторно');
 });
 
 test('2FA: отключение требует пароль и код; затем вход без кода', async () => {
