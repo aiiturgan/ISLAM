@@ -23,7 +23,8 @@ const limiter = (n, message) => rateLimit({ windowMs: 15 * 60_000, limit: isProd
 const codeLimiter = limiter(10, 'Слишком много попыток ввода кода. Попробуйте позже.');
 const mailLimiter = limiter(5, 'Слишком много запросов письма. Попробуйте позже.');
 /** Письмо подтверждения (Gmail SMTP). Сбой почты не прерывает регистрацию. */
-const sendVerification = async (u) => sendMail(u.email, verifyTemplate(`${appUrl()}/verify-email?token=${await createVerifyToken(u.id)}`));
+// Сбой выдачи токена/почты не должен ломать регистрацию: пользователь создан, письмо можно запросить повторно.
+const sendVerification = async (u) => { try { return await sendMail(u.email, verifyTemplate(`${appUrl()}/verify-email?token=${await createVerifyToken(u.id)}`)); } catch (e) { console.error('[verify]', e.code || e.message); return { sent: false, mode: 'error' }; } };
 
 r.get('/csrf', (req, res) => res.json({ csrfToken: ensureCsrf(req, res) }));
 
