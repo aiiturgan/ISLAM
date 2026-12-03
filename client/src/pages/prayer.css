@@ -1,0 +1,73 @@
+/* Страница «Намаз»: изумрудный герой, расписание, трекер. Цвета — токены темы; герой фиксированно тёмно-изумрудный в обеих темах. */
+.pz { --em1: #0c3b2c; --em2: #145a41; --gold: #d8b25a; --gold-soft: rgba(216,178,90,.16); }
+.pz-hero { position: relative; overflow: hidden; border-radius: 24px; padding: clamp(20px, 4vw, 34px); color: #f3ecd8; background: linear-gradient(135deg, var(--em1), var(--em2)); box-shadow: var(--shadow); isolation: isolate; }
+.pz-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; opacity: .5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23d8b25a' stroke-opacity='.22' stroke-width='1'%3E%3Cpath d='M42 6l9 16 18 2-12 14 4 18-19-9-19 9 4-18L15 24l18-2z'/%3E%3Ccircle cx='42' cy='42' r='30'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image: linear-gradient(120deg, transparent 20%, #000 100%); mask-image: linear-gradient(120deg, transparent 20%, #000 100%); }
+.pz-hero h1 { color: #fff; margin: 0 0 4px; }
+.pz-hero .lead { color: rgba(243,236,216,.78); margin: 0; max-width: 60ch; }
+.pz-next { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: flex-end; justify-content: space-between; margin-top: 22px; }
+.pz-next .lbl { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.pz-next .name { font-family: var(--font-display); font-size: clamp(30px, 6vw, 46px); line-height: 1.1; color: #fff; }
+.pz-next .at { color: rgba(243,236,216,.8); }
+.pz-count { font-variant-numeric: tabular-nums; font-size: clamp(30px, 6vw, 44px); font-weight: 700; color: var(--gold); line-height: 1; }
+.pz-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; font-size: .92rem; color: rgba(243,236,216,.82); }
+.pz-meta span { display: inline-flex; align-items: center; gap: 6px; }
+
+.pz-grid { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); margin-top: 18px; }
+@media (min-width: 1100px) { .pz-grid.two { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } }
+.pz-card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: clamp(16px, 3vw, 24px); box-shadow: var(--shadow); min-width: 0; }
+.pz-card > h2 { font-size: 22px; margin: 0 0 4px; } .pz-card .sub { color: var(--muted); font-size: .9rem; margin: 0 0 16px; }
+
+/* местоположение */
+.pz-loc .cur { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; background: var(--card-2); border: 1px solid var(--line); margin-bottom: 14px; }
+.pz-loc .cur b { display: block; line-height: 1.25; overflow-wrap: anywhere; } .pz-loc .cur small { color: var(--muted); }
+.pz-ico { flex: none; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: var(--primary-soft); color: var(--primary); }
+.pz-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.pz-actions .btn { flex: 1 1 200px; }
+.pz-form { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); margin-top: 14px; }
+@media (min-width: 560px) { .pz-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; } }
+.pz-form .btn { min-height: 46px; }
+.pz-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.pz-chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; cursor: pointer; font-size: .88rem; }
+.pz-chip:hover, .pz-chip.on { border-color: var(--primary); background: var(--primary-soft); }
+.pz-set { margin-top: 16px; border-top: 1px dashed var(--line); padding-top: 14px; }
+.pz-set summary { cursor: pointer; color: var(--muted); font-size: .92rem; } .pz-set .body { display: grid; gap: 12px; margin-top: 12px; }
+.pz-set label.chk { display: flex; align-items: center; gap: 10px; min-height: 40px; }
+
+/* расписание */
+.pz-times { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.pz-time { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); }
+.pz-time .ic { color: var(--primary); } .pz-time .n { font-size: .92rem; color: var(--muted); } .pz-time .t { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.pz-time.past { opacity: .62; }
+.pz-time.next { border-color: var(--gold); background: linear-gradient(160deg, var(--gold-soft), transparent 70%), var(--surface); box-shadow: 0 0 0 1px var(--gold), 0 12px 28px -16px var(--gold); opacity: 1; }
+.pz-time.next .tag { position: absolute; top: 12px; right: 12px; font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5a4310; background: var(--gold); padding: 2px 8px; border-radius: 999px; }
+.pz-empty { padding: 28px 12px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 18px; }
+.pz-skel { height: 96px; border-radius: 18px; background: linear-gradient(90deg, var(--card-2), var(--surface), var(--card-2)); background-size: 200% 100%; animation: pzs 1.4s linear infinite; } @keyframes pzs { to { background-position: -200% 0; } }
+
+/* трекер */
+.pz-today { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 560px) { .pz-today { grid-template-columns: 150px minmax(0, 1fr); } }
+.pz-ring { position: relative; width: 140px; height: 140px; margin: 0 auto; }
+.pz-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); } .pz-ring .bg { stroke: var(--line); } .pz-ring .fg { stroke: var(--primary); transition: stroke-dashoffset .5s var(--ease); }
+.pz-ring .c { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; line-height: 1.15; }
+.pz-ring .c b { font-size: 30px; font-family: var(--font-display); } .pz-ring .c small { color: var(--muted); }
+.pz-list { display: grid; gap: 8px; }
+.pz-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 54px; padding: 8px 14px; text-align: left; cursor: pointer; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); }
+.pz-row:hover { border-color: var(--primary); }
+.pz-row .nm { flex: 1; min-width: 0; font-weight: 600; } .pz-row .st { font-size: .8rem; color: var(--muted); font-weight: 400; display: block; }
+.pz-row .box { flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; color: transparent; transition: all .2s var(--ease); }
+.pz-row.done { background: var(--primary-soft); border-color: var(--primary); } .pz-row.done .box { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); } .pz-row.done .st { color: var(--ok); }
+.pz-row:disabled { opacity: .6; cursor: default; }
+.pz-week { margin-top: 22px; overflow-x: auto; } .pz-week h3 { font-size: 18px; margin-bottom: 10px; }
+.pz-wk { display: grid; grid-template-columns: 56px repeat(7, minmax(0, 1fr)); gap: 6px 4px; align-items: center; }
+.pz-wk .h { text-align: center; font-size: .72rem; color: var(--muted); line-height: 1.2; } .pz-wk .h.today { color: var(--primary); font-weight: 700; }
+.pz-wk .pn { font-size: .85rem; color: var(--muted); }
+.pz-dot { justify-self: center; width: min(26px, 100%); aspect-ratio: 1; height: auto; border-radius: 50%; border: 1.5px solid var(--line); background: transparent; cursor: pointer; display: grid; place-items: center; color: transparent; padding: 0; }
+.pz-dot.on { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); } .pz-dot:disabled { cursor: default; }
+.pz-wk .sum { text-align: center; font-size: .78rem; font-weight: 700; color: var(--primary); }
+.pz-login { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: 14px; background: var(--primary-soft); margin-bottom: 14px; }
+@media (max-width: 480px) { .pz-time .t { font-size: 24px; } .pz-times { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.pz-time:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 700px) { .pz-time:last-child:nth-child(odd) { grid-column: auto; } }
