@@ -132,7 +132,7 @@ r.get('/admin/audit', adminOnly, wrap(async (req, res) => res.json({ log: (await
 
 r.get('/admin/settings/ai', adminOnly, wrap(async (req, res) => {
   const v = (await q("select value from settings where key='ai'")).rows[0].value;
-  res.json({ settings: v, api_key_configured: !!process.env.ANTHROPIC_API_KEY, env_model_override: process.env.AI_MODEL || null });
+  res.json({ settings: v, api_key_configured: !!(process.env.GEMINI_API_KEY || process.env.ANTHROPIC_API_KEY), provider: process.env.GEMINI_API_KEY ? 'gemini' : process.env.ANTHROPIC_API_KEY ? 'anthropic' : null, env_model_override: process.env.AI_MODEL || null });
 }));
 r.put('/admin/settings/ai', adminOnly, wrap(async (req, res) => {
   const p = z.object({ enabled: z.boolean(), model: z.string().min(3).max(80), min_status: STATUS, max_tokens: z.number().int().min(200).max(4000) }).safeParse(req.body);

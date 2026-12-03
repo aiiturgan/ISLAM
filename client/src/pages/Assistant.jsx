@@ -22,7 +22,7 @@ export default function Assistant() {
   return (
     <div className="stack">
       <div><h1>AI-ассистент</h1><p className="muted">Отвечает только на основе материалов базы знаний HUDA и показывает источники. Если подтверждённого ответа нет — честно сообщает об этом. Это не фетва.</p></div>
-      {notReady && <div className="notice warn"><b>Ассистент не подключён.</b> {st.data.enabled ? 'На сервере не задан ключ ANTHROPIC_API_KEY (файл server/.env, см. .env.example). Интеграция готова: после добавления ключа и перезапуска сервера ассистент заработает.' : 'Ассистент отключён администратором.'}</div>}
+      {notReady && <div className="notice warn"><b>Ассистент не подключён.</b> {st.data.enabled ? 'На сервере не задан ключ GEMINI_API_KEY (файл server/.env, см. .env.example). Интеграция готова: после добавления ключа и перезапуска сервера ассистент заработает.' : 'Ассистент отключён администратором.'}</div>}
       {st.data && st.data.min_status !== 'verified' && st.data.min_status !== 'published' && <div className="notice small">Пока в базе нет материалов со статусом «проверено», ассистент использует и материалы «требует проверки» и обязан сообщать об этом. Администратор может ограничить источники только проверенными.</div>}
       <div className="chat">
         <div className="chat-list card" style={{ padding: 12 }}>

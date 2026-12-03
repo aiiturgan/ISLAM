@@ -15,7 +15,7 @@ npm start          # сборка клиента + запуск сервера  
 ## Что нужно добавить для полной работы (`server/.env`, образец — `server/.env.example`)
 | Переменная | Назначение |
 |---|---|
-| `ANTHROPIC_API_KEY` | **Ключ AI-ассистента.** Без него раздел «Ассистент» честно сообщает «не настроен» (ничего не имитируется). Ключ живёт только на сервере. |
+| `GEMINI_API_KEY` | **Ключ AI-ассистента (Google Gemini)**, опционально `GEMINI_MODEL` (по умолчанию `gemini-2.5-flash`). Имеет приоритет над `ANTHROPIC_API_KEY`. Без любого из ключей раздел «Ассистент» честно сообщает «не настроен» (ничего не имитируется). Ключ живёт только на сервере. |
 | `JWT_SECRET` | Обязателен в production (`node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"`). |
 | `DATABASE_URL` | Внешний PostgreSQL (по умолчанию — встроенный для разработки). |
 | `NODE_ENV=production`, `TRUST_PROXY=1` | За reverse-proxy с HTTPS (cookie становятся `Secure`). |
@@ -53,6 +53,12 @@ client/    React + Vite: интерфейс, PWA (manifest, service worker, ик
 1. Создайте базу и получите `DATABASE_URL` (для облачных БД обычно с `?sslmode=require`).
 2. Один раз с вашего компьютера загрузите схему и контент в эту базу:
    `DATABASE_URL="postgres://…" ADMIN_EMAIL="you@mail.com" ADMIN_PASSWORD="сильный-пароль" npm --prefix server run setup`
-3. В Vercel → Project → Settings → Environment Variables задайте: `DATABASE_URL`, `JWT_SECRET` (длинная случайная строка), `TRUST_PROXY=1`, опционально `ANTHROPIC_API_KEY`.
+3. В Vercel → Project → Settings → Environment Variables задайте: `DATABASE_URL`, `JWT_SECRET` (длинная случайная строка), `TRUST_PROXY=1`, `GEMINI_API_KEY` (и при желании `GEMINI_MODEL`, `SMTP_*`, `APP_URL`). После добавления переменных — Redeploy.
+
+### Настройка Gemini
+1. Получите ключ: https://aistudio.google.com/apikey.
+2. Локально: в `server/.env` добавьте строку `GEMINI_API_KEY=ваш_ключ` (файл в `.gitignore`, в Git не попадает) и перезапустите сервер.
+3. Vercel: Project → Settings → Environment Variables → Add → имя `GEMINI_API_KEY`, значение — ключ, окружения Production (+Preview), **не** помечайте как публичную; затем Deployments → Redeploy.
+4. Ключ используется только на сервере (`server/src/ai.js`), в браузер и логи не попадает. Вопрос ограничен 1500 символами, 15 запросов/мин на пользователя; ответы строятся только по базе знаний HUDA.
 4. Деплой: подключите репозиторий на vercel.com (Framework Preset — *Other*; настройки берутся из `vercel.json`) или `npx vercel --prod`.
 Ограничения serverless: лимит запросов хранится в памяти каждого экземпляра функции (для строгой защиты нужен общий стор, напр. Redis); ответ AI ограничен `maxDuration: 30` с.
