@@ -38,6 +38,12 @@ r.delete('/favorites', wrap(async (req, res) => {
   res.json({ ok: true });
 }));
 
+// удаление собственных учебных данных (прогресс, результаты тестов, история); аккаунт остаётся
+r.delete('/progress', wrap(async (req, res) => {
+  for (const t of ['user_progress', 'quiz_results', 'activity']) await q(`delete from ${t} where user_id=$1`, [req.user.id]);
+  res.json({ ok: true });
+}));
+
 // трекер намазов
 const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 r.get('/prayer-log', wrap(async (req, res) => {

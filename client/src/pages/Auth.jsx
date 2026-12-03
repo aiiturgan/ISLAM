@@ -1,5 +1,6 @@
-import { useState } from 'react';
-import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { Link, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
+import { post } from '../api';
 import { useAuth } from '../auth';
 import { Logo, Spinner } from '../components';
 
@@ -17,9 +18,19 @@ function Shell({ title, sub, children }) {
 }
 
 export function Login() {
-  const { login } = useAuth(); const nav = useNavigate(); const loc = useLocation();
+  const { login, verify2fa } = useAuth(); const nav = useNavigate(); const loc = useLocation();
+  const [mfa, setMfa] = useState(false); const [code, setCode] = useState('');
   const [f, setF] = useState({ email: '', password: '' }); const [err, setErr] = useState(null); const [busy, setBusy] = useState(false);
-  const submit = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { await login(f.email, f.password); nav(loc.state?.from || '/', { replace: true }); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+  const submit = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { const r = await login(f.email, f.password); if (r.mfa) setMfa(true); else nav(loc.state?.from || '/', { replace: true }); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+  const submit2 = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { await verify2fa(code); nav(loc.state?.from || '/', { replace: true }); } catch (x) { setErr(x.message); if (x.code === 'mfa_expired') setMfa(false); } finally { setBusy(false); } };
+  if (mfa) return (
+    <Shell title="Код подтверждения" sub="Введите 6-значный код из приложения-аутентификатора.">
+      <form onSubmit={submit2} noValidate>
+        <div className="field"><label htmlFor="c">Код из приложения</label><input id="c" className="input" autoFocus autoComplete="one-time-code" inputMode="numeric" maxLength={6} value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))} /></div>
+        {err && <div className="notice err" role="alert" style={{ marginBottom: 12 }}>{err}</div>}
+        <button className="btn primary" style={{ width: '100%' }} disabled={busy || code.length !== 6}>{busy ? <Spinner /> : 'Подтвердить'}</button>
+      </form>
+    </Shell>);
   return (
     <Shell title="Вход">
       <form onSubmit={submit} noValidate>
@@ -47,6 +58,23 @@ export function Register() {
         <button className="btn primary" style={{ width: '100%' }} disabled={busy}>{busy ? <Spinner /> : 'Зарегистрироваться'}</button>
       </form>
       <p className="center small" style={{ marginTop: 16 }}>Уже есть аккаунт? <Link to="/login">Войти</Link></p>
+    </Shell>
+  );
+}
+
+export function VerifyEmail() {
+  const [sp] = useSearchParams(); const token = sp.get('token') || '';
+  const { refresh, user } = useAuth(); const [state, setState] = useState('loading'); const [msg, setMsg] = useState('');
+  useEffect(() => {
+    if (!token) { setState('err'); setMsg('В ссылке нет токена.'); return; }
+    post('/auth/verify-email', { token }).then(() => { setState('ok'); if (user) refresh().catch(() => {}); }).catch((e) => { setState('err'); setMsg(e.message); });
+  }, [token]); // eslint-disable-line
+  return (
+    <Shell title={state === 'ok' ? 'Email подтверждён' : state === 'err' ? 'Не удалось подтвердить' : 'Подтверждаем…'}>
+      {state === 'loading' && <div className="center"><Spinner /></div>}
+      {state === 'ok' && <div className="notice">Спасибо! Ваш адрес подтверждён.</div>}
+      {state === 'err' && <div className="notice err" role="alert">{msg} Войдите и запросите новое письмо — оно придёт по кнопке в верхней части страницы.</div>}
+      <p className="center" style={{ marginTop: 16 }}><Link className="btn primary" to={user ? '/' : '/login'}>{user ? 'На главную' : 'Войти'}</Link></p>
     </Shell>
   );
 }

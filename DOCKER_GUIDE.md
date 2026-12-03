@@ -1,0 +1,37 @@
+# DOCKER_GUIDE — HUDA
+
+> **Статус:** файлы написаны и проверены статически (структура compose, запуск backend в production-режиме против отдельной PostgreSQL). **`docker build` / `docker compose up` не запускались — Docker не установлен на машине разработки.** Выполните шаги ниже на машине с Docker.
+
+## Архитектура
+```
+Браузер → proxy (nginx :8080) ─┬─ /     → frontend (nginx, статический React, fallback на index.html)
+                               └─ /api/ → backend (Express :3000) → db (PostgreSQL 17, том pgdata)
+```
+Сеть `data` — internal (только db и backend), у БД нет публикуемых портов; наружу публикуется только proxy. Multi-stage сборки, backend/nginx работают не от root, healthchecks, `restart`. В Docker используется отдельный контейнер PostgreSQL и `DATABASE_URL` (встроенный embedded-postgres не запускается). Прежний режим `npm start` / `npm run dev:*` не изменён.
+
+## Локальный запуск
+```bash
+cp .env.example .env        # задайте POSTGRES_PASSWORD, JWT_SECRET, ADMIN_PASSWORD
+docker compose config
+docker compose up -d --build
+docker compose ps           # все сервисы healthy
+```
+Откройте http://localhost:8080. При первом старте backend применяет миграции, импортирует `content/` (если БД пуста) и создаёт администратора (`ADMIN_EMAIL` / `ADMIN_PASSWORD`).
+Проверка: `curl localhost:8080/api/health`; регистрация → вход → 2FA в профиле; `docker compose restart backend` и `docker compose down` + `up -d` — данные сохраняются (том `pgdata`).
+> ⚠ **Не выполняйте `docker compose down -v`** без резервной копии — флаг `-v` удаляет том с данными.
+Письма подтверждения уходят только при настроенном Gmail SMTP (`.env.example`).
+
+## Production-надстройка
+```bash
+# в .env: HTTP_PORT=80, COOKIE_SECURE=true (если HTTPS), APP_URL=https://ваш-домен
+docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+```
+Добавляет обязательные секреты, read-only ФС, `cap_drop: ALL`, лимиты памяти, ротацию логов. HTTPS терминируйте перед nginx (Caddy/certbot/балансировщик). Если открывать сайт по `http://` при `COOKIE_SECURE=true`, браузер не сохранит сессию.
+
+## IaaS (Ubuntu / AWS EC2) — подготовка, не выполнялось
+1. VM Ubuntu 22.04/24.04; Security Group: 22 (ваш IP), 80, 443; порт БД не открывать.
+2. `curl -fsSL https://get.docker.com | sh && sudo usermod -aG docker $USER`
+3. `git clone <repo> /opt/huda && cd /opt/huda && cp .env.example .env` → заполнить.
+4. `docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build`
+5. Домен → публичный IP; HTTPS (Caddy `reverse_proxy 127.0.0.1:80`); затем `COOKIE_SECURE=true`.
+**Развёртывание на VM не выполнено — PENDING.**

@@ -13,7 +13,7 @@ export async function ensureAdmin() {
   let password = process.env.ADMIN_PASSWORD; let generated = false;
   if (!password) { password = crypto.randomBytes(9).toString('base64url'); generated = true; }
   const hash = await bcrypt.hash(password, 12);
-  await q(`insert into users(email,password_hash,display_name,role) values ($1,$2,$3,'admin') on conflict (email) do update set role='admin'`, [email, hash, process.env.ADMIN_NAME || 'Администратор']);
+  await q(`insert into users(email,password_hash,display_name,role,email_verified_at) values ($1,$2,$3,'admin',now()) on conflict (email) do update set role='admin'`, [email, hash, process.env.ADMIN_NAME || 'Администратор']);
   if (generated) {
     fs.writeFileSync(path.join(ROOT, '.dev-admin.txt'), `email: ${email}\npassword: ${password}\n`);
     console.log(`[admin] создан администратор ${email}. Пароль записан в server/.dev-admin.txt (файл в .gitignore). Смените его после входа.`);

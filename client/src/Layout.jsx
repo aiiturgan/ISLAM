@@ -3,6 +3,7 @@ import { NavLink, Outlet, Link, useLocation } from 'react-router-dom';
 import { Icon, Logo } from './components';
 import { useAuth } from './auth';
 import { useTheme } from './theme';
+import { post } from './api';
 
 const NAV = [
   { to: '/', label: 'Главная', icon: 'home', end: true },
@@ -27,6 +28,12 @@ function ThemeButton() {
     <Icon name={theme === 'dark' ? 'moon' : 'sun'} /><span className="label">{label}{pref === 'system' ? ' (авто)' : ''}</span></button>;
 }
 
+function VerifyBanner() {
+  const [state, setState] = useState('idle');
+  const send = async () => { setState('busy'); try { await post('/auth/resend-verification'); setState('sent'); } catch { setState('err'); } };
+  return <div className="notice small" role="status" style={{ marginBottom: 14 }}>Email не подтверждён. {state === 'sent' ? 'Письмо отправлено — проверьте почту (и папку «Спам»).' : state === 'err' ? 'Не удалось отправить, попробуйте позже.' : <>Подтвердите адрес по ссылке из письма. <button className="btn sm" onClick={send} disabled={state === 'busy'}>Отправить письмо ещё раз</button></>}</div>;
+}
+
 export default function Layout() {
   const { user, logout } = useAuth();
   const [sheet, setSheet] = useState(false);
@@ -45,7 +52,7 @@ export default function Layout() {
             : <NavLink to="/login" className="nav-link"><Icon name="user" /><span>Войти</span></NavLink>}
         </div>
       </aside>
-      <main className="main" id="main"><div className="page-enter" key={loc.pathname}><Outlet /></div></main>
+      <main className="main" id="main">{user && !user.email_verified && <VerifyBanner />}<div className="page-enter" key={loc.pathname}><Outlet /></div></main>
 
       <nav className="tabbar" aria-label="Нижняя навигация">
         {TABS.map((t) => <NavLink key={t.to} to={t.to} end={t.end} className={({ isActive }) => 'tab' + (isActive ? ' active' : '')}><Icon name={t.icon} />{t.label === 'AI-ассистент' ? 'Ассистент' : t.label}</NavLink>)}

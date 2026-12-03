@@ -1,28 +1,27 @@
 import crypto from 'node:crypto';
-import fs from 'node:fs';
-import path from 'node:path';
 import jwt from 'jsonwebtoken';
-import { q, ROOT } from './db.js';
-
-const isProd = process.env.NODE_ENV === 'production';
-
-function secret() {
-  if (process.env.JWT_SECRET) return process.env.JWT_SECRET;
-  if (isProd) throw new Error('JWT_SECRET обязателен в production');
-  const f = path.join(ROOT, '.dev-secret');           // только для локальной разработки, файл в .gitignore
-  if (!fs.existsSync(f)) fs.writeFileSync(f, crypto.randomBytes(48).toString('hex'));
-  return fs.readFileSync(f, 'utf8');
-}
-let _secret; const S = () => (_secret ||= secret());
+import { q } from './db.js';
+import { jwtSecret as S, isProd } from './secrets.js';
 
 const COOKIE = 'huda_session', CSRF = 'huda_csrf', MAXAGE = 7 * 24 * 3600 * 1000;
-const baseCookie = { sameSite: 'lax', secure: isProd, path: '/' };
+// Secure-cookie по умолчанию в production (нужен HTTPS). Для работы по http (локальный Docker) задайте COOKIE_SECURE=false, иначе браузер не сохранит сессию.
+const cookieSecure = process.env.COOKIE_SECURE ? process.env.COOKIE_SECURE === 'true' : isProd;
+const baseCookie = { sameSite: 'lax', secure: cookieSecure, path: '/' };
+const MFA = 'huda_mfa';
 
 export function issueSession(res, user) {
   const token = jwt.sign({ sub: user.id }, S(), { expiresIn: '7d' });
   res.cookie(COOKIE, token, { ...baseCookie, httpOnly: true, maxAge: MAXAGE });
 }
 export const clearSession = (res) => res.clearCookie(COOKIE, baseCookie);
+
+/** Пароль принят, но второй фактор ещё нет: выдаётся короткоживущий cookie (5 мин), НЕ дающий доступа к API. Сессия создаётся только после кода TOTP. */
+export const issueMfa = (res, user) => res.cookie(MFA, jwt.sign({ sub: user.id, purpose: 'mfa' }, S(), { expiresIn: '5m' }), { ...baseCookie, httpOnly: true, maxAge: 5 * 60 * 1000 });
+export function readMfa(req) {
+  const t = req.cookies[MFA]; if (!t) return null;
+  try { const p = jwt.verify(t, S()); return p.purpose === 'mfa' ? p : null; } catch { return null; }
+}
+export const clearMfa = (res) => res.clearCookie(MFA, baseCookie);
 
 export function ensureCsrf(req, res) {
   let t = req.cookies[CSRF];
@@ -41,7 +40,7 @@ async function loadUser(req) {
   const t = req.cookies[COOKIE]; if (!t) return null;
   try {
     const { sub } = jwt.verify(t, S());
-    const r = await q('select id,email,display_name,role,locale,theme_pref,is_active,created_at from users where id=$1', [sub]);
+    const r = await q('select id,email,display_name,role,locale,theme_pref,is_active,created_at,email_verified_at,totp_enabled from users where id=$1', [sub]);
     return r.rows[0]?.is_active ? r.rows[0] : null;
   } catch { return null; }
 }
@@ -60,4 +59,4 @@ export const requireRole = (...roles) => async (req, res, next) => {
 export async function audit(req, action, entity, entityId, details) {
   try { await q('insert into audit_log(user_id,action,entity,entity_id,details,ip) values ($1,$2,$3,$4,$5,$6)', [req.user?.id || null, action, entity || null, entityId || null, details ? JSON.stringify(details) : null, req.ip]); } catch (e) { console.error('audit', e.message); }
 }
-export const publicUser = (u) => ({ id: u.id, email: u.email, display_name: u.display_name, role: u.role, locale: u.locale, theme_pref: u.theme_pref });
+export const publicUser = (u) => ({ id: u.id, email: u.email, display_name: u.display_name, role: u.role, locale: u.locale, theme_pref: u.theme_pref, email_verified: !!u.email_verified_at, totp_enabled: !!u.totp_enabled });

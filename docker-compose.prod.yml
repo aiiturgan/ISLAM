@@ -1,0 +1,33 @@
+# Production-надстройка: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+# Отличия: порт публикуется через HTTP_PORT (в .env задайте HTTP_PORT=80), обязательные секреты (без значений по умолчанию), ограничения ресурсов, ротация логов, read-only ФС.
+# TLS: терминируйте HTTPS на балансировщике/Caddy/certbot перед этим nginx (см. DOCKER_GUIDE.md) и задайте COOKIE_SECURE=true.
+services:
+  db:
+    restart: always
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "5" } }
+    deploy: { resources: { limits: { memory: 512M } } }
+  backend:
+    restart: always
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    environment:
+      COOKIE_SECURE: ${COOKIE_SECURE:?Задайте COOKIE_SECURE=true (HTTPS) или false (только http)}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Задайте ADMIN_PASSWORD}
+      APP_URL: ${APP_URL:?Задайте публичный APP_URL}
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "5" } }
+    deploy: { resources: { limits: { memory: 512M } } }
+  frontend:
+    restart: always
+    read_only: true
+    tmpfs: [/tmp, /var/cache/nginx, /var/run]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  proxy:
+    restart: always
+    read_only: true
+    tmpfs: [/tmp, /var/cache/nginx, /var/run]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "5" } }

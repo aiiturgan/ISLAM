@@ -4,6 +4,7 @@ import { useAuth } from '../auth';
 import { useTheme } from '../theme';
 import { post } from '../api';
 import { useToast, Icon } from '../components';
+import { TwoFactorCard, DeleteAccountCard } from './TwoFactor';
 
 export default function Profile() {
   const { user, update, logout } = useAuth(); const { pref, setPref } = useTheme(); const toast = useToast(); const nav = useNavigate();
@@ -23,6 +24,7 @@ export default function Profile() {
         <div className="field"><label htmlFor="cp">Текущий пароль</label><input id="cp" type="password" autoComplete="current-password" className="input" value={pw.current} onChange={(e) => setPw({ ...pw, current: e.target.value })} /></div>
         <div className="field"><label htmlFor="np">Новый пароль</label><input id="np" type="password" autoComplete="new-password" className="input" value={pw.next} onChange={(e) => setPw({ ...pw, next: e.target.value })} /></div>
         {pwErr && <div className="notice err">{pwErr}</div>}<button className="btn" disabled={!pw.current || !pw.next}>Изменить пароль</button></form>
+      <TwoFactorCard /><DeleteAccountCard />
       <button className="btn danger" onClick={async () => { await logout(); nav('/'); }}><Icon name="out" width="18" /> Выйти</button>
     </div>
   );

@@ -14,3 +14,4 @@ client/dist/
 .env.*
 !.env.example
 server/.prod-admin.txt
+server/.dev-outbox/

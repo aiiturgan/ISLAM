@@ -1,0 +1,35 @@
+// Письмо подтверждения email через Gmail SMTP (nodemailer). Пароль — «пароль приложения» Google, только из переменных окружения.
+// Без SMTP: письмо не отправляется (предупреждение в лог). Для локальных проверок: MAIL_OUTBOX=1 — письма пишутся в server/.dev-outbox/ (включать только в разработке).
+import nodemailer from 'nodemailer';
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT } from './db.js';
+
+export const appUrl = () => (process.env.APP_URL || 'http://localhost:3000').replace(/\/$/, '');
+export const smtpConfigured = () => !!(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASSWORD);
+const port = () => Number(process.env.SMTP_PORT || 465);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+export const verifyTemplate = (url) => ({
+  subject: 'HUDA: подтвердите email',
+  text: `Подтвердите email: ${url} (ссылка действует 24 часа, работает один раз). Если вы не регистрировались — проигнорируйте письмо.`,
+  html: `<div style="font-family:Arial,sans-serif;max-width:520px;margin:auto;padding:24px;background:#fbf7ee;color:#103123"><h2 style="color:#0f5a3c">HUDA · هدى</h2><p>Спасибо за регистрацию! Подтвердите адрес — ссылка действует 24 часа.</p><p><a href="${esc(url)}" style="display:inline-block;padding:12px 20px;background:#0f5a3c;color:#fff;border-radius:8px;text-decoration:none">Подтвердить email</a></p><p style="font-size:12px;color:#555">Если кнопка не работает: ${esc(url)}</p></div>`,
+});
+
+/** Возвращает { sent, mode }. Ошибки не пробрасываются: сбой почты не должен ломать регистрацию. */
+export async function sendMail(to, tpl) {
+  try {
+    if (smtpConfigured()) {
+      await nodemailer.createTransport({ host: process.env.SMTP_HOST, port: port(), secure: port() === 465, auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASSWORD } })
+        .sendMail({ from: process.env.SMTP_FROM || `HUDA <${process.env.SMTP_USER}>`, to, subject: tpl.subject, text: tpl.text, html: tpl.html });
+      return { sent: true, mode: 'smtp' };
+    }
+    if (process.env.MAIL_OUTBOX) {
+      const dir = path.join(ROOT, '.dev-outbox'); fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(path.join(dir, `${Date.now()}-${Math.random().toString(36).slice(2, 6)}.json`), JSON.stringify({ to, subject: tpl.subject, text: tpl.text }, null, 2));
+      return { sent: true, mode: 'outbox' };
+    }
+    console.warn('[mail] SMTP не настроен — письмо не отправлено');
+    return { sent: false, mode: 'none' };
+  } catch (e) { console.error('[mail] ошибка отправки:', e.code || e.message); return { sent: false, mode: 'error' }; }
+}

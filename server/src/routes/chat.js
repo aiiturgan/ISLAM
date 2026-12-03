@@ -6,6 +6,7 @@ import { q } from '../db.js';
 import { requireAuth } from '../auth.js';
 import { retrieve, buildContext, SYSTEM_PROMPT } from '../rag.js';
 import { wrap } from './content.js';
+import { smtpConfigured } from '../mail.js';
 
 const r = Router();
 r.use('/chat', requireAuth);
@@ -36,6 +37,7 @@ r.post('/chat', wrap(async (req, res) => {
   if (!p.success) return res.status(400).json({ error: 'validation', message: p.error.issues[0].message });
   const settings = await getAi();
   if (settings.enabled === false) return res.status(503).json({ error: 'ai_disabled', message: 'AI-ассистент отключён администратором.' });
+  if (smtpConfigured() && !req.user.email_verified_at) return res.status(403).json({ error: 'email_not_verified', message: 'Подтвердите email, чтобы пользоваться ассистентом (письмо отправлено при регистрации).' });
   if (!process.env.ANTHROPIC_API_KEY) return res.status(503).json({ error: 'ai_not_configured', message: 'AI-ассистент не настроен: на сервере не задан ANTHROPIC_API_KEY (см. .env.example).' });
 
   let convId = p.data.conversation_id;
