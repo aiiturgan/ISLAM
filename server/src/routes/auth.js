@@ -6,7 +6,7 @@ import rateLimit, { ipKeyGenerator } from 'express-rate-limit';
 import { isProd, encrypt, decrypt } from '../secrets.js';
 import { issueSession, clearSession, issueMfa, readMfa, clearMfa, requireAuth, optionalAuth, publicUser, audit, ensureCsrf } from '../auth.js';
 import { createVerifyToken, consumeVerifyToken } from '../tokens.js';
-import { sendMail, verifyTemplate, appUrl } from '../mail.js';
+import { sendMail, verifyTemplate, resetTemplate, appUrl } from '../mail.js';
 import { newSecret, otpauthUrl, qrDataUrl, verifyTotp } from '../totp.js';
 
 const r = Router();
@@ -84,6 +84,29 @@ r.post('/auth/verify-email', validate(z.object({ token: z.string().max(200) })),
 r.post('/auth/resend-verification', requireAuth, mailLimiter, async (req, res) => {
   if (req.user.email_verified_at) return res.json({ ok: true, already: true });
   const m = await sendVerification(req.user); res.json({ ok: true, delivered: m.sent });
+});
+
+// ---------- восстановление пароля (токен 30 мин, в БД только хэш, одноразовый; ответ не раскрывает, есть ли такой email)
+const forgotLimiter = limiter(5, 'Слишком много запросов восстановления. Попробуйте позже.');
+r.post('/auth/forgot-password', forgotLimiter, validate(z.object({ email: z.string().trim().toLowerCase().email('Некорректный email').max(200) })), async (req, res) => {
+  const u = (await q('select id,email,is_active from users where email=$1', [req.body.email])).rows[0];
+  if (u?.is_active) {
+    const token = await createVerifyToken(u.id, 30, 'reset_password');
+    await sendMail(u.email, resetTemplate(`${appUrl()}/reset-password?token=${token}`));
+    await audit({ ...req, user: { id: u.id } }, 'password_reset_requested', 'user', u.id);
+  }
+  res.json({ ok: true, message: 'Если такой аккаунт существует, мы отправили письмо со ссылкой для восстановления.' });
+});
+r.post('/auth/reset-password', codeLimiter, validate(z.object({ token: z.string().max(200), password, confirm: z.string().max(128) })), async (req, res) => {
+  if (req.body.password !== req.body.confirm) return res.status(400).json({ error: 'validation', field: 'confirm', message: 'Пароли не совпадают.' });
+  const uid = await consumeVerifyToken(req.body.token, 'reset_password');
+  if (!uid) return res.status(400).json({ error: 'invalid_token', message: 'Ссылка недействительна или устарела. Запросите восстановление заново.' });
+  // меняются только пароль и служебные поля; пользователь, профиль и все данные остаются прежними
+  await q('update users set password_hash=$2, password_changed_at=now(), failed_logins=0, locked_until=null, email_verified_at=coalesce(email_verified_at, now()) where id=$1', [uid, await bcrypt.hash(req.body.password, 12)]);
+  await q("update user_tokens set used_at=now() where user_id=$1 and kind='reset_password' and used_at is null", [uid]);
+  await audit({ ...req, user: { id: uid } }, 'password_reset_done', 'user', uid);
+  clearSession(res);
+  res.json({ ok: true });
 });
 
 // ---------- 2FA (TOTP)

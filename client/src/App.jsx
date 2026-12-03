@@ -4,7 +4,7 @@ import Layout from './Layout';
 import { useAuth } from './auth';
 import { Loading, Empty } from './components';
 import Home from './pages/Home';
-import { Login, Register, VerifyEmail } from './pages/Auth';
+import { Login, Register, VerifyEmail, ForgotPassword, ResetPassword } from './pages/Auth';
 import { Courses, ModulePage, LessonPage } from './pages/Courses';
 import { Quran, SurahPage } from './pages/Quran';
 import Prayer from './pages/Prayer';
@@ -31,6 +31,8 @@ export default function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
       <Route path="/verify-email" element={<VerifyEmail />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/reset-password" element={<ResetPassword />} />
       <Route element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="courses" element={<Courses />} />

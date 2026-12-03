@@ -16,6 +16,12 @@ export const verifyTemplate = (url) => ({
   html: `<div style="font-family:Arial,sans-serif;max-width:520px;margin:auto;padding:24px;background:#fbf7ee;color:#103123"><h2 style="color:#0f5a3c">HUDA · هدى</h2><p>Спасибо за регистрацию! Подтвердите адрес — ссылка действует 24 часа.</p><p><a href="${esc(url)}" style="display:inline-block;padding:12px 20px;background:#0f5a3c;color:#fff;border-radius:8px;text-decoration:none">Подтвердить email</a></p><p style="font-size:12px;color:#555">Если кнопка не работает: ${esc(url)}</p></div>`,
 });
 
+export const resetTemplate = (url) => ({
+  subject: 'HUDA: восстановление пароля',
+  text: `Чтобы задать новый пароль, откройте ссылку: ${url} (действует 30 минут, работает один раз). Если вы не запрашивали восстановление — проигнорируйте письмо, пароль не изменится.`,
+  html: `<div style="font-family:Arial,sans-serif;max-width:520px;margin:auto;padding:24px;background:#fbf7ee;color:#103123"><h2 style="color:#0f5a3c">HUDA · هدى</h2><p>Вы запросили восстановление пароля. Ссылка действует 30 минут и работает один раз.</p><p><a href="${esc(url)}" style="display:inline-block;padding:12px 20px;background:#0f5a3c;color:#fff;border-radius:8px;text-decoration:none">Задать новый пароль</a></p><p style="font-size:12px;color:#555">Если кнопка не работает: ${esc(url)}<br>Не вы? Просто проигнорируйте письмо — пароль не изменится.</p></div>`,
+});
+
 /** Возвращает { sent, mode }. Ошибки не пробрасываются: сбой почты не должен ломать регистрацию. */
 export async function sendMail(to, tpl) {
   try {
