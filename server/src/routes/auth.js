@@ -121,7 +121,7 @@ r.post('/auth/reset-password', codeLimiter, validate(z.object({ token: z.string(
   const uid = await consumeVerifyToken(req.body.token, 'reset_password');
   if (!uid) return res.status(400).json({ error: 'invalid_token', message: 'Ссылка недействительна или устарела. Запросите восстановление заново.' });
   // меняются только пароль и служебные поля; пользователь, профиль и все данные остаются прежними
-  await q('update users set password_hash=$2, password_changed_at=now(), failed_logins=0, locked_until=null, email_verified_at=coalesce(email_verified_at, now()) where id=$1', [uid, await bcrypt.hash(req.body.password, 12)]);
+  await q('update users set password_hash=$2, password_changed_at=now(), session_version=session_version+1, failed_logins=0, locked_until=null, email_verified_at=coalesce(email_verified_at, now()) where id=$1', [uid, await bcrypt.hash(req.body.password, 12)]);
   await q("update user_tokens set used_at=now() where user_id=$1 and kind='reset_password' and used_at is null", [uid]);
   await audit({ ...req, user: { id: uid } }, 'password_reset_done', 'user', uid);
   clearSession(res);

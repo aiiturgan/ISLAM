@@ -39,11 +39,10 @@ export function csrfGuard(req, res, next) {
 async function loadUser(req) {
   const t = req.cookies[COOKIE]; if (!t) return null;
   try {
-    const { sub, iat, sv = 0, purpose } = jwt.verify(t, S());
+    const { sub, sv = 0, purpose } = jwt.verify(t, S());
     if (purpose) return null;   // служебные токены (второй шаг 2FA) не являются сессией
-    const r = await q('select id,email,display_name,role,locale,theme_pref,is_active,created_at,email_verified_at,totp_enabled,password_changed_at,verification_required,session_version from users where id=$1', [sub]);
+    const r = await q('select id,email,display_name,role,locale,theme_pref,is_active,created_at,email_verified_at,totp_enabled,verification_required,session_version from users where id=$1', [sub]);
     const u = r.rows[0];
-    if (u?.password_changed_at && iat <= Math.floor(new Date(u.password_changed_at).getTime() / 1000)) return null;   // сессия выдана до смены/сброса пароля
     if (!u?.is_active || sv !== u.session_version) return null;   // сессия отозвана выходом или сменой пароля
     return u.verification_required && !u.email_verified_at ? null : u;
   } catch { return null; }
