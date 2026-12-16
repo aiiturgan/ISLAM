@@ -4,8 +4,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
+import pg from 'pg';
 import { fileURLToPath } from 'node:url';
-import { Client } from './helpers.js';
+import { Client, signUp } from './helpers.js';
 import { hotp, stepNow } from '../src/totp.js';
 
 const OUTBOX = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '.dev-outbox');
@@ -13,7 +15,7 @@ const PW = 'Passw0rdTest'; let n = 0;
 const uniq = () => `${Date.now()}${++n}`;
 const reg = async (tag, pw = PW) => {
   const email = `u${uniq()}_${tag}@example.com`; const c = await new Client().init();
-  const r = await c.req('POST', '/auth/register', { email, password: pw, display_name: tag });   // тело запроса — как в исходном API
+  const r = await signUp(c, email, pw, tag);
   assert.equal(r.status, 201, JSON.stringify(r.json)); return { c, email };
 };
 const verifyToken = (email) => {
@@ -32,21 +34,51 @@ test('вход после выхода тем же паролем (регрес�
   }
 });
 
-test('подтверждение email: письмо, одноразовая ссылка, статус в профиле', async () => {
-  const { c, email } = await reg('verify');
-  assert.equal((await c.req('GET', '/me')).json.user.email_verified, false);
+test('активация только после подтверждения email; ссылка одноразовая', async () => {
+  const email = `u${uniq()}_verify@example.com`; const c = await new Client().init();
+  const r = await c.req('POST', '/auth/register', { email, password: PW, display_name: 'V' });
+  assert.equal(r.status, 201); assert.equal(r.json.verification_required, true); assert.equal(c.jar.huda_session, undefined, 'сессии нет');
+  assert.equal((await c.req('GET', '/progress')).status, 401);
+  const no = await c.req('POST', '/auth/login', { email, password: PW }); assert.equal(no.status, 403); assert.equal(no.json.error, 'email_not_verified');
+  assert.equal((await c.req('POST', '/auth/login', { email, password: PW + 'x' })).status, 401, 'без пароля статус не раскрывается');
   const token = verifyToken(email);
   assert.equal((await c.req('POST', '/auth/verify-email', { token: 'x'.repeat(30) })).status, 400);
   assert.equal((await c.req('POST', '/auth/verify-email', { token })).status, 200);
-  assert.equal((await c.req('GET', '/me')).json.user.email_verified, true);
   assert.equal((await c.req('POST', '/auth/verify-email', { token })).status, 400, 'повторное использование запрещено');
+  assert.equal((await c.req('POST', '/auth/login', { email, password: PW })).status, 200);
+  assert.equal((await c.req('GET', '/me')).json.user.email_verified, true);
   assert.equal((await c.req('POST', '/auth/resend-verification')).json.already, true);
 });
 
-test('повторная отправка аннулирует прежнюю ссылку; в БД токен не хранится открыто', async () => {
-  const { c, email } = await reg('resend'); const t1 = verifyToken(email);
-  assert.equal((await c.req('POST', '/auth/resend-verification')).status, 200); const t2 = verifyToken(email); assert.notEqual(t1, t2);
-  assert.equal((await c.req('POST', '/auth/verify-email', { token: t1 })).status, 400); assert.equal((await c.req('POST', '/auth/verify-email', { token: t2 })).status, 200);
+test('повторная отправка аннулирует прежнюю ссылку; истёкшая ссылка отклоняется', async () => {
+  const email = `u${uniq()}_resend@example.com`; const c = await new Client().init();
+  await c.req('POST', '/auth/register', { email, password: PW, display_name: 'R' }); const t1 = verifyToken(email);
+  assert.equal((await c.req('POST', '/auth/resend-verification', { email })).status, 200); const t2 = verifyToken(email); assert.notEqual(t1, t2);
+  assert.equal((await c.req('POST', '/auth/verify-email', { token: t1 })).status, 400);
+  const db = new pg.Client(process.env.DATABASE_URL); await db.connect();
+  await db.query("update user_tokens set expires_at = now() - interval '1 minute' where token_hash=$1", [crypto.createHash('sha256').update(t2).digest('hex')]); await db.end();
+  assert.equal((await c.req('POST', '/auth/verify-email', { token: t2 })).status, 400, 'истёкшая');
+});
+
+test('выход и смена пароля отзывают выданные JWT; поддельный JWT отклоняется', async () => {
+  const { c, email } = await reg('sess'); const stolen = c.jar.huda_session;
+  await c.req('POST', '/auth/logout');
+  const x = await new Client().init(); x.jar.huda_session = stolen;
+  assert.equal((await x.req('GET', '/progress')).status, 401);
+  x.jar.huda_session = stolen.slice(0, -3) + 'abc'; assert.equal((await x.req('GET', '/progress')).status, 401);
+  const a = await new Client().init(), b = await new Client().init();
+  await a.req('POST', '/auth/login', { email, password: PW }); await b.req('POST', '/auth/login', { email, password: PW });
+  assert.equal((await a.req('POST', '/me/password', { current: PW, next: PW + '2' })).status, 200);
+  assert.equal((await a.req('GET', '/progress')).status, 200); assert.equal((await b.req('GET', '/progress')).status, 401);
+});
+
+test('2FA: резервные коды одноразовые и заменяются новым набором', async () => {
+  const { c, email } = await reg('recov'); const secret = (await c.req('POST', '/2fa/setup')).json.manual_key;
+  const codes = (await c.req('POST', '/2fa/enable', { code: code(secret, -1) })).json.recovery_codes; assert.equal(codes.length, 10);
+  const login = async (value) => { const l = await new Client().init(); await l.req('POST', '/auth/login', { email, password: PW }); return (await l.req('POST', '/auth/2fa/verify', { code: value })).status; };
+  assert.equal(await login(codes[0]), 200); assert.equal(await login(codes[0]), 401, 'повторно нельзя');
+  const fresh = (await c.req('POST', '/2fa/recovery-codes', { password: PW, code: codes[1] })).json.recovery_codes; assert.equal(fresh.length, 10);
+  assert.equal(await login(codes[2]), 401, 'старый набор отменён'); assert.equal(await login(fresh[0]), 200);
 });
 
 test('2FA: включение, сессия только после кода, повтор кода запрещён, неверный код', async () => {

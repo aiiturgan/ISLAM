@@ -1,10 +1,10 @@
 // Трекер намазов (prayer_log): CRUD, авторизация, изоляция пользователей, валидация.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { Client } from './helpers.js';
+import { Client, signUp } from './helpers.js';
 
 let n = 0;
-const user = async () => { const c = await new Client().init(); const r = await c.req('POST', '/auth/register', { email: `pl${Date.now()}${++n}@example.com`, password: 'Passw0rdTest', display_name: 'Тест' }); assert.equal(r.status, 201); return c; };
+const user = async () => { const c = await new Client().init(); const r = await signUp(c, `pl${Date.now()}${++n}@example.com`, 'Passw0rdTest', 'Тест'); assert.equal(r.status, 201); return c; };
 const day = new Date().toISOString().slice(0, 10);
 
 test('трекер намазов: создание, чтение, отмена; чужие данные недоступны; без входа — 401', async () => {

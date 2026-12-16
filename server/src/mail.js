@@ -5,8 +5,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './db.js';
 
-export const appUrl = () => (process.env.APP_URL || 'http://localhost:3000').replace(/\/$/, '');
+export const appUrl = () => {
+  // в Preview ссылки из писем должны вести на сам Preview, а не на боевой сайт
+  const preview = process.env.VERCEL_ENV === 'preview' && (process.env.VERCEL_BRANCH_URL || process.env.VERCEL_URL);
+  return preview ? `https://${preview}` : (process.env.APP_URL || 'http://localhost:3000').replace(/\/$/, '');
+};
 export const smtpConfigured = () => !!(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASSWORD);
+/** Есть ли куда отправлять письма (без этого обязательное подтверждение email заблокировало бы регистрацию). */
+export const mailEnabled = () => smtpConfigured() || !!process.env.MAIL_OUTBOX;
 const port = () => Number(process.env.SMTP_PORT || 465);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 

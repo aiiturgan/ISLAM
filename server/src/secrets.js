@@ -2,13 +2,15 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT } from './db.js';
+import { ROOT, databaseUrl } from './db.js';
 
 export const isProd = process.env.NODE_ENV === 'production';
 let _s;
 export function jwtSecret() {
   if (_s) return _s;
   if (process.env.JWT_SECRET) return (_s = process.env.JWT_SECRET);
+  // только Vercel Preview без своего JWT_SECRET: ключ выводится из секретной строки подключения к Preview-базе
+  if (process.env.VERCEL_ENV === 'preview' && databaseUrl()) return (_s = crypto.createHmac('sha256', databaseUrl()).update('huda-preview-jwt').digest('hex'));
   if (isProd) throw new Error('JWT_SECRET обязателен в production');
   const f = path.join(ROOT, '.dev-secret');
   if (!fs.existsSync(f)) fs.writeFileSync(f, crypto.randomBytes(48).toString('hex'));

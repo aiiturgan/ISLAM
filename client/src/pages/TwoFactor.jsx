@@ -5,12 +5,24 @@ import { useAuth } from '../auth';
 import { Spinner, useToast } from '../components';
 
 const digits = (v) => v.replace(/\D/g, '').slice(0, 6);
+const anyCode = (v) => v.replace(/[^0-9a-fA-F-]/g, '').slice(0, 11);   // код приложения или резервный
+
+function RecoveryCodes({ codes, onClose }) {
+  return (
+    <div className="stack">
+      <div className="notice warn small">Сохраните резервные коды: каждый работает один раз и заменяет код из приложения. Больше они не будут показаны.</div>
+      <pre style={{ userSelect: 'all', margin: 0 }}>{codes.join('\n')}</pre>
+      <div><button type="button" className="btn primary" onClick={onClose}>Я сохранил(а) коды</button></div>
+    </div>);
+}
 
 /** Настройка TOTP: QR-код → код из приложения → включено. */
 export function TwoFactorSetup({ onDone, onCancel }) {
+  const [codes, setCodes] = useState(null);
   const [qr, setQr] = useState(null); const [key, setKey] = useState(''); const [code, setCode] = useState(''); const [err, setErr] = useState(null); const [busy, setBusy] = useState(false);
   const start = async () => { setBusy(true); setErr(null); try { const r = await post('/2fa/setup'); setQr(r.qr); setKey(r.manual_key); } catch (e) { setErr(e.message); } finally { setBusy(false); } };
-  const enable = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { await post('/2fa/enable', { code }); onDone(); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+  const enable = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { setCodes((await post('/2fa/enable', { code })).recovery_codes); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+  if (codes) return <RecoveryCodes codes={codes} onClose={onDone} />;
   if (!qr) return (
     <div className="stack">
       <p className="muted small">Понадобится приложение-аутентификатор: Google Authenticator, Microsoft Authenticator или совместимое.</p>
@@ -32,6 +44,8 @@ export function TwoFactorSetup({ onDone, onCancel }) {
 export function TwoFactorCard() {
   const { user, refresh } = useAuth(); const toast = useToast();
   const [mode, setMode] = useState(null); const [f, setF] = useState({ password: '', code: '' }); const [err, setErr] = useState(null);
+  const [codes, setCodes] = useState(null);
+  const renew = async () => { setErr(null); try { setCodes((await post('/2fa/recovery-codes', f)).recovery_codes); setF({ password: '', code: '' }); } catch (x) { setErr(x.message); } };
   const off = async (e) => { e.preventDefault(); setErr(null); try { await post('/2fa/disable', f); toast('2FA отключена'); setMode(null); setF({ password: '', code: '' }); await refresh(); } catch (x) { setErr(x.message); } };
   return (
     <div className="card stack">
@@ -39,13 +53,14 @@ export function TwoFactorCard() {
       <p className="small muted">Статус: <b>{user.totp_enabled ? 'включена' : 'отключена'}</b>. При входе, кроме пароля, потребуется код из приложения.</p>
       {!user.totp_enabled && mode !== 'setup' && <div><button className="btn primary" onClick={() => setMode('setup')}>Включить 2FA</button></div>}
       {mode === 'setup' && <TwoFactorSetup onDone={async () => { setMode(null); toast('2FA включена'); await refresh(); }} onCancel={() => setMode(null)} />}
-      {user.totp_enabled && mode !== 'disable' && <div><button className="btn danger" onClick={() => setMode('disable')}>Отключить 2FA</button></div>}
-      {mode === 'disable' && <form className="stack" onSubmit={off}>
+      {codes && <RecoveryCodes codes={codes} onClose={() => { setCodes(null); setMode(null); }} />}
+      {user.totp_enabled && mode !== 'disable' && <div><button className="btn" onClick={() => setMode('disable')}>Отключить 2FA / новые резервные коды</button></div>}
+      {mode === 'disable' && !codes && <form className="stack" onSubmit={off}>
         <p className="small">Подтвердите личность: пароль и текущий код из приложения.</p>
         <div className="field"><label htmlFor="dp">Пароль</label><input id="dp" type="password" autoComplete="current-password" className="input" value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} required /></div>
-        <div className="field"><label htmlFor="dc">Код из приложения</label><input id="dc" className="input" inputMode="numeric" maxLength={6} value={f.code} onChange={(e) => setF({ ...f, code: digits(e.target.value) })} required /></div>
+        <div className="field"><label htmlFor="dc">Код из приложения или резервный</label><input id="dc" className="input" maxLength={11} value={f.code} onChange={(e) => setF({ ...f, code: anyCode(e.target.value) })} required /></div>
         {err && <div className="notice err">{err}</div>}
-        <div className="row"><button className="btn danger">Отключить</button><button type="button" className="btn" onClick={() => setMode(null)}>Отмена</button></div></form>}
+        <div className="row"><button className="btn danger">Отключить</button><button type="button" className="btn" onClick={renew}>Новые резервные коды</button><button type="button" className="btn" onClick={() => setMode(null)}>Отмена</button></div></form>}
     </div>);
 }
 
@@ -61,7 +76,7 @@ export function DeleteAccountCard() {
       {!open ? <div><button className="btn danger" onClick={() => setOpen(true)}>Удалить аккаунт…</button></div> : <form className="stack" onSubmit={remove}>
         <div className="notice warn small">Будут удалены профиль, прогресс, результаты, закладки и диалоги с ассистентом. Действие необратимо.</div>
         <div className="field"><label htmlFor="xp">Пароль</label><input id="xp" type="password" autoComplete="current-password" className="input" value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} required /></div>
-        {user.totp_enabled && <div className="field"><label htmlFor="xc">Код из приложения (2FA)</label><input id="xc" className="input" inputMode="numeric" maxLength={6} value={f.code} onChange={(e) => setF({ ...f, code: digits(e.target.value) })} required /></div>}
+        {user.totp_enabled && <div className="field"><label htmlFor="xc">Код 2FA или резервный</label><input id="xc" className="input" maxLength={11} value={f.code} onChange={(e) => setF({ ...f, code: anyCode(e.target.value) })} required /></div>}
         {err && <div className="notice err">{err}</div>}
         <div className="row"><button className="btn danger">Удалить навсегда</button><button type="button" className="btn" onClick={() => setOpen(false)}>Отмена</button></div></form>}
     </div>);

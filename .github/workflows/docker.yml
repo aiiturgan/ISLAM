@@ -1,0 +1,42 @@
+name: docker
+on:
+  push:
+    branches: [feature/university-requirements-minimal]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # одноразовые значения только для временной машины CI, не настоящие секреты
+    env:
+      POSTGRES_PASSWORD: ci-only-password
+      JWT_SECRET: ci-only-jwt-secret-not-used-anywhere-else
+      ADMIN_PASSWORD: CiOnlyAdm1nPass
+      APP_URL: http://localhost:8080
+      COOKIE_SECURE: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose build
+      - run: docker compose up -d --wait --wait-timeout 240
+      - name: Backend, frontend и БД отвечают
+        run: |
+          curl -fsS http://localhost:8080/api/health | grep '"db":true'
+          curl -fsS http://localhost:8080/ > /dev/null
+          curl -fsS http://localhost:8080/login > /dev/null
+          curl -fsS http://localhost:8080/api/modules | grep -q m01
+      - name: Данные переживают пересоздание контейнеров
+        run: |
+          sql() { docker compose exec -T db psql -U huda -d huda -tAc "$1"; }
+          sql "insert into settings(key,value) values ('ci_marker','1')"
+          docker compose down
+          docker compose up -d --wait --wait-timeout 240
+          test "$(sql "select value from settings where key='ci_marker'")" = "1"
+      - name: Production-надстройка и резервная копия
+        run: |
+          docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --wait --wait-timeout 240
+          curl -fsS http://localhost:8080/api/health
+          bash deploy/backup.sh
+      - if: failure()
+        run: docker compose logs --tail=200

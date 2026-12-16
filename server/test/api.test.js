@@ -1,6 +1,7 @@
 // Интеграционные тесты API против запущенного сервера: BASE_URL=http://localhost:3000 npm test
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { signUp } from './helpers.js';
 
 const BASE = process.env.BASE_URL || 'http://localhost:3000';
 class Client {
@@ -15,7 +16,7 @@ class Client {
   async init() { await this.req('GET', '/csrf'); return this; }
 }
 const uniq = Date.now();
-const mk = async (name) => { const c = await new Client().init(); const r = await c.req('POST', '/auth/register', { email: `t${uniq}_${name.replace(/[^a-z0-9]/gi, "x")}@example.com`.toLowerCase(), password: 'Passw0rdTest', display_name: name }); assert.equal(r.status, 201); return c; };
+const mk = async (name) => { const c = await new Client().init(); const r = await signUp(c, `t${uniq}_${name.replace(/[^a-z0-9]/gi, "x")}@example.com`.toLowerCase(), 'Passw0rdTest', name); assert.equal(r.status, 201); return c; };
 
 test('публичный контент доступен без входа', async () => {
   const c = await new Client().init();

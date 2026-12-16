@@ -9,10 +9,20 @@ export const ROOT = path.resolve(__dirname, '..');
 let embedded = null;
 export let pool = null;
 
+/** Адрес БД. Vercel Preview НИКОГДА не работает с боевой базой: только PREVIEW_DATABASE_URL или отдельная база на том же сервере. */
+export function databaseUrl(env = process.env) {
+  if (env.VERCEL_ENV !== 'preview') return env.DATABASE_URL;
+  if (env.PREVIEW_DATABASE_URL) return env.PREVIEW_DATABASE_URL;
+  if (!env.DATABASE_URL) return undefined;
+  const u = new URL(env.DATABASE_URL); const name = env.PREVIEW_DB_NAME || 'huda_preview';
+  if (u.pathname === '/' + name) throw new Error('Preview-база совпадает с боевой');
+  u.pathname = '/' + name;
+  return u.toString();
+}
 /** Подключение: DATABASE_URL (внешний PostgreSQL) либо встроенный PostgreSQL для разработки. */
 export async function connect() {
   if (pool) return pool;
-  let url = process.env.DATABASE_URL;
+  let url = databaseUrl();
   if (!url) {
     const { default: EmbeddedPostgres } = await import('embedded-postgres');
     const dir = path.join(ROOT, '.pgdata');

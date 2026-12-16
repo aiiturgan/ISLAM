@@ -28,6 +28,7 @@ test('старый пользователь, прогресс и контент 
     assert.equal(r.status, 0, r.stderr + r.stdout); assert.match(r.stdout, /002_verification_2fa/);
     const u = (await d.query("select email, password_hash, role, email_verified_at, totp_enabled from users where id=$1", [uid])).rows[0];
     assert.equal(u.email, 'old@example.com'); assert.equal(u.password_hash, hash, 'хэш пароля не изменён'); assert.equal(await bcrypt.compare('OldPassw0rd', u.password_hash), true);
+    assert.equal((await d.query('select verification_required from users where id=$1', [uid])).rows[0].verification_required, false, 'старый аккаунт не блокируется');
     assert.equal(u.email_verified_at, null); assert.equal(u.totp_enabled, false); assert.equal(u.role, 'user');
     assert.equal((await d.query('select count(*)::int n from user_progress where user_id=$1 and completed', [uid])).rows[0].n, 1);
     assert.equal((await d.query('select count(*)::int n from lessons')).rows[0].n, 1);

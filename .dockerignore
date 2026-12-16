@@ -12,6 +12,7 @@ server/.dev-*
 server/.owner-credentials.txt
 server/.prod-admin.txt
 server/backups
+backups
 server/*.log
 server/test
 tools

@@ -45,7 +45,7 @@ r.delete('/progress', wrap(async (req, res) => {
 }));
 
 // трекер намазов
-const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine((d) => new Date(d + 'T00:00:00Z').toJSON()?.startsWith(d), 'Некорректная дата');
 r.get('/prayer-log', wrap(async (req, res) => {
   const from = day.safeParse(req.query.from); const to = day.safeParse(req.query.to);
   if (!from.success || !to.success) return res.status(400).json({ error: 'validation', message: 'Укажите from и to (YYYY-MM-DD).' });

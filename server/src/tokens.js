@@ -16,3 +16,18 @@ export async function consumeVerifyToken(token, kind = 'verify_email') {
   const r = await q("update user_tokens set used_at=now() where token_hash=$1 and kind=$2 and used_at is null and expires_at>now() returning user_id", [sha256(token), kind]);
   return r.rows[0]?.user_id || null;
 }
+
+// Резервные коды 2FA: одноразовые, в БД только SHA-256 (вместе с user_id).
+const recoveryHash = (userId, code) => sha256(`${userId}:${String(code).toLowerCase().replace(/[^0-9a-f]/g, '')}`);
+export async function createRecoveryCodes(userId, count = 10) {
+  const codes = Array.from({ length: count }, () => crypto.randomBytes(5).toString('hex').replace(/^(.{5})/, '$1-'));
+  await deleteRecoveryCodes(userId);
+  for (const c of codes) await q("insert into user_tokens(user_id,kind,token_hash,expires_at) values ($1,'recovery_code',$2, now() + interval '100 years')", [userId, recoveryHash(userId, c)]);
+  return codes;
+}
+export const deleteRecoveryCodes = (userId) => q("delete from user_tokens where user_id=$1 and kind='recovery_code'", [userId]);
+export async function useRecoveryCode(userId, code) {
+  if (!/^[0-9a-f]{5}-?[0-9a-f]{5}$/i.test(String(code || '').trim())) return false;
+  const r = await q("update user_tokens set used_at=now() where user_id=$1 and kind='recovery_code' and token_hash=$2 and used_at is null returning id", [userId, recoveryHash(userId, code)]);
+  return r.rowCount === 1;
+}

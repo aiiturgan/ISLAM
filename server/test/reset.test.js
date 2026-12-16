@@ -6,13 +6,13 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
-import { Client } from './helpers.js';
+import { Client, signUp } from './helpers.js';
 
 const OUTBOX = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '.dev-outbox');
 const OLD = 'OldPassw0rd1', NEW = 'NewPassw0rd2'; let n = 0;
 const mails = (email) => fs.existsSync(OUTBOX) ? fs.readdirSync(OUTBOX).sort().map((f) => JSON.parse(fs.readFileSync(path.join(OUTBOX, f), 'utf8'))).filter((m) => m.to === email && /reset-password/.test(m.text)) : [];
 const tokenOf = (email) => /reset-password\?token=([\w-]+)/.exec(mails(email).at(-1).text)[1];
-const user = async () => { const email = `rs${Date.now()}${++n}@example.com`; const c = await new Client().init(); const r = await c.req('POST', '/auth/register', { email, password: OLD, display_name: 'Тест' }); assert.equal(r.status, 201); return { c, email, id: r.json.user.id }; };
+const user = async () => { const email = `rs${Date.now()}${++n}@example.com`; const c = await new Client().init(); const r = await signUp(c, email, OLD, 'Тест'); assert.equal(r.status, 201); return { c, email, id: r.json.user.id }; };
 
 test('сброс пароля: тот же аккаунт и данные, старый пароль не подходит, ссылка одноразовая', async () => {
   const { c, email, id } = await user();

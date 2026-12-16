@@ -17,28 +17,51 @@ function Shell({ title, sub, children }) {
   );
 }
 
+function ResendVerification({ email }) {
+  const [state, setState] = useState('idle');
+  const send = async () => { setState('busy'); try { await post('/auth/resend-verification', { email }); setState('sent'); } catch (e) { setState(e.message); } };
+  if (state === 'sent') return <div className="notice" role="status">Если аккаунт ждёт подтверждения, письмо отправлено.</div>;
+  return (<>
+    <button type="button" className="btn" style={{ width: '100%' }} onClick={send} disabled={state === 'busy'}>Отправить письмо ещё раз</button>
+    {state !== 'idle' && state !== 'busy' && <div className="notice err" role="alert">{state}</div>}
+  </>);
+}
+
+function PasswordField({ id, label, hint, value, onChange, autoComplete }) {
+  const [show, setShow] = useState(false);
+  return (
+    <div className="field"><label htmlFor={id}>{label}</label>
+      <input id={id} className="input" type={show ? 'text' : 'password'} autoComplete={autoComplete} required value={value} onChange={(e) => onChange(e.target.value)} />
+      <label className="small muted" style={{ display: 'flex', gap: 6, alignItems: 'center', fontWeight: 400 }}><input type="checkbox" checked={show} onChange={(e) => setShow(e.target.checked)} /> Показать пароль</label>
+      {hint && <span className="small muted">{hint}</span>}
+    </div>
+  );
+}
+
 export function Login() {
   const { login, verify2fa } = useAuth(); const nav = useNavigate(); const loc = useLocation();
   const [mfa, setMfa] = useState(false); const [code, setCode] = useState('');
   const [f, setF] = useState({ email: '', password: '' }); const [err, setErr] = useState(null); const [busy, setBusy] = useState(false);
-  const submit = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { const r = await login(f.email, f.password); if (r.mfa) setMfa(true); else nav(loc.state?.from || '/', { replace: true }); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+  const [unverified, setUnverified] = useState(false);
+  const submit = async (e) => { e.preventDefault(); setBusy(true); setErr(null); setUnverified(false); try { const r = await login(f.email, f.password); if (r.mfa) setMfa(true); else nav(loc.state?.from || '/', { replace: true }); } catch (x) { setErr(x.message); setUnverified(x.code === 'email_not_verified'); } finally { setBusy(false); } };
   const submit2 = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { await verify2fa(code); nav(loc.state?.from || '/', { replace: true }); } catch (x) { setErr(x.message); if (x.code === 'mfa_expired') setMfa(false); } finally { setBusy(false); } };
   if (mfa) return (
-    <Shell title="Код подтверждения" sub="Введите 6-значный код из приложения-аутентификатора.">
+    <Shell title="Код подтверждения" sub="Введите 6-значный код из приложения-аутентификатора или резервный код.">
       <form onSubmit={submit2} noValidate>
-        <div className="field"><label htmlFor="c">Код из приложения</label><input id="c" className="input" autoFocus autoComplete="one-time-code" inputMode="numeric" maxLength={6} value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))} /></div>
+        <div className="field"><label htmlFor="c">Код из приложения или резервный</label><input id="c" className="input" autoFocus autoComplete="one-time-code" maxLength={11} value={code} onChange={(e) => setCode(e.target.value.trim())} /></div>
         {err && <div className="notice err" role="alert" style={{ marginBottom: 12 }}>{err}</div>}
-        <button className="btn primary" style={{ width: '100%' }} disabled={busy || code.length !== 6}>{busy ? <Spinner /> : 'Подтвердить'}</button>
+        <button className="btn primary" style={{ width: '100%' }} disabled={busy || code.length < 6}>{busy ? <Spinner /> : 'Подтвердить'}</button>
       </form>
     </Shell>);
   return (
     <Shell title="Вход">
       <form onSubmit={submit} noValidate>
         <div className="field"><label htmlFor="e">Email</label><input id="e" className="input" type="email" autoComplete="email" required value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} /></div>
-        <div className="field"><label htmlFor="p">Пароль</label><input id="p" className="input" type="password" autoComplete="current-password" required value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} /></div>
+        <PasswordField id="p" label="Пароль" autoComplete="current-password" value={f.password} onChange={(v) => setF({ ...f, password: v })} />
         {err && <div className="notice err" role="alert" style={{ marginBottom: 12 }}>{err}</div>}
         <button className="btn primary" style={{ width: '100%' }} disabled={busy}>{busy ? <Spinner /> : 'Войти'}</button>
       </form>
+      {unverified && <div style={{ marginTop: 12 }}><ResendVerification email={f.email} /></div>}
       <p className="center small" style={{ marginTop: 12 }}><Link to="/forgot-password">Забыли пароль?</Link></p>
       <p className="center small" style={{ marginTop: 8 }}>Нет аккаунта? <Link to="/register">Зарегистрироваться</Link> · <Link to="/">Продолжить без входа</Link></p>
     </Shell>
@@ -47,14 +70,27 @@ export function Login() {
 
 export function Register() {
   const { register } = useAuth(); const nav = useNavigate();
-  const [f, setF] = useState({ name: '', email: '', password: '' }); const [err, setErr] = useState(null); const [busy, setBusy] = useState(false);
-  const submit = async (e) => { e.preventDefault(); setBusy(true); setErr(null); try { await register(f.name.trim(), f.email, f.password); nav('/', { replace: true }); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+  const [f, setF] = useState({ name: '', email: '', password: '', confirm: '' }); const [err, setErr] = useState(null); const [busy, setBusy] = useState(false);
+  const [sent, setSent] = useState(null);
+  const submit = async (e) => { e.preventDefault(); setErr(null);
+    if (!f.name.trim()) return setErr('Введите имя.');
+    if (!/^\S+@\S+\.\S+$/.test(f.email.trim())) return setErr('Некорректный email');
+    if (f.password.length < 8 || !/[A-Za-zА-Яа-я]/.test(f.password) || !/\d/.test(f.password)) return setErr('Пароль: минимум 8 символов, буква и цифра.');
+    if (f.password !== f.confirm) return setErr('Пароли не совпадают.');
+    setBusy(true); try { const r = await register(f.name.trim(), f.email, f.password); if (r.verification_required) setSent(r); else nav('/', { replace: true }); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+  if (sent) return (
+    <Shell title="Подтвердите email">
+      <div className={sent.delivered ? 'notice' : 'notice err'} role="status">{sent.delivered ? `Мы отправили ссылку на ${sent.email}. Аккаунт активируется после перехода по ней (ссылка действует 24 часа).` : 'Аккаунт создан, но письмо отправить не удалось. Попробуйте ещё раз.'}</div>
+      <div style={{ marginTop: 12 }}><ResendVerification email={sent.email} /></div>
+      <p className="center" style={{ marginTop: 16 }}><Link to="/login">Перейти ко входу</Link></p>
+    </Shell>);
   return (
     <Shell title="Создать аккаунт" sub="Имя будет использоваться в приветствии и его можно изменить в профиле.">
       <form onSubmit={submit} noValidate>
         <div className="field"><label htmlFor="n">Ваше имя</label><input id="n" className="input" autoComplete="given-name" required maxLength={60} value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} /></div>
         <div className="field"><label htmlFor="e">Email</label><input id="e" className="input" type="email" autoComplete="email" required value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} /></div>
-        <div className="field"><label htmlFor="p">Пароль</label><input id="p" className="input" type="password" autoComplete="new-password" required minLength={8} value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} /><span className="small muted">Минимум 8 символов, буква и цифра.</span></div>
+        <PasswordField id="p" label="Пароль" autoComplete="new-password" hint="Минимум 8 символов, буква и цифра." value={f.password} onChange={(v) => setF({ ...f, password: v })} />
+        <PasswordField id="p2" label="Повторите пароль" autoComplete="new-password" value={f.confirm} onChange={(v) => setF({ ...f, confirm: v })} />
         {err && <div className="notice err" role="alert" style={{ marginBottom: 12 }}>{err}</div>}
         <button className="btn primary" style={{ width: '100%' }} disabled={busy}>{busy ? <Spinner /> : 'Зарегистрироваться'}</button>
       </form>
@@ -74,7 +110,7 @@ export function VerifyEmail() {
     <Shell title={state === 'ok' ? 'Email подтверждён' : state === 'err' ? 'Не удалось подтвердить' : 'Подтверждаем…'}>
       {state === 'loading' && <div className="center"><Spinner /></div>}
       {state === 'ok' && <div className="notice">Спасибо! Ваш адрес подтверждён.</div>}
-      {state === 'err' && <div className="notice err" role="alert">{msg} Войдите и запросите новое письмо — оно придёт по кнопке в верхней части страницы.</div>}
+      {state === 'err' && <div className="notice err" role="alert">{msg} Попробуйте войти: там можно запросить новое письмо.</div>}
       <p className="center" style={{ marginTop: 16 }}><Link className="btn primary" to={user ? '/' : '/login'}>{user ? 'На главную' : 'Войти'}</Link></p>
     </Shell>
   );
@@ -111,8 +147,8 @@ export function ResetPassword() {
   return (
     <Shell title="Новый пароль" sub="Придумайте новый пароль для вашего аккаунта.">
       <form onSubmit={submit} noValidate>
-        <div className="field"><label htmlFor="p">Новый пароль</label><input id="p" className="input" type="password" autoComplete="new-password" required minLength={8} value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} /><span className="small muted">Минимум 8 символов, буква и цифра.</span></div>
-        <div className="field"><label htmlFor="p2">Повторите новый пароль</label><input id="p2" className="input" type="password" autoComplete="new-password" required value={f.confirm} onChange={(e) => setF({ ...f, confirm: e.target.value })} /></div>
+        <PasswordField id="p" label="Новый пароль" autoComplete="new-password" hint="Минимум 8 символов, буква и цифра." value={f.password} onChange={(v) => setF({ ...f, password: v })} />
+        <PasswordField id="p2" label="Повторите новый пароль" autoComplete="new-password" value={f.confirm} onChange={(v) => setF({ ...f, confirm: v })} />
         {err && <div className="notice err" role="alert" style={{ marginBottom: 12 }}>{err}</div>}
         <button className="btn primary" style={{ width: '100%' }} disabled={busy || !f.password}>{busy ? <Spinner /> : 'Сохранить пароль'}</button>
       </form>

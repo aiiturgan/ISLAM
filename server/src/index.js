@@ -6,7 +6,7 @@ import rateLimit from 'express-rate-limit';
 import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { connect, migrate, close } from './db.js';
+import { connect, migrate, close, q } from './db.js';
 import { csrfGuard } from './auth.js';
 import authRoutes from './routes/auth.js';
 import contentRoutes from './routes/content.js';
@@ -37,7 +37,10 @@ app.use('/api', rateLimit({ windowMs: 15 * 60_000, limit: isProd ? 600 : 6000, s
 app.use('/api/auth', rateLimit({ windowMs: 15 * 60_000, limit: isProd ? 30 : 600, standardHeaders: true, legacyHeaders: false, message: { error: 'rate_limit', message: 'Слишком много попыток входа. Попробуйте позже.' } }));
 app.use('/api', csrfGuard);
 
-app.get('/api/health', (req, res) => res.json({ ok: true, time: new Date().toISOString() }));
+app.get('/api/health', async (req, res) => {
+  const db = await q('select 1').then(() => true, () => false);
+  res.status(db ? 200 : 503).json({ ok: db, db, stage: process.env.VERCEL_ENV, time: new Date().toISOString() });
+});
 app.use('/api', authRoutes);
 app.use('/api', contentRoutes);
 app.use('/api', chatRoutes);
@@ -59,7 +62,7 @@ app.use((err, req, res, next) => {            // единый обработчи
 
 export async function start(port = Number(process.env.PORT || 3000)) {
   await connect(); await migrate();
-  const { rows } = await (await import('./db.js')).q('select count(*)::int n from modules');
+  const { rows } = await q('select count(*)::int n from modules');
   if (!rows[0].n) { console.log('[seed] база пуста — импорт content/'); await importAll({}); }
   await ensureAdmin();
   return new Promise((resolve) => { const s = app.listen(port, () => { console.log(`[huda] http://localhost:${port}`); resolve(s); }); });
