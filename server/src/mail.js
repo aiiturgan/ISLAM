@@ -8,7 +8,10 @@ import { ROOT } from './db.js';
 export const appUrl = () => {
   // в Preview ссылки из писем должны вести на сам Preview, а не на боевой сайт
   const preview = process.env.VERCEL_ENV === 'preview' && (process.env.VERCEL_BRANCH_URL || process.env.VERCEL_URL);
-  return preview ? `https://${preview}` : (process.env.APP_URL || 'http://localhost:3000').replace(/\/$/, '');
+  if (preview) return `https://${preview}`;
+  // в Vercel Production без APP_URL ссылки ведут на боевой домен проекта, а не на localhost
+  const prod = process.env.VERCEL_ENV === 'production' && process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  return (process.env.APP_URL || (prod ? `https://${prod}` : 'http://localhost:3000')).replace(/\/$/, '');
 };
 // По умолчанию Gmail: достаточно SMTP_USER и SMTP_PASSWORD («пароль приложения»; пробелы из окна Google убираются).
 export const smtpConfigured = () => !!(process.env.SMTP_USER && process.env.SMTP_PASSWORD);
