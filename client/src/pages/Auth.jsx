@@ -69,7 +69,7 @@ export function Login() {
 }
 
 export function Register() {
-  const { register } = useAuth(); const nav = useNavigate();
+  const { register } = useAuth();
   const [f, setF] = useState({ name: '', email: '', password: '', confirm: '' }); const [err, setErr] = useState(null); const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(null);
   const submit = async (e) => { e.preventDefault(); setErr(null);
@@ -77,7 +77,7 @@ export function Register() {
     if (!/^\S+@\S+\.\S+$/.test(f.email.trim())) return setErr('Некорректный email');
     if (f.password.length < 8 || !/[A-Za-zА-Яа-я]/.test(f.password) || !/\d/.test(f.password)) return setErr('Пароль: минимум 8 символов, буква и цифра.');
     if (f.password !== f.confirm) return setErr('Пароли не совпадают.');
-    setBusy(true); try { const r = await register(f.name.trim(), f.email, f.password); if (r.verification_required) setSent(r); else nav('/', { replace: true }); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
+    setBusy(true); try { setSent(await register(f.name.trim(), f.email, f.password)); } catch (x) { setErr(x.message); } finally { setBusy(false); } };
   if (sent) return (
     <Shell title="Подтвердите email">
       <div className={sent.delivered ? 'notice' : 'notice err'} role="status">{sent.delivered ? `Мы отправили ссылку на ${sent.email}. Аккаунт активируется после перехода по ней (ссылка действует 24 часа).` : 'Аккаунт создан, но письмо отправить не удалось. Попробуйте ещё раз.'}</div>

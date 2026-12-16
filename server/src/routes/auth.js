@@ -30,16 +30,15 @@ r.get('/csrf', (req, res) => res.json({ csrfToken: ensureCsrf(req, res) }));
 
 r.post('/auth/register', validate(z.object({ email: z.string().trim().toLowerCase().email('Некорректный email').max(200), password, display_name: name })), async (req, res) => {
   const { email, password: pw, display_name } = req.body;
+  // Без подтверждения email аккаунт не активируется; если письмо отправить нечем, не создаём «зависший» аккаунт.
+  if (!mailEnabled()) return res.status(503).json({ error: 'mail_not_configured', message: 'Регистрация временно недоступна: отправка писем не настроена.' });
   const hash = await bcrypt.hash(pw, 12);
   try {
-    // Если почта настроена, аккаунт активируется только после перехода по ссылке: сессию при регистрации не выдаём.
-    const required = mailEnabled();
-    const u = (await q('insert into users(email,password_hash,display_name,verification_required) values ($1,$2,$3,$4) returning *', [email, hash, display_name, required])).rows[0];
+    // Аккаунт активируется только после перехода по ссылке из письма: сессию при регистрации не выдаём.
+    const u = (await q('insert into users(email,password_hash,display_name,verification_required) values ($1,$2,$3,true) returning *', [email, hash, display_name])).rows[0];
     await audit({ ...req, ip: req.ip, user: u }, 'register', 'user', u.id);
     const mail = await sendVerification(u);
-    if (required) return res.status(201).json({ verification_required: true, email: u.email, delivered: mail.sent });
-    issueSession(res, u); ensureCsrf(req, res);
-    res.status(201).json({ user: publicUser(u) });
+    res.status(201).json({ verification_required: true, email: u.email, delivered: mail.sent });
   } catch (e) {
     if (e.code === '23505') return res.status(409).json({ error: 'exists', message: 'Пользователь с таким email уже существует.' });
     throw e;

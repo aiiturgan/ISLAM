@@ -17,7 +17,7 @@ export function AuthProvider({ children }) {
   const login = async (email, password) => { const r = await post('/auth/login', { email, password }); if (r.mfa_required) return { mfa: true }; apply(r.user); return { user: r.user }; };
   const verify2fa = async (code) => { const r = await post('/auth/2fa/verify', { code }); apply(r.user); return r.user; };
   const refresh = async () => { const r = await get('/me'); setUser(r.user); return r.user; };
-  const register = async (display_name, email, password) => { const r = await post('/auth/register', { display_name, email, password }); if (!r.verification_required) apply(r.user); return r; };
+  const register = async (display_name, email, password) => { const r = await post('/auth/register', { display_name, email, password }); return r; };
   const logout = async () => { await post('/auth/logout'); setUser(null); };
   const update = async (fields) => { const r = await patch('/me', fields); setUser(r.user); return r.user; };
 

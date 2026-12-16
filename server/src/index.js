@@ -38,8 +38,9 @@ app.use('/api/auth', rateLimit({ windowMs: 15 * 60_000, limit: isProd ? 30 : 600
 app.use('/api', csrfGuard);
 
 app.get('/api/health', async (req, res) => {
-  const db = await q('select 1').then(() => true, () => false);
-  res.status(db ? 200 : 503).json({ ok: db, db, stage: process.env.VERCEL_ENV, time: new Date().toISOString() });
+  const name = await q('select current_database() d').then((r) => r.rows[0].d, () => null); const db = !!name;
+  const stage = process.env.VERCEL_ENV;
+  res.status(db ? 200 : 503).json({ ok: db, db, stage, database: stage === 'preview' ? name : undefined, time: new Date().toISOString() });
 });
 app.use('/api', authRoutes);
 app.use('/api', contentRoutes);

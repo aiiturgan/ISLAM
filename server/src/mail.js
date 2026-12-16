@@ -10,8 +10,10 @@ export const appUrl = () => {
   const preview = process.env.VERCEL_ENV === 'preview' && (process.env.VERCEL_BRANCH_URL || process.env.VERCEL_URL);
   return preview ? `https://${preview}` : (process.env.APP_URL || 'http://localhost:3000').replace(/\/$/, '');
 };
-export const smtpConfigured = () => !!(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASSWORD);
-/** Есть ли куда отправлять письма (без этого обязательное подтверждение email заблокировало бы регистрацию). */
+// По умолчанию Gmail: достаточно SMTP_USER и SMTP_PASSWORD («пароль приложения»; пробелы из окна Google убираются).
+export const smtpConfigured = () => !!(process.env.SMTP_USER && process.env.SMTP_PASSWORD);
+const host = () => process.env.SMTP_HOST || 'smtp.gmail.com';
+/** Есть ли куда отправлять письма. Без этого регистрация и восстановление пароля закрыты. */
 export const mailEnabled = () => smtpConfigured() || !!process.env.MAIL_OUTBOX;
 const port = () => Number(process.env.SMTP_PORT || 465);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -32,7 +34,7 @@ export const resetTemplate = (url) => ({
 export async function sendMail(to, tpl) {
   try {
     if (smtpConfigured()) {
-      await nodemailer.createTransport({ host: process.env.SMTP_HOST, port: port(), secure: port() === 465, auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASSWORD } })
+      await nodemailer.createTransport({ host: host(), port: port(), secure: port() === 465, auth: { user: process.env.SMTP_USER, pass: host() === 'smtp.gmail.com' ? process.env.SMTP_PASSWORD.replace(/\s/g, '') : process.env.SMTP_PASSWORD } })
         .sendMail({ from: process.env.SMTP_FROM || `HUDA <${process.env.SMTP_USER}>`, to, subject: tpl.subject, text: tpl.text, html: tpl.html });
       return { sent: true, mode: 'smtp' };
     }
