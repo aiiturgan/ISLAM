@@ -83,7 +83,16 @@ jobs:
           curl -fsS http://localhost:8080/login > /dev/null
           curl -fsS http://localhost:8080/api/modules | grep -q m01
       - name: Регистрация, письмо, вход, сброс пароля, лимиты по реальному IP (без AI-ключей)
-        run: bash deploy/ci/e2e.sh
+        run: |
+          set +e
+          bash deploy/ci/e2e.sh 2>&1 | tee e2e.log
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            bash deploy/ci/annotate.sh "e2e: причина" e2e.log 25
+            docker compose logs --tail=25 backend > be.txt 2>&1; bash deploy/ci/annotate.sh "backend log" be.txt 25
+            docker compose logs --tail=15 proxy > px.txt 2>&1; bash deploy/ci/annotate.sh "proxy log" px.txt 15
+          fi
+          exit "$rc"
       - name: Данные переживают пересоздание контейнеров
         run: |
           sql() { docker compose exec -T db psql -U huda -d huda -tAc "$1"; }
