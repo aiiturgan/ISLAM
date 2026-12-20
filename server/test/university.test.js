@@ -7,7 +7,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import pg from 'pg';
 import { fileURLToPath } from 'node:url';
-import { Client, signUp } from './helpers.js';
+import { Client, signUp, dbUrl } from './helpers.js';
 import { hotp, stepNow } from '../src/totp.js';
 
 const OUTBOX = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '.dev-outbox');
@@ -55,7 +55,7 @@ test('повторная отправка аннулирует прежнюю с
   await c.req('POST', '/auth/register', { email, password: PW, display_name: 'R' }); const t1 = verifyToken(email);
   assert.equal((await c.req('POST', '/auth/resend-verification', { email })).status, 200); const t2 = verifyToken(email); assert.notEqual(t1, t2);
   assert.equal((await c.req('POST', '/auth/verify-email', { token: t1 })).status, 400);
-  const db = new pg.Client(process.env.DATABASE_URL); await db.connect();
+  const db = new pg.Client(dbUrl()); await db.connect();
   await db.query("update user_tokens set expires_at = now() - interval '1 minute' where token_hash=$1", [crypto.createHash('sha256').update(t2).digest('hex')]); await db.end();
   assert.equal((await c.req('POST', '/auth/verify-email', { token: t2 })).status, 400, 'истёкшая');
 });

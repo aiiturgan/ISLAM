@@ -1,6 +1,6 @@
 # DOCKER_GUIDE — HUDA
 
-> **Статус:** файлы написаны и проверены статически (структура compose, запуск backend в production-режиме против отдельной PostgreSQL). **`docker build` / `docker compose up` не запускались — Docker не установлен на машине разработки.** Выполните шаги ниже на машине с Docker.
+> **Статус:** сборка, запуск, регистрация с письмом, сброс пароля и лимиты по реальному IP проверяются в GitHub Actions (`.github/workflows/docker.yml`) на каждом push в ветку feature. На машине разработки Docker не установлен, поэтому локально compose не запускался.
 
 ## Архитектура
 ```
@@ -19,7 +19,7 @@ docker compose ps           # все сервисы healthy
 Откройте http://localhost:8080. При первом старте backend применяет миграции, импортирует `content/` (если БД пуста) и создаёт администратора (`ADMIN_EMAIL` / `ADMIN_PASSWORD`).
 Проверка: `curl localhost:8080/api/health`; регистрация → вход → 2FA в профиле; `docker compose restart backend` и `docker compose down` + `up -d` — данные сохраняются (том `pgdata`).
 > ⚠ **Не выполняйте `docker compose down -v`** без резервной копии — флаг `-v` удаляет том с данными.
-Письма подтверждения уходят только при настроенном Gmail SMTP (`.env.example`).
+Почта обязательна: `SMTP_USER` и `SMTP_PASSWORD` (Gmail, пароль приложения) нужно заполнить в `.env`, иначе `docker compose up` остановится с ошибкой, а регистрация и восстановление пароля были бы закрыты. Ключи Gemini и Anthropic не нужны.
 
 ## Production-надстройка
 ```bash

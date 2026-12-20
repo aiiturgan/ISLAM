@@ -6,9 +6,43 @@ on:
 permissions:
   contents: read
 jobs:
-  compose:
+  # Автотесты API на настоящем PostgreSQL: регистрация, письма, сброс пароля, 2FA, CRUD, миграции, SMTP-сбои.
+  api-tests:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env: { POSTGRES_USER: huda, POSTGRES_PASSWORD: ci-only-password, POSTGRES_DB: huda }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U huda -d huda" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      # одноразовые значения только для временной машины CI, не настоящие секреты
+      DATABASE_URL: postgres://huda:ci-only-password@127.0.0.1:5432/huda
+      TEST_DATABASE_URL: postgres://huda:ci-only-password@127.0.0.1:5432/huda
+      BASE_URL: http://localhost:3000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: server/package-lock.json }
+      - run: npm ci
+        working-directory: server
+      - name: Запуск сервера (письма в файл, AI-ключей нет)
+        working-directory: server
+        run: |
+          MAIL_OUTBOX=1 ADMIN_PASSWORD=CiOnlyAdm1nPass nohup node src/index.js > ../server.log 2>&1 &
+          for i in $(seq 1 40); do curl -fs http://localhost:3000/api/health > /dev/null && exit 0; sleep 2; done
+          bash ../deploy/ci/annotate.sh "server не стартовал" ../server.log; exit 1
+      - name: Тесты
+        working-directory: server
+        run: npm test
+      - if: failure()
+        run: bash deploy/ci/annotate.sh "server.log" server.log 40
+
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
     # одноразовые значения только для временной машины CI, не настоящие секреты
     env:
       POSTGRES_PASSWORD: ci-only-password
@@ -16,16 +50,40 @@ jobs:
       ADMIN_PASSWORD: CiOnlyAdm1nPass
       APP_URL: http://localhost:8080
       COOKIE_SECURE: "false"
+      # SMTP: приёмник писем mailpit из docker-compose.ci.yml (настоящая почта не используется); AI-ключи намеренно НЕ заданы
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      SMTP_USER: ci-user
+      SMTP_PASSWORD: ci-password
+      COMPOSE_FILE: docker-compose.yml:docker-compose.ci.yml
     steps:
       - uses: actions/checkout@v4
-      - run: docker compose build
-      - run: docker compose up -d --wait --wait-timeout 240
+      - name: Без SMTP compose обязан отказаться запускаться
+        run: |
+          if env -u SMTP_USER -u SMTP_PASSWORD docker compose config > /dev/null 2> err.txt; then echo "compose запустился без SMTP"; exit 1; fi
+          grep -q SMTP_ err.txt
+      - name: Сборка образов
+        run: |
+          set +e
+          docker compose build 2>&1 | tee build.log
+          rc=${PIPESTATUS[0]}
+          [ "$rc" -eq 0 ] || bash deploy/ci/annotate.sh "docker compose build: причина" build.log 40
+          exit "$rc"
+      - name: Запуск
+        run: |
+          set +e
+          docker compose up -d --wait --wait-timeout 240 2>&1 | tee up.log
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then docker compose ps > ps.txt 2>&1; docker compose logs --tail=40 > logs.txt 2>&1; bash deploy/ci/annotate.sh "docker compose up: причина" up.log 15; bash deploy/ci/annotate.sh "docker compose ps" ps.txt 15; bash deploy/ci/annotate.sh "docker compose logs" logs.txt 40; fi
+          exit "$rc"
       - name: Backend, frontend и БД отвечают
         run: |
           curl -fsS http://localhost:8080/api/health | grep '"db":true'
           curl -fsS http://localhost:8080/ > /dev/null
           curl -fsS http://localhost:8080/login > /dev/null
           curl -fsS http://localhost:8080/api/modules | grep -q m01
+      - name: Регистрация, письмо, вход, сброс пароля, лимиты по реальному IP (без AI-ключей)
+        run: bash deploy/ci/e2e.sh
       - name: Данные переживают пересоздание контейнеров
         run: |
           sql() { docker compose exec -T db psql -U huda -d huda -tAc "$1"; }
@@ -35,8 +93,12 @@ jobs:
           test "$(sql "select value from settings where key='ci_marker'")" = "1"
       - name: Production-надстройка и резервная копия
         run: |
-          docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --wait --wait-timeout 240
+          docker compose -f docker-compose.yml -f docker-compose.ci.yml -f docker-compose.prod.yml up -d --wait --wait-timeout 240
           curl -fsS http://localhost:8080/api/health
           bash deploy/backup.sh
       - if: failure()
-        run: docker compose logs --tail=200
+        run: |
+          docker compose ps > ps.txt 2>&1 || true
+          docker compose logs --tail=80 > logs.txt 2>&1 || true
+          bash deploy/ci/annotate.sh "docker compose ps" ps.txt 15
+          bash deploy/ci/annotate.sh "docker compose logs" logs.txt 40

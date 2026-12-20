@@ -15,6 +15,7 @@ import chatRoutes from './routes/chat.js';
 import adminRoutes from './routes/admin.js';
 import { ensureAdmin } from './cli.js';
 import { importAll } from './importer.js';
+import { mailEnabled, smtpConfigured, verifySmtp } from './mail.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const isProd = process.env.NODE_ENV === 'production';
@@ -62,10 +63,13 @@ app.use((err, req, res, next) => {            // единый обработчи
 });
 
 export async function start(port = Number(process.env.PORT || 3000)) {
+  // Без почты регистрация и восстановление пароля закрыты (503). В production это не должно быть тихим: останавливаемся с понятной причиной.
+  if (isProd && !mailEnabled()) throw new Error('SMTP не настроен: задайте SMTP_USER и SMTP_PASSWORD (пароль приложения Gmail). Без них регистрация и восстановление пароля не работают.');
   await connect(); await migrate();
   const { rows } = await q('select count(*)::int n from modules');
   if (!rows[0].n) { console.log('[seed] база пуста — импорт content/'); await importAll({}); }
   await ensureAdmin();
+  if (smtpConfigured()) { const m = await verifySmtp(); console.log(m.ok ? '[mail] SMTP: соединение и вход успешны' : `[mail] ВНИМАНИЕ: SMTP недоступен или отклонил вход (${m.code}). Регистрация будет возвращать 503, пока это не исправлено.`); }
   return new Promise((resolve) => { const s = app.listen(port, () => { console.log(`[huda] http://localhost:${port}`); resolve(s); }); });
 }
 

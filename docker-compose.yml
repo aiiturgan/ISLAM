@@ -1,7 +1,8 @@
 # HUDA — локальный запуск в Docker: nginx (proxy) → frontend + backend → PostgreSQL.
 #   cp .env.example .env   (заполните пароли)   →   docker compose up -d --build   →   http://localhost:8080
 # Существующий npm-режим разработки (npm start / npm run dev:*) не затрагивается.
-# Статус: файлы написаны, но НЕ запускались (на машине разработки нет Docker).
+# Проверяется в GitHub Actions (.github/workflows/docker.yml): сборка, запуск, регистрация с письмом, лимиты по реальному IP.
+# Почта обязательна: без SMTP_USER/SMTP_PASSWORD регистрация и восстановление пароля закрыты, поэтому compose не запустится без них.
 # В Docker используется ОТДЕЛЬНЫЙ контейнер PostgreSQL и DATABASE_URL; встроенный embedded-postgres не запускается.
 name: huda
 
@@ -42,8 +43,8 @@ services:
       TOTP_ENC_KEY: ${TOTP_ENC_KEY:-}
       SMTP_HOST: ${SMTP_HOST:-}
       SMTP_PORT: ${SMTP_PORT:-465}
-      SMTP_USER: ${SMTP_USER:-}
-      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_USER: ${SMTP_USER:?Задайте SMTP_USER в .env (Gmail; без почты регистрация не работает)}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:?Задайте SMTP_PASSWORD в .env (пароль приложения Gmail, не обычный пароль)}
       SMTP_FROM: ${SMTP_FROM:-}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       GEMINI_MODEL: ${GEMINI_MODEL:-}

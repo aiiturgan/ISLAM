@@ -30,3 +30,5 @@ export function mailToken(email) {
   return /token=([\w-]+)/.exec(mails.at(-1).text)[1];
 }
 export const uniq = () => `${Date.now()}${Math.floor(Math.random() * 1e4)}`;
+/** Адрес тестовой БД (та же, что у запущенного сервера). Никогда не боевая: по умолчанию встроенный PostgreSQL разработки. */
+export const dbUrl = () => process.env.DATABASE_URL || process.env.TEST_DATABASE_URL || 'postgres://huda:huda_dev@127.0.0.1:54330/huda';

@@ -36,9 +36,14 @@ r.post('/auth/register', validate(z.object({ email: z.string().trim().toLowerCas
   try {
     // Аккаунт активируется только после перехода по ссылке из письма: сессию при регистрации не выдаём.
     const u = (await q('insert into users(email,password_hash,display_name,verification_required) values ($1,$2,$3,true) returning *', [email, hash, display_name])).rows[0];
-    await audit({ ...req, ip: req.ip, user: u }, 'register', 'user', u.id);
     const mail = await sendVerification(u);
-    res.status(201).json({ verification_required: true, email: u.email, delivered: mail.sent });
+    if (!mail.sent) {
+      // письмо не ушло: не оставляем «зависший» аккаунт, который нельзя подтвердить; email остаётся свободным для повторной попытки
+      await q('delete from users where id=$1 and email_verified_at is null and verification_required', [u.id]);
+      return res.status(503).json({ error: 'mail_failed', message: 'Не удалось отправить письмо подтверждения. Аккаунт не создан: проверьте адрес и попробуйте ещё раз чуть позже.' });
+    }
+    await audit({ ...req, ip: req.ip, user: u }, 'register', 'user', u.id);
+    res.status(201).json({ verification_required: true, email: u.email, delivered: true });
   } catch (e) {
     if (e.code === '23505') return res.status(409).json({ error: 'exists', message: 'Пользователь с таким email уже существует.' });
     throw e;

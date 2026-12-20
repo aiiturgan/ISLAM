@@ -1,0 +1,5 @@
+# Скрипты и конфиги запускаются в Linux-контейнерах и на CI: всегда LF
+*.sh text eol=lf
+*.yml text eol=lf
+*.conf text eol=lf
+docker/nginx/proxy_params_huda text eol=lf

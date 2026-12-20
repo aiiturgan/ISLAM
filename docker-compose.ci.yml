@@ -1,0 +1,21 @@
+# Только для CI и локальных проверок: приёмник писем вместо Gmail. В production НЕ использовать.
+# Запуск: SMTP_HOST=mailpit SMTP_PORT=1025 SMTP_USER=ci SMTP_PASSWORD=ci docker compose -f docker-compose.yml -f docker-compose.ci.yml up -d --wait
+# Письма не уходят наружу: их можно прочитать через http://127.0.0.1:8025/api/v1/messages
+services:
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: "no"
+    environment:
+      MP_SMTP_AUTH_ACCEPT_ANY: "1"
+      MP_SMTP_AUTH_ALLOW_INSECURE: "1"
+    ports:
+      - "127.0.0.1:8025:8025"
+    networks: [web]
+    healthcheck:
+      test: ["CMD", "/mailpit", "readyz"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  backend:
+    depends_on:
+      mailpit: { condition: service_healthy }
