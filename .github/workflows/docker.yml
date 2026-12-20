@@ -53,7 +53,7 @@ jobs:
       # SMTP: приёмник писем mailpit из docker-compose.ci.yml (настоящая почта не используется); AI-ключи намеренно НЕ заданы
       SMTP_HOST: mailpit
       SMTP_PORT: "1025"
-      SMTP_USER: ci-user
+      SMTP_USER: ci-user@example.com
       SMTP_PASSWORD: ci-password
       COMPOSE_FILE: docker-compose.yml:docker-compose.ci.yml
     steps:
