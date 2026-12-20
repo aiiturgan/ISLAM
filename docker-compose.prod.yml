@@ -1,5 +1,6 @@
 # Production-надстройка: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
-# Отличия: порт публикуется через HTTP_PORT (в .env задайте HTTP_PORT=80), обязательные секреты (без значений по умолчанию), ограничения ресурсов, ротация логов, read-only ФС.
+# Отличия: порт nginx публикуется ТОЛЬКО на 127.0.0.1 (HTTP_PORT — номер порта, по умолчанию 8080; HTTP_BIND здесь игнорируется), обязательные секреты (без значений по умолчанию), ограничения ресурсов, ротация логов, read-only ФС.
+# Наружу сайт выставляет HTTPS-прокси на хосте (Caddy → 127.0.0.1:8080). Порт nginx напрямую в интернет не открывать: реальный IP посетителя берётся из X-Forwarded-For.
 # TLS: терминируйте HTTPS на балансировщике/Caddy/certbot перед этим nginx (см. DOCKER_GUIDE.md) и задайте COOKIE_SECURE=true.
 services:
   db:
@@ -26,6 +27,8 @@ services:
     cap_drop: [ALL]
   proxy:
     restart: always
+    ports: !override
+      - "127.0.0.1:${HTTP_PORT:-8080}:8080"
     read_only: true
     tmpfs: [/tmp, /var/cache/nginx, /var/run]
     security_opt: ["no-new-privileges:true"]

@@ -1,7 +1,7 @@
 name: docker
 on:
   push:
-    branches: [feature/university-requirements-minimal]
+    branches: [feature/university-requirements-minimal, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -82,6 +82,11 @@ jobs:
           curl -fsS http://localhost:8080/ > /dev/null
           curl -fsS http://localhost:8080/login > /dev/null
           curl -fsS http://localhost:8080/api/modules | grep -q m01
+      - name: Порт сайта слушает только 127.0.0.1
+        run: |
+          docker compose port proxy 8080 | tee port.txt
+          grep -qx '127.0.0.1:8080' port.txt
+          if ss -ltn | grep -E '(0\.0\.0\.0|\[::\]|\*):8080 '; then echo "порт 8080 открыт на всех интерфейсах"; exit 1; fi
       - name: Регистрация, письмо, вход, сброс пароля, лимиты по реальному IP (без AI-ключей)
         run: |
           set +e
@@ -102,7 +107,10 @@ jobs:
           test "$(sql "select value from settings where key='ci_marker'")" = "1"
       - name: Production-надстройка и резервная копия
         run: |
-          docker compose -f docker-compose.yml -f docker-compose.ci.yml -f docker-compose.prod.yml up -d --wait --wait-timeout 240
+          # даже явная просьба открыть порт всем (HTTP_BIND=0.0.0.0) в production-надстройке игнорируется
+          HTTP_BIND=0.0.0.0 docker compose -f docker-compose.yml -f docker-compose.ci.yml -f docker-compose.prod.yml up -d --wait --wait-timeout 240
+          docker compose -f docker-compose.yml -f docker-compose.ci.yml -f docker-compose.prod.yml port proxy 8080 | grep -qx '127.0.0.1:8080'
+          if ss -ltn | grep -E '(0\.0\.0\.0|\[::\]|\*):8080 '; then echo "порт 8080 открыт на всех интерфейсах"; exit 1; fi
           curl -fsS http://localhost:8080/api/health
           bash deploy/backup.sh
       - if: failure()

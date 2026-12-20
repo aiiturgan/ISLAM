@@ -22,11 +22,12 @@
 Ключ создаётся в консоли EC2 (`huda.pem`), в репозиторий не кладётся. Подключение: `ssh -i huda.pem ubuntu@ПУБЛИЧНЫЙ_IP`. Вход по паролю не включать.
 
 ## Развёртывание (после вашего согласия)
+Инструкция описывает состояние **после слияния** ветки `feature/university-requirements-minimal` в `main` (слияние делает владелец проекта): в `main` тогда есть обязательный SMTP, откат аккаунта при сбое письма, реальный IP в nginx и порт только на `127.0.0.1`. Пока слияния нет, клонируйте ветку `feature/university-requirements-minimal` вместо `main`.
 ```bash
 curl -fsSL https://get.docker.com | sudo sh
-git clone --branch ВЕТКА https://github.com/aiiturgan/ISLAM.git huda && cd huda
-cp .env.example .env     # заполнить на сервере: POSTGRES_PASSWORD, JWT_SECRET, ADMIN_PASSWORD, SMTP_*, APP_URL
-# в .env: HTTP_PORT=127.0.0.1:8080, COOKIE_SECURE=true, APP_URL=https://ваш-домен
+git clone --branch main https://github.com/aiiturgan/ISLAM.git huda && cd huda
+cp .env.example .env     # заполнить на сервере: POSTGRES_PASSWORD, JWT_SECRET, ADMIN_PASSWORD, SMTP_USER, SMTP_PASSWORD (без почты compose не запустится), APP_URL
+# в .env: COOKIE_SECURE=true, APP_URL=https://ваш-домен. HTTP_PORT не менять: порт 8080 слушает только 127.0.0.1, наружу его выставляет Caddy
 sudo docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build --wait
 ```
 
@@ -37,7 +38,7 @@ sudo apt install -y caddy
 printf 'ваш-домен {\n  reverse_proxy 127.0.0.1:8080\n}\n' | sudo tee /etc/caddy/Caddyfile
 sudo systemctl reload caddy
 ```
-Известное ограничение: за Caddy все посетители видны nginx с одного адреса, поэтому лимиты частоты становятся общими. Перед запуском нужно добавить в `docker/nginx/proxy.conf` директивы `set_real_ip_from` и `real_ip_header X-Forwarded-For`.
+Реальный IP посетителя nginx берёт из `X-Forwarded-For`, который Caddy выставляет сам; доверяется он только соединениям из частных сетей хоста (`docker/nginx/proxy.conf`). Поэтому порт nginx нельзя открывать в интернет напрямую: production-надстройка публикует его только на `127.0.0.1`.
 
 ## Резервные копии
 `bash deploy/backup.sh`, по расписанию cron; копии хранить не только на самой ВМ.

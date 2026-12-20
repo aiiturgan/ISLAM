@@ -2,7 +2,7 @@
 # IaaS (AWS EC2, Ubuntu 22.04/24.04): первичная настройка ВМ. НЕ выполнялось — сервер не создан.
 # Запуск: как «User data» при создании инстанса или вручную от root. Секреты сюда не вписывать: .env создаётся на сервере.
 set -euo pipefail
-REPO="${REPO:-https://github.com/aiiturgan/ISLAM.git}"; BRANCH="${BRANCH:-feature/university-requirements-minimal}"
+REPO="${REPO:-https://github.com/aiiturgan/ISLAM.git}"; BRANCH="${BRANCH:-main}"   # до слияния feature-ветки в main: BRANCH=feature/university-requirements-minimal
 curl -fsSL https://get.docker.com | sh
 git clone --branch "$BRANCH" "$REPO" /opt/huda
 cd /opt/huda && cp .env.example .env

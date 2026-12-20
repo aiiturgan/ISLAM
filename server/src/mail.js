@@ -33,24 +33,36 @@ export const resetTemplate = (url) => ({
   html: `<div style="font-family:Arial,sans-serif;max-width:520px;margin:auto;padding:24px;background:#fbf7ee;color:#103123"><h2 style="color:#0f5a3c">HUDA · هدى</h2><p>Вы запросили восстановление пароля. Ссылка действует 30 минут и работает один раз.</p><p><a href="${esc(url)}" style="display:inline-block;padding:12px 20px;background:#0f5a3c;color:#fff;border-radius:8px;text-decoration:none">Задать новый пароль</a></p><p style="font-size:12px;color:#555">Если кнопка не работает: ${esc(url)}<br>Не вы? Просто проигнорируйте письмо — пароль не изменится.</p></div>`,
 });
 
+// Бюджет времени. Функция Vercel живёт 30 с (vercel.json), а регистрация после неудачной отправки ещё должна откатить аккаунт и ответить.
+// Поэтому: короткие таймауты шагов (Gmail отвечает за доли секунды, этого с большим запасом) и жёсткий общий дедлайн на всю отправку.
+export const SMTP_TIMEOUTS = { connectionTimeout: 6_000, greetingTimeout: 6_000, socketTimeout: 10_000 };
+export const SMTP_DEADLINE_MS = 15_000;
+
 const transport = () => nodemailer.createTransport({
-  host: host(), port: port(), secure: port() === 465,
-  // без таймаутов недоступный SMTP подвешивает запрос регистрации на минуты
-  connectionTimeout: 10_000, greetingTimeout: 10_000, socketTimeout: 20_000,
+  host: host(), port: port(), secure: port() === 465, ...SMTP_TIMEOUTS,
   auth: { user: process.env.SMTP_USER, pass: host() === 'smtp.gmail.com' ? process.env.SMTP_PASSWORD.replace(/\s/g, '') : process.env.SMTP_PASSWORD },
 });
+
+/** Выполняет действие не дольше ms: иначе отклоняет с кодом ETIMEDOUT и закрывает транспорт (сокет не остаётся висеть). */
+async function withDeadline(t, ms, run) {
+  let timer;
+  const deadline = new Promise((_, reject) => { timer = setTimeout(() => { const e = new Error('SMTP deadline'); e.code = 'ETIMEDOUT'; reject(e); }, ms); });
+  try { return await Promise.race([run(), deadline]); } catch (e) { t.close(); throw e; } finally { clearTimeout(timer); }
+}
 
 /** Проверка SMTP при старте (подключение и вход, письмо не отправляется). Не бросает: возвращает { ok, code }. Пароль нигде не выводится. */
 export async function verifySmtp() {
   if (!smtpConfigured()) return { ok: false, code: 'not_configured' };
-  try { await transport().verify(); return { ok: true }; } catch (e) { return { ok: false, code: e.code || e.responseCode || 'error' }; }
+  const t = transport();
+  try { await withDeadline(t, SMTP_DEADLINE_MS, () => t.verify()); return { ok: true }; } catch (e) { return { ok: false, code: e.code || e.responseCode || 'error' }; }
 }
 
 /** Возвращает { sent, mode }. Ошибки не пробрасываются; вызывающий код сам решает, что делать с неотправленным письмом (регистрация откатывается). */
 export async function sendMail(to, tpl) {
   try {
     if (smtpConfigured()) {
-      await transport().sendMail({ from: process.env.SMTP_FROM || `HUDA <${process.env.SMTP_USER}>`, to, subject: tpl.subject, text: tpl.text, html: tpl.html });
+      const t = transport();
+      await withDeadline(t, SMTP_DEADLINE_MS, () => t.sendMail({ from: process.env.SMTP_FROM || `HUDA <${process.env.SMTP_USER}>`, to, subject: tpl.subject, text: tpl.text, html: tpl.html }));
       return { sent: true, mode: 'smtp' };
     }
     if (process.env.MAIL_OUTBOX) {

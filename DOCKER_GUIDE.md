@@ -23,7 +23,7 @@ docker compose ps           # все сервисы healthy
 
 ## Production-надстройка
 ```bash
-# в .env: HTTP_PORT=80, COOKIE_SECURE=true (если HTTPS), APP_URL=https://ваш-домен
+# в .env: COOKIE_SECURE=true (если HTTPS), APP_URL=https://ваш-домен. Порт сайта слушает только 127.0.0.1:8080, наружу его выставляет HTTPS-прокси (Caddy), см. AWS_DEPLOYMENT.md
 docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
 ```
 Добавляет обязательные секреты, read-only ФС, `cap_drop: ALL`, лимиты памяти, ротацию логов. HTTPS терминируйте перед nginx (Caddy/certbot/балансировщик). Если открывать сайт по `http://` при `COOKIE_SECURE=true`, браузер не сохранит сессию.
