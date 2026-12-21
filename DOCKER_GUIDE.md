@@ -1,6 +1,6 @@
 # DOCKER_GUIDE — HUDA
 
-> **Статус:** сборка, запуск, регистрация с письмом, сброс пароля и лимиты по реальному IP проверяются в GitHub Actions (`.github/workflows/docker.yml`) на каждом push в ветку feature. На машине разработки Docker не установлен, поэтому локально compose не запускался.
+> **Статус:** сборка, запуск, регистрация с письмом, сброс пароля и лимиты по реальному IP проверяются в GitHub Actions (`.github/workflows/docker.yml`) на каждом push в ветку feature. На компьютере разработки (Windows 11) Docker Desktop установлен, но движок не стартует, пока не установлен WSL 2 (шаг 1 ниже), поэтому локально compose не запускался: проверка идёт в GitHub Actions.
 
 ## Архитектура
 ```
@@ -36,6 +36,20 @@ docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
 5. Домен → публичный IP; HTTPS (Caddy `reverse_proxy 127.0.0.1:80`); затем `COOKIE_SECURE=true`.
 Скрипт первичной настройки ВМ: `deploy/ec2-user-data.sh` (не запускался).
 **Развёртывание на VM не выполнено — PENDING: нужен ваш облачный аккаунт (AWS/Azure/GCP) и доступ.**
+
+## Запуск HUDA на Windows для новичка (по шагам)
+1. **WSL 2** (один раз). Пуск → введите `PowerShell` → правой кнопкой «Запуск от имени администратора» → `wsl --install` → перезагрузите компьютер. Если вывод `wsl --status` пишет, что WSL не установлен, Docker Desktop не запустится.
+2. **Docker Desktop**: запустите из меню Пуск, примите условия, дождитесь зелёного значка «Engine running» (1-3 минуты).
+3. **Папка проекта**: откройте PowerShell (обычный) и перейдите: `cd C:\Users\user\Desktop\hudu`.
+4. **Файл .env**: `copy .env.example .env`, откройте `.env` в Блокноте и заполните:
+   - `POSTGRES_PASSWORD` — любой длинный пароль (придумайте сами);
+   - `JWT_SECRET` — выполните `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"` и вставьте результат;
+   - `ADMIN_PASSWORD` — пароль первого администратора (придумайте сами, минимум 8 символов, буква и цифра);
+   - `SMTP_USER` — ваш Gmail-адрес; `SMTP_PASSWORD` — **пароль приложения** Google из 16 символов (не пароль от Gmail): myaccount.google.com → Безопасность → включить двухэтапную аутентификацию → «Пароли приложений» → создать.
+   Не отправляйте `.env` никому и не загружайте на GitHub (он в `.gitignore`).
+5. **Запуск**: `docker compose up -d --build` (первая сборка 3-10 минут), затем `docker compose ps` — у `db`, `backend`, `proxy` должно быть `healthy`.
+6. **Открыть сайт**: http://localhost:8080 — зарегистрируйтесь, придёт письмо, перейдите по ссылке и войдите.
+7. **Если что-то не так**: `docker compose logs backend --tail 50` (причина ошибки). **Остановить**: `docker compose down` (данные сохраняются). Никогда не `down -v`: это удалит базу.
 
 ## Установка Docker Desktop на Windows 11
 1. PowerShell от имени администратора: `wsl --install`, затем перезагрузить компьютер.
